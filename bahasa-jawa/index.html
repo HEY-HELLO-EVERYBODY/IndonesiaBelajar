@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Basa Jawa VII — SAS Ganjil 2026/2027</title>
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--accent:#fb923c;--ok:#34d399;--warn:#fbbf24;--bad:#f87171}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,Segoe UI,Arial,sans-serif;line-height:1.8}
+header{padding:30px 18px;text-align:center;background:linear-gradient(135deg,#ea580c,#6366f1);color:#fff}
+h1{margin:0;font-size:clamp(22px,5vw,34px)}
+header p{margin:8px 0 0;opacity:.95}
+.home{display:inline-block;margin-top:12px;padding:8px 16px;background:rgba(255,255,255,.2);color:#fff;border-radius:999px;text-decoration:none;font-size:14px}
+nav{position:sticky;top:0;z-index:10;background:#0b1220;padding:10px;display:flex;gap:8px;overflow-x:auto;border-bottom:1px solid #334155}
+nav a{white-space:nowrap;color:#fdba74;text-decoration:none;padding:6px 12px;background:#1e293b;border-radius:999px;font-size:14px}
+main{max-width:1000px;margin:auto;padding:20px}
+section{background:var(--card);border-radius:16px;padding:22px;margin:22px 0;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+h2{color:var(--accent);margin-top:0}
+h3{color:#a5b4fc;margin:28px 0 8px;padding-top:8px;border-top:1px dashed #334155}
+h3:first-of-type{border-top:0}
+h4{color:#7dd3fc;margin:16px 0 6px}
+ul,ol{padding-left:22px}
+li{margin:8px 0}
+.def{border-left:4px solid #38bdf8;background:rgba(56,189,248,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.tip{border-left:4px solid var(--ok);background:rgba(52,211,153,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.rumus{border-left:4px solid #f472b6;background:rgba(244,114,182,.1);padding:12px 16px;border-radius:8px;margin:12px 0;font-weight:600}
+.warn{border-left:4px solid var(--warn);background:rgba(251,191,36,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.ex{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px 16px;margin:12px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+th,td{border:1px solid #334155;padding:10px;text-align:left;vertical-align:top;min-width:100px}
+th{background:#334155;color:#fff}
+b.k{color:#fde68a}
+details{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:600;color:#7dd3fc}
+.q{background:#0f172a;border:1px solid #334155;border-radius:12px;padding:14px;margin:14px 0}
+.q p{margin:0 0 8px;font-weight:600}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:var(--text);font-size:15px;cursor:pointer}
+.opt:hover{background:#334155}
+.opt.ok{background:rgba(52,211,153,.25);border-color:var(--ok)}
+.opt.bad{background:rgba(248,113,113,.25);border-color:var(--bad)}
+.score{position:sticky;bottom:10px;background:#0b1220;border:1px solid var(--accent);padding:10px 16px;border-radius:999px;text-align:center;margin-top:16px;font-weight:700}
+button.reset{margin-top:10px;padding:10px 18px;border:0;border-radius:999px;background:var(--accent);color:#0f172a;font-weight:700;cursor:pointer}
+footer{text-align:center;color:#94a3b8;font-size:13px;padding:26px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Basa Jawa VII — SAS Ganjil 2026/2027</h1>
+<p>30 PG • 10 Isian • 5 Uraian • Rumus + Singkatan + Kuis</p>
+<a class="home" href="../index.html">🏠 Kembali ke Home</a>
+</header>
+
+<nav>
+<a href="#peta">Peta Kisi</a>
+<a href="#swara">Swara</a>
+<a href="#teks">Teks</a>
+<a href="#tembung">Tembung</a>
+<a href="#unggah">Unggah-ungguh</a>
+<a href="#aksara">Aksara</a>
+<a href="#isian">Isian</a>
+<a href="#uraian">Uraian</a>
+<a href="#kuis">Kuis</a>
+</nav>
+
+<main>
+
+<!-- ================= PETA KISI ================= -->
+<section id="peta">
+<h2>Peta Kisi-kisi (Cek Cepat)</h2>
+<div class="warn">Kisi-kisi lu sudah jelas. Fokus utama: <b>swara, teks tanggapan deskriptif, teks profil tokoh, tembung (jenis & andhahan), unggah-ungguh, dan aksara Jawa</b>.</div>
+<table>
+<tr><th>No PG</th><th>Topik</th><th>Kunci singkat</th></tr>
+<tr><td>1,2,5,6</td><td>Swara jejeg & miring</td><td>Jejeg: a,i,u,e,o (lurus). Miring: e (pepet), o (miring)</td></tr>
+<tr><td>3</td><td>Struktur teks tanggapan deskriptif</td><td>Orientasi → Identifikasi → Tafsiran/Penilaian → Tindak lanjut</td></tr>
+<tr><td>4</td><td>Jinis tembung (panggandheng, panguwuh)</td><td>Panggandheng = penghubung, Panguwuh = penutup</td></tr>
+<tr><td>7,9</td><td>Tembung aran & kriya</td><td>Aran = kata benda, Kriya = kata kerja</td></tr>
+<tr><td>8,11,29</td><td>Unggah-ungguh (ngoko/krama)</td><td>Ngoko lugu, ngoko alus, krama lugu, krama alus</td></tr>
+<tr><td>10</td><td>Tembung wilangan, ancer-ancer, panguwuh</td><td>Wilangan = angka, Ancer-ancer = keterangan, Panguwuh = penutup</td></tr>
+<tr><td>12</td><td>Maca aksara Jawa</td><td>Nglegena + sandhangan + pasangan</td></tr>
+<tr><td>13</td><td>Struktur teks profil tokoh</td><td>Identitas → Riwayat hidup → Prestasi → Penutup</td></tr>
+<tr><td>14,15,16,18</td><td>Tembung lingga & andhahan</td><td>Lingga = kata dasar, Andhahan = kata jadian</td></tr>
+<tr><td>17</td><td>Tegese tembung di teks profil</td><td>Cari makna sesuai konteks</td></tr>
+<tr><td>19,24,25,30</td><td>Wuwuhan tembung andhahan</td><td>Ater-ater, seselan, panambang (+ pangrimbage)</td></tr>
+<tr><td>20</td><td>Tembung krama inggil</td><td>Kata untuk orang yang dihormati</td></tr>
+<tr><td>21,22,23</td><td>Ngoko lugu/alus, krama lugu/alus</td><td>Lihat tabel unggah-ungguh</td></tr>
+<tr><td>26</td><td>Tembung rangkep</td><td>Dwilingga wantah, salin swara, dwipurwa, dwiwasana</td></tr>
+<tr><td>27</td><td>Ater-ater tripurusa</td><td>dak, kok, di</td></tr>
+<tr><td>28</td><td>Tembung camboran</td><td>Dua kata jadi satu makna</td></tr>
+</table>
+</section>
+
+<!-- ================= SWARA ================= -->
+<section id="swara">
+<h2>BAGIAN A — Swara Jejeg & Miring</h2>
+<h3>1. Pengertian</h3>
+<div class="def"><b>Swara</b> = bunyi/vokal. Ada dua jenis: <b>jejeg</b> (lurus) dan <b>miring</b> (miring/berubah).</div>
+<h3>2. Swara jejeg</h3>
+<div class="rumus">JEJEG = a, i, u, e, o (lurus)</div>
+<ul>
+<li><b>a</b> = a (kado, bapak)</li>
+<li><b>i</b> = i (kira, piring)</li>
+<li><b>u</b> = u (buku, kudu)</li>
+<li><b>e</b> = e (lebar, sregep)</li>
+<li><b>o</b> = o (kado, loro, benjo)</li>
+</ul>
+<h3>3. Swara miring</h3>
+<div class="rumus">MIRING = e (pepet) dan o (miring)</div>
+<ul>
+<li><b>e (pepet)</b> = e pendek, seperti "e" dalam "pergi". Contoh: <b>pergi, kenthang, pendhem</b>.</li>
+<li><b>o (miring)</b> = o yang agak miring, seperti "o" dalam "bola". Contoh: <b>kathok, kompor, mogok</b>.</li>
+</ul>
+<div class="tip"><b>Trik:</b> Jejeg = "lurus", miring = "miring/berubah". Kalau soal minta contoh swara miring, pilih kata yang ada <b>e pepet</b> atau <b>o miring</b>.</div>
+<div class="ex"><b>Contoh soal:</b> "Tuladha swara miring yaiku..." → pilih kata yang mengandung <b>e pepet</b> atau <b>o miring</b>, misal <b>kenthang</b> atau <b>kathok</b>.</div>
+</section>
+
+<!-- ================= TEKS ================= -->
+<section id="teks">
+<h2>BAGIAN B — Teks Tanggapan Deskriptif & Profil Tokoh</h2>
+<h3>1. Teks tanggapan deskriptif</h3>
+<div class="def">Teks yang mendeskripsikan sesuatu (tempat, objek wisata) lalu memberi tanggapan/penilaian.</div>
+<h4>Struktur (Isian 1 & Uraian 1)</h4>
+<div class="rumus">O-I-T-T = Orientasi → Identifikasi → Tafsiran → Tindak lanjut</div>
+<ul>
+<li><b>Orientasi</b>: pengenalan awal (nama tempat, lokasi).</li>
+<li><b>Identifikasi</b>: penjelasan bagian-bagian objek.</li>
+<li><b>Tafsiran/Penilaian</b>: pendapat/penilaian penulis.</li>
+<li><b>Tindak lanjut</b>: saran/ajakan.</li>
+</ul>
+<div class="ex"><b>Contoh:</b> "Pantai Kuta terletak di Bali. Pantai ini memiliki pasir putih dan ombak besar. Menurut saya, pantai ini indah dan layak dikunjungi. Sebaiknya wisatawan menjaga kebersihan."</div>
+<h3>2. Teks profil tokoh</h3>
+<div class="def">Teks yang menjelaskan biodata dan perjalanan hidup seseorang yang dikagumi.</div>
+<h4>Struktur</h4>
+<div class="rumus">I-R-P-P = Identitas → Riwayat hidup → Prestasi → Penutup</div>
+<ul>
+<li><b>Identitas</b>: nama, tempat/tanggal lahir.</li>
+<li><b>Riwayat hidup</b>: masa kecil, pendidikan, karier.</li>
+<li><b>Prestasi</b>: pencapaian/keberhasilan.</li>
+<li><b>Penutup</b>: kesan/sikap penulis terhadap tokoh.</li>
+</ul>
+<div class="tip"><b>Trik:</b> Profil tokoh = "siapa dia, dari mana, apa prestasinya, bagaimana kesan kita".</div>
+</section>
+
+<!-- ================= TEMBUNG ================= -->
+<section id="tembung">
+<h2>BAGIAN C — Jinis Tembung & Tembung Andhahan</h2>
+<h3>1. Jinis tembung</h3>
+<table>
+<tr><th>Jenis</th><th>Arti</th><th>Contoh</th></tr>
+<tr><td><b>Aran</b></td><td>Kata benda</td><td>buku, guru, sekolah</td></tr>
+<tr><td><b>Kriya</b></td><td>Kata kerja</td><td>maca, nulis, lumaku</td></tr>
+<tr><td><b>Kahanan</b></td><td>Kata sifat</td><td>ayu, adoh, panas</td></tr>
+<tr><td><b>Keterangan</b></td><td>Kata keterangan</td><td>saiki, ing kene, kanthi cepet</td></tr>
+<tr><td><b>Walikan</b></td><td>Kata ganti</td><td>aku, kowe, dheweke</td></tr>
+<tr><td><b>Sesulih</b></td><td>Kata ganti</td><td>aku, kowe, dheweke</td></tr>
+<tr><td><b>Ancer-ancer</b></td><td>Kata keterangan</td><td>saiki, ing kene</td></tr>
+<tr><td><b>Panggandheng</b></td><td>Kata penghubung</td><td>lan, utawa, nanging</td></tr>
+<tr><td><b>Panguwuh</b></td><td>Kata penutup</td><td>wus, sampun, ora</td></tr>
+<tr><td><b>Wilangan</b></td><td>Kata bilangan</td><td>siji, loro, telu</td></tr>
+</table>
+<div class="tip"><b>Trik:</b> Aran = "benda", Kriya = "kerja", Kahanan = "kondisi", Keterangan = "kapan/dimana", Walikan/Sesulih = "ganti", Panggandheng = "penghubung", Panguwuh = "penutup", Wilangan = "angka".</div>
+<h3>2. Tembung lingga & andhahan</h3>
+<div class="def"><b>Tembung lingga</b> = kata dasar (belum diubah). <b>Tembung andhahan</b> = kata jadian (sudah diubah dengan imbuhan).</div>
+<div class="rumus">LINGGA + WUWUHAN = ANDHAHAN</div>
+<div class="ex"><b>Contoh:</b> "maca" (lingga) → "maca-ake" (andhahan). "tulis" → "nulis" (andhahan).</div>
+<h3>3. Wuwuhan tembung andhahan</h3>
+<table>
+<tr><th>Wuwuhan</th><th>Posisi</th><th>Contoh</th></tr>
+<tr><td><b>Ater-ater</b></td><td>Depan</td><td>m-, n-, ny-, ng-, dak-, kok-, di-</td></tr>
+<tr><td><b>Seselan</b></td><td>Tengah</td><td>-um-, -in-, -er-</td></tr>
+<tr><td><b>Panambang</b></td><td>Belakang</td><td>-ke, -ake, -ana, -ane, -na, -an, -i, -ku, -mu, -en</td></tr>
+<tr><td><b>Pangrimbage</b></td><td>Penggandaan</td><td>omah-omahan, dolanan</td></tr>
+</table>
+<div class="tip"><b>Trik:</b> Ater-ater = "depan", Seselan = "tengah", Panambang = "belakang", Pangrimbage = "ganda".</div>
+<h3>4. Ater-ater tripurusa</h3>
+<div class="rumus">TRIPURUSA = dak, kok, di</div>
+<ul>
+<li><b>dak</b> = saya melakukan (dakjupuk = saya ambil)</li>
+<li><b>kok</b> = kamu melakukan (koktulis = kamu tulis)</li>
+<li><b>di</b> = dia/dikenai (dituku = dibeli)</li>
+</ul>
+<h3>5. Tembung rangkep</h3>
+<table>
+<tr><th>Jenis</th><th>Arti</th><th>Contoh</th></tr>
+<tr><td><b>Dwilingga wantah</b></td><td>Kata dasar diulang sama</td><td>omah-omah, dolanan</td></tr>
+<tr><td><b>Dwilingga salin swara</b></td><td>Kata dasar diulang, vokal berubah</td><td>bola-bali, tuka-tuku</td></tr>
+<tr><td><b>Dwipurwa</b></td><td>Suku kata awal diulang</td><td>bolak-balik, warna-warni</td></tr>
+<tr><td><b>Dwiwasana</b></td><td>Suku kata akhir diulang</td><td>jarake-jarake</td></tr>
+</table>
+<div class="tip"><b>Trik:</b> Wantah = "sama", salin swara = "vokal ganti", dwipurwa = "awal ganda", dwiwasana = "akhir ganda".</div>
+<h3>6. Tembung camboran</h3>
+<div class="def">Dua kata digabung jadi satu makna baru.</div>
+<div class="ex"><b>Contoh:</b> "tangan" + "panas" = "tanganpanas" (tangan panas). "mata" + "air" = "mataair" (mata air).</div>
+<h3>7. Tembung krama inggil</h3>
+<div class="def">Kata untuk menghormati orang lain (khusus untuk orang yang lebih tua/dihormati).</div>
+<div class="ex"><b>Contoh:</b> "mangan" (ngoko) → "dhahar" (krama inggil). "turu" → "tilem".</div>
+</section>
+
+<!-- ================= UNGGAH-UNGGUH ================= -->
+<section id="unggah">
+<h2>BAGIAN D — Unggah-ungguh Basa</h2>
+<div class="def">Unggah-ungguh = tingkat kesopanan bahasa Jawa. Ada 4 tingkat: ngoko lugu, ngoko alus, krama lugu, krama alus.</div>
+<table>
+<tr><th>Tingkat</th><th>Arti</th><th>Contoh</th></tr>
+<tr><td><b>Ngoko lugu</b></td><td>Bahasa kasar/santai ke orang dekat</td><td>Kowe mangan apa?</td></tr>
+<tr><td><b>Ngoko alus</b></td><td>Ngoko + krama inggil untuk orang yang dihormati</td><td>Sampeyan dhahar apa?</td></tr>
+<tr><td><b>Krama lugu</b></td><td>Krama biasa untuk orang yang belum terlalu dekat</td><td>Panjenengan dhahar apa?</td></tr>
+<tr><td><b>Krama alus</b></td><td>Krama + krama inggil untuk orang yang sangat dihormati</td><td>Panjenengan dhahar punapa?</td></tr>
+</table>
+<div class="rumus">NGOKO = kasar/santai, KRAMA = sopan. LUGU = biasa, ALUS = halus (pakai krama inggil).</div>
+<div class="tip"><b>Trik:</b> "Lugu = biasa, Alus = halus". Kalau ada krama inggil → alus. Kalau tidak → lugu.</div>
+</section>
+
+<!-- ================= AKSARA ================= -->
+<section id="aksara">
+<h2>BAGIAN E — Aksara Jawa</h2>
+<h3>1. Aksara nglegena</h3>
+<div class="def">Aksara dasar (20 huruf), masing-masing punya vokal /a/ bawaan.</div>
+<div class="rumus">HA NA CA RA KA = 20 aksara nglegena</div>
+<h3>2. Sandhangan</h3>
+<div class="def">Tanda untuk mengubah vokal atau menambah konsonan.</div>
+<table>
+<tr><th>Jenis</th><th>Fungsi</th><th>Contoh</th></tr>
+<tr><td><b>Swara</b></td><td>Ubah vokal /a/ jadi i,u,e,o</td><td>wulu (i), suku (u), taling (e), taling tarung (o)</td></tr>
+<tr><td><b>Wyanjana</b></td><td>Tambah konsonan rangkap</td><td>cakra (r), keret (r), pengkal (y)</td></tr>
+<tr><td><b>Panyigeging wanda (sigeg)</b></td><td>Matikan konsonan di tengah</td><td>pangkon di tengah</td></tr>
+<tr><td><b>Pangkon</b></td><td>Matikan di akhir kata/kalimat</td><td>pangkon di akhir</td></tr>
+</table>
+<div class="tip"><b>Trik:</b> Swara = "ubah vokal", Wyanjana = "tambah konsonan", Sigeg = "mati tengah", Pangkon = "mati akhir".</div>
+<h3>3. Pasangan</h3>
+<div class="def">Bentuk khusus aksara untuk suku kata tertutup di tengah kata.</div>
+<div class="ex"><b>Contoh:</b> "buku" = bu + ku (pakai pasangan). "maca" = ma + ca (tanpa pasangan).</div>
+<h3>4. Cara maca</h3>
+<div class="rumus">AKSARA + SANDHANGAN = BUNYI</div>
+<div class="ex"><b>Contoh:</b> "ka" + wulu = "ki". "ka" + suku = "ku". "ka" + taling = "ke". "ka" + taling tarung = "ko".</div>
+<h3>5. Menulis aksara Jawa (Uraian 4)</h3>
+<ul>
+<li>Tentukan aksara nglegena.</li>
+<li>Tambah sandhangan jika perlu.</li>
+<li>Gunakan pasangan untuk suku kata tertutup.</li>
+<li>Akhiri dengan pangkon jika perlu.</li>
+</ul>
+<div class="tip"><b>Langkah:</b> "Pilih aksara → tambah sandhangan → pakai pasangan → akhiri pangkon".</div>
+</section>
+
+<!-- ================= ISIAN ================= -->
+<section id="isian">
+<h2>10 Isian Singkat — Jawaban & Alasan</h2>
+<details><summary>1. Struktur teks tanggapan deskriptif</summary><p><b>Orientasi → Identifikasi → Tafsiran → Tindak lanjut</b>.</p></details>
+<details><summary>2. Contoh swara jejeg</summary><p><b>a, i, u, e, o</b> (lurus).</p></details>
+<details><summary>3. Contoh swara miring</summary><p><b>e (pepet), o (miring)</b>.</p></details>
+<details><summary>4. Jinis-jinis tembung</summary><p><b>Aran, kriya, kahanan, keterangan, walikan, sesulih, ancer-ancer, panggandheng, panguwuh, wilangan</b>.</p></details>
+<details><summary>5. Contoh jinis tembung</summary><p>Aran: buku. Kriya: maca. Kahanan: ayu. Keterangan: saiki. Panggandheng: lan. Panguwuh: wus. Wilangan: siji.</p></details>
+<details><summary>6. Contoh tembung kriya</summary><p><b>maca, nulis, lumaku, mangan</b>.</p></details>
+<details><summary>7. Tegese tembung di teks profil tokoh</summary><p>Cari makna sesuai konteks kalimat.</p></details>
+<details><summary>8. Tembung lingga & andhahan</summary><p>Lingga = kata dasar, Andhahan = kata jadian (dengan imbuhan).</p></details>
+<details><summary>9. Wuwuhan tembung andhahan</summary><p><b>Ater-ater, seselan, panambang</b> (+ pangrimbage).</p></details>
+<details><summary>10. Tembung lingga & andhahan</summary><p>Sama dengan no. 8.</p></details>
+</section>
+
+<!-- ================= URAIAN ================= -->
+<section id="uraian">
+<h2>5 Uraian — Contoh Jawaban Lengkap</h2>
+<details><summary>1. Jelaskan struktur teks tanggapan deskriptif!</summary>
+<p>Struktur teks tanggapan deskriptif terdiri dari: (1) <b>Orientasi</b>: pengenalan awal; (2) <b>Identifikasi</b>: penjelasan bagian-bagian; (3) <b>Tafsiran/Penilaian</b>: pendapat penulis; (4) <b>Tindak lanjut</b>: saran/ajakan.</p>
+<p><i>Singkatan: O-I-T-T.</i></p></details>
+<details><summary>2. Beri contoh tembung swara jejeg!</summary>
+<p><b>a</b>: kado. <b>i</b>: piring. <b>u</b>: buku. <b>e</b>: lebar. <b>o</b>: loro.</p></details>
+<details><summary>3. Jelaskan tembung wilangan, sesulih, dan panguwuh!</summary>
+<p><b>Wilangan</b> = kata bilangan (siji, loro). <b>Sesulih</b> = kata ganti (aku, kowe). <b>Panguwuh</b> = kata penutup (wus, sampun).</p></details>
+<details><summary>4. Tulis ukara menggunakan aksara Jawa!</summary>
+<p>Langkah: (1) tentukan aksara nglegena; (2) tambah sandhangan; (3) pakai pasangan untuk suku kata tertutup; (4) akhiri dengan pangkon.</p>
+<p><i>Contoh: "Aku maca buku" → tulis dalam aksara Jawa sesuai kaidah.</i></p></details>
+<details><summary>5. Jelaskan pengertian tembung lingga dan tembung andhahan!</summary>
+<p><b>Tembung lingga</b> = kata dasar, belum diubah. <b>Tembung andhahan</b> = kata yang sudah diubah dengan imbuhan (ater-ater, seselan, panambang, pangrimbage).</p></details>
+</section>
+
+<!-- ================= KUIS ================= -->
+<section id="kuis">
+<h2>Kuis Interaktif (30 soal sesuai kisi-kisi)</h2>
+<p>Klik jawaban. Benar jadi hijau, salah jadi merah.</p>
+<div id="quiz"></div>
+<div class="score" id="score">Skor: 0 / 30</div>
+<button class="reset" onclick="resetQuiz()">Ulangi kuis</button>
+</section>
+
+</main>
+
+<footer>Dibuat untuk belajar bareng • <a href="../index.html" style="color:#fdba74">Kembali ke Home</a></footer>
+
+<script>
+const soal=[
+{q:"Swara jejeg adalah...",p:["a,i,u,e,o","e pepet & o miring","hanya a","hanya i"],b:0},
+{q:"Swara miring adalah...",p:["a,i,u","e pepet & o miring","hanya u","hanya o"],b:1},
+{q:"Struktur teks tanggapan deskriptif adalah...",p:["O-I-T-T","I-R-P-P","A-B-C-D","X-Y-Z"],b:0},
+{q:"Tembung panggandheng berarti...",p:["Kata benda","Kata penghubung","Kata kerja","Kata sifat"],b:1},
+{q:"Swara miring contohnya...",p:["kado","kenthang","buku","piring"],b:1},
+{q:"Swara jejeg contohnya...",p:["kenthang","kathok","kado","mogok"],b:2},
+{q:"Tembung aran berarti...",p:["Kata kerja","Kata benda","Kata sifat","Kata ganti"],b:1},
+{q:"Ngoko lugu digunakan untuk...",p:["Orang yang sangat dihormati","Orang dekat/santai","Orang asing","Tidak digunakan"],b:1},
+{q:"Tembung kriya berarti...",p:["Kata benda","Kata kerja","Kata sifat","Kata ganti"],b:1},
+{q:"Tembung wilangan berarti...",p:["Kata sifat","Kata bilangan","Kata ganti","Kata penghubung"],b:1},
+{q:"Krama alus digunakan untuk...",p:["Orang dekat","Orang yang sangat dihormati","Orang asing","Tidak digunakan"],b:1},
+{q:"Maca aksara Jawa = aksara + ...",p:["Sandhangan","Pasangan","Pangkon","Semua benar"],b:0},
+{q:"Struktur teks profil tokoh adalah...",p:["I-R-P-P","O-I-T-T","A-B-C-D","X-Y-Z"],b:0},
+{q:"Tembung lingga berarti...",p:["Kata jadian","Kata dasar","Kata sifat","Kata ganti"],b:1},
+{q:"Tembung andhahan berarti...",p:["Kata dasar","Kata jadian","Kata sifat","Kata ganti"],b:1},
+{q:"Contoh tembung andhahan...",p:["maca","maca-ake","buku","guru"],b:1},
+{q:"Tegese tembung di teks profil tokoh dicari berdasarkan...",p:["Konteks kalimat","Jumlah huruf","Warna teks","Ukuran huruf"],b:0},
+{q:"Contoh tembung lingga...",p:["maca-ake","maca","nulis-ake","tulis-ake"],b:1},
+{q:"Wuwuhan tembung andhahan ada...",p:["2","3","4","5"],b:1},
+{q:"Tembung krama inggil digunakan untuk...",p:["Orang dekat","Orang yang dihormati","Orang asing","Tidak digunakan"],b:1},
+{q:"Ngoko alus = ngoko + ...",p:["Krama inggil","Krama lugu","Pangkon","Pasangan"],b:0},
+{q:"Krama lugu digunakan untuk...",p:["Orang dekat","Orang yang belum terlalu dekat","Orang yang sangat dihormati","Tidak digunakan"],b:1},
+{q:"Krama alus = krama + ...",p:["Krama inggil","Krama lugu","Pangkon","Pasangan"],b:0},
+{q:"Contoh tembung andhahan (ater-ater)...",p:["maca","m-maca","maca-ke","maca-ana"],b:1},
+{q:"Contoh tembung andhahan (panambang)...",p:["maca","maca-ke","m-maca","maca-ana"],b:1},
+{q:"Dwilingga wantah berarti...",p:["Kata dasar diulang sama","Vokal berubah","Awal ganda","Akhir ganda"],b:0},
+{q:"Ater-ater tripurusa adalah...",p:["dak, kok, di","m, n, ny","ke, ake, ana","omah, dolanan"],b:0},
+{q:"Tembung camboran berarti...",p:["Satu kata","Dua kata jadi satu makna","Tiga kata","Tidak ada"],b:1},
+{q:"Krama alus digunakan untuk...",p:["Orang dekat","Orang yang sangat dihormati","Orang asing","Tidak digunakan"],b:1},
+{q:"Pangrimbage tembung andhahan berarti...",p:["Penggandaan","Pengurangan","Penambahan","Penghapusan"],b:0}
+];
+const box=document.getElementById('quiz');
+let skor=0,dijawab=0;
+function render(){
+  box.innerHTML='';skor=0;dijawab=0;updateScore();
+  soal.forEach((s,i)=>{
+    const d=document.createElement('div');d.className='q';
+    const p=document.createElement('p');p.textContent=(i+1)+'. '+s.q;d.appendChild(p);
+    s.p.forEach((t,j)=>{
+      const o=document.createElement('button');o.className='opt';o.textContent=t;
+      o.onclick=()=>{
+        if(d.dataset.done)return;d.dataset.done=1;dijawab++;
+        const all=d.querySelectorAll('.opt');
+        if(j===s.b){o.classList.add('ok');skor++;}
+        else{o.classList.add('bad');all[s.b].classList.add('ok');}
+        updateScore();
+      };
+      d.appendChild(o);
+    });
+    box.appendChild(d);
+  });
+}
+function updateScore(){
+  document.getElementById('score').textContent='Skor: '+skor+' / '+soal.length+' (dijawab '+dijawab+')';
+}
+function resetQuiz(){render();window.scrollTo({top:document.getElementById('kuis').offsetTop-60,behavior:'smooth'});}
+render();
+</script>
+</body>
+  </html>
