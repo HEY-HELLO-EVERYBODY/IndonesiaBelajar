@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPS Kelas VII — SAS Full (Rumus + Singkatan)</title>
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--accent:#fb923c;--ok:#34d399;--warn:#fbbf24;--bad:#f87171}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,Segoe UI,Arial,sans-serif;line-height:1.8}
+header{padding:30px 18px;text-align:center;background:linear-gradient(135deg,#ea580c,#6366f1);color:#fff}
+h1{margin:0;font-size:clamp(22px,5vw,34px)}
+header p{margin:8px 0 0;opacity:.95}
+.home{display:inline-block;margin-top:12px;padding:8px 16px;background:rgba(255,255,255,.2);color:#fff;border-radius:999px;text-decoration:none;font-size:14px}
+nav{position:sticky;top:0;z-index:10;background:#0b1220;padding:10px;display:flex;gap:8px;overflow-x:auto;border-bottom:1px solid #334155}
+nav a{white-space:nowrap;color:#fdba74;text-decoration:none;padding:6px 12px;background:#1e293b;border-radius:999px;font-size:14px}
+main{max-width:1000px;margin:auto;padding:20px}
+section{background:var(--card);border-radius:16px;padding:22px;margin:22px 0;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+h2{color:var(--accent);margin-top:0}
+h3{color:#a5b4fc;margin:28px 0 8px;padding-top:8px;border-top:1px dashed #334155}
+h3:first-of-type{border-top:0}
+h4{color:#7dd3fc;margin:16px 0 6px}
+ul,ol{padding-left:22px}
+li{margin:8px 0}
+.def{border-left:4px solid #38bdf8;background:rgba(56,189,248,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.tip{border-left:4px solid var(--ok);background:rgba(52,211,153,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.rumus{border-left:4px solid #f472b6;background:rgba(244,114,182,.1);padding:12px 16px;border-radius:8px;margin:12px 0;font-weight:600}
+.warn{border-left:4px solid var(--warn);background:rgba(251,191,36,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.ex{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px 16px;margin:12px 0}
+.kisi{display:inline-block;background:#7c2d12;color:#fed7aa;border-radius:999px;padding:2px 10px;font-size:12px;margin-left:6px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+th,td{border:1px solid #334155;padding:10px;text-align:left;vertical-align:top;min-width:100px}
+th{background:#334155;color:#fff}
+b.k{color:#fde68a}
+details{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:600;color:#7dd3fc}
+.q{background:#0f172a;border:1px solid #334155;border-radius:12px;padding:14px;margin:14px 0}
+.q p{margin:0 0 8px;font-weight:600}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:var(--text);font-size:15px;cursor:pointer}
+.opt:hover{background:#334155}
+.opt.ok{background:rgba(52,211,153,.25);border-color:var(--ok)}
+.opt.bad{background:rgba(248,113,113,.25);border-color:var(--bad)}
+.score{position:sticky;bottom:10px;background:#0b1220;border:1px solid var(--accent);padding:10px 16px;border-radius:999px;text-align:center;margin-top:16px;font-weight:700}
+button.reset{margin-top:10px;padding:10px 18px;border:0;border-radius:999px;background:var(--accent);color:#0f172a;font-weight:700;cursor:pointer}
+footer{text-align:center;color:#94a3b8;font-size:13px;padding:26px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>IPS Kelas VII — Paket SAS</h1>
+<p>30 PG • 10 Isian • 5 Uraian • Rumus + Singkatan + Kuis</p>
+<a class="home" href="../index.html">🏠 Kembali ke Home</a>
+</header>
+
+<nav>
+<a href="#peta">Peta Kisi</a>
+<a href="#singkatan">Singkatan</a>
+<a href="#geo">Geografi</a>
+<a href="#sosial">Sosial</a>
+<a href="#ekonomi">Ekonomi</a>
+<a href="#lingkungan">Lingkungan</a>
+<a href="#sejarah">Sejarah</a>
+<a href="#isian">Isian</a>
+<a href="#uraian">Uraian</a>
+<a href="#kuis">Kuis</a>
+</nav>
+
+<main>
+
+<!-- ================= PETA KISI-KISI ================= -->
+<section id="peta">
+<h2>Peta Kisi-kisi (Cek Cepat)</h2>
+<div class="warn">Di soal asli ada <b>gambar</b>. Di sini semua dijelaskan dalam teks. Saat ujian, baca gambarnya dulu, lalu cocokkan dengan konsep di bawah.</div>
+<table>
+<tr><th>No PG</th><th>Topik</th><th>Kunci jawaban singkat</th><th>Level</th></tr>
+<tr><td>1</td><td>Arah mata angin</td><td>Berlawanan utara = <b>selatan</b></td><td>C1</td></tr>
+<tr><td>2</td><td>Fungsi denah</td><td>Menunjukkan letak/rute tempat (rumah–sekolah)</td><td>C2</td></tr>
+<tr><td>3</td><td>Urutan peristiwa</td><td>Dasar = <b>waktu</b> kejadian (kronologi)</td><td>C2</td></tr>
+<tr><td>4</td><td>Agen sosialisasi primer</td><td><b>Keluarga</b></td><td>C1</td></tr>
+<tr><td>5</td><td>Prioritas kebutuhan pokok</td><td><b>Beras</b> (pangan)</td><td>C3</td></tr>
+<tr><td>6</td><td>Diagram batang pengeluaran</td><td>Batang <b>tertinggi</b></td><td>C2</td></tr>
+<tr><td>7</td><td>Aturan kebersihan</td><td>Buang sampah pada tempatnya / piket</td><td>C2</td></tr>
+<tr><td>8</td><td>Bentuk kerja sama</td><td>Kerja bakti = <b>kerja sama</b> (asosiatif)</td><td>C2</td></tr>
+<tr><td>9</td><td>Manfaat interaksi positif</td><td>Mempererat hubungan, merasa diterima</td><td>C2</td></tr>
+<tr><td>10</td><td>Pelaku ekonomi</td><td>Pelaku distribusi = <b>pedagang</b></td><td>C2</td></tr>
+<tr><td>11</td><td>Dampak positif komunikasi</td><td>Informasi cepat, mudah, jangkauan luas</td><td>C2</td></tr>
+<tr><td>12</td><td>Skala prioritas</td><td>Dahulukan kebutuhan penting</td><td>C3</td></tr>
+<tr><td>13</td><td>Pencemaran sungai</td><td>Air kotor, ikan mati</td><td>C4</td></tr>
+<tr><td>14</td><td>Respons perundungan</td><td>Tidak ikut mengejek, hargai perbedaan</td><td>C5</td></tr>
+<tr><td>15</td><td>Keputusan dana terbatas</td><td>Utamakan kebutuhan <b>mendesak</b></td><td>C5</td></tr>
+<tr><td>16</td><td>Lingkungan alami vs buatan</td><td><b>Waduk</b> = buatan</td><td>C2</td></tr>
+<tr><td>17</td><td>Potensi laut</td><td>Perikanan, rumput laut, garam</td><td>C3</td></tr>
+<tr><td>18</td><td>Cegah longsor</td><td>Tanam pohon di lereng, terasering</td><td>C3</td></tr>
+<tr><td>19</td><td>Benda praaksara</td><td>Hasil budaya zaman batu</td><td>C2</td></tr>
+<tr><td>20</td><td>Pola hidup berpindah</td><td><b>Nomaden</b></td><td>C1</td></tr>
+<tr><td>21</td><td>Dampak bercocok tanam</td><td>Permukiman <b>tetap/menetap</b></td><td>C2</td></tr>
+<tr><td>22</td><td>Perubahan pola hidup</td><td>Berpindah → menetap</td><td>C2</td></tr>
+<tr><td>23</td><td>SDA terbarukan</td><td>Air, tumbuhan; harus dikelola lestari</td><td>C2</td></tr>
+<tr><td>24</td><td>Limbah domestik</td><td>Kualitas air turun/tercemar</td><td>C2</td></tr>
+<tr><td>25</td><td>Air menurun</td><td>Hemat air + telusuri penyebab</td><td>C5</td></tr>
+<tr><td>26</td><td>Lahan berkelanjutan</td><td>Sesuai aturan, jaga kawasan lindung</td><td>C5</td></tr>
+<tr><td>27</td><td>Tindakan jaga kebersihan</td><td>Kerja bakti, pilah sampah</td><td>C2</td></tr>
+<tr><td>28</td><td>Alam &amp; mata pencaharian</td><td>Kondisi alam beda → pekerjaan beda</td><td>C4</td></tr>
+<tr><td>29</td><td>Sumbatan saluran air</td><td>Program penanganan + pencegahan</td><td>C5</td></tr>
+<tr><td>30</td><td>Program kurangi plastik</td><td>Fasilitas + kampanye + evaluasi rutin</td><td>C5</td></tr>
+</table>
+<div class="tip"><b>Arti level:</b> C1 = ingat, C2 = paham, C3 = terapkan, C4 = analisis, C5 = menilai/menentukan paling tepat. Untuk C4 dan C5, pilih jawaban yang <b>paling lengkap dan paling bertanggung jawab</b>.</div>
+</section>
+
+<!-- ================= SINGKATAN ================= -->
+<section id="singkatan">
+<h2>Kartu Singkatan &amp; Rumus Ingat</h2>
+<table>
+<tr><th>Materi</th><th>Singkatan / Rumus</th><th>Isinya</th></tr>
+<tr><td>Arah mata angin</td><td><b class="k">U-TL-T-TG-S-BD-B-BL</b></td><td>Utara, Timur Laut, Timur, Tenggara, Selatan, Barat Daya, Barat, Barat Laut (searah jarum jam)</td></tr>
+<tr><td>Komponen peta</td><td><b class="k">JOLSIS</b></td><td>Judul, Orientasi, Legenda, Skala, Inset, Sumber (+ simbol &amp; garis koordinat)</td></tr>
+<tr><td>Agen sosialisasi</td><td><b class="k">K-S-T-M-M</b></td><td>Keluarga, Sekolah, Teman sebaya, Media massa, Masyarakat</td></tr>
+<tr><td>Kebutuhan primer</td><td><b class="k">SPP</b></td><td>Sandang, Pangan, Papan</td></tr>
+<tr><td>Tingkat kebutuhan</td><td><b class="k">P-S-T</b></td><td>Primer, Sekunder, Tersier</td></tr>
+<tr><td>Norma</td><td><b class="k">A-K-K-H</b></td><td>Agama, Kesusilaan, Kesopanan, Hukum</td></tr>
+<tr><td>Interaksi asosiatif</td><td><b class="k">K-A-A</b></td><td>Kerja sama, Akomodasi, Asimilasi (+ akulturasi)</td></tr>
+<tr><td>Interaksi disosiatif</td><td><b class="k">P-K-P</b></td><td>Persaingan, Kontravensi, Pertentangan</td></tr>
+<tr><td>Kegiatan ekonomi</td><td><b class="k">P-D-K</b></td><td>Produksi → Distribusi → Konsumsi</td></tr>
+<tr><td>Pelaku ekonomi</td><td><b class="k">petani–pedagang–pembeli</b></td><td>Produsen – Distributor – Konsumen</td></tr>
+<tr><td>Zona waktu</td><td><b class="k">7-8-9</b></td><td>WIB = +7, WITA = +8, WIT = +9 dari GMT/UTC</td></tr>
+<tr><td>Bujur zona waktu</td><td><b class="k">105-120-135</b></td><td>Selisih tiap zona 15° = 1 jam</td></tr>
+<tr><td>Zaman geologi</td><td><b class="k">A-P-M-N</b></td><td>Arkeozoikum, Paleozoikum, Mesozoikum, Neozoikum</td></tr>
+<tr><td>Zaman batu</td><td><b class="k">P-M-N-M</b></td><td>Paleolitikum, Mesolitikum, Neolitikum, Megalitikum</td></tr>
+<tr><td>Keputusan</td><td><b class="k">M-P-K</b></td><td>Mendesak dulu, Penting kedua, Keinginan terakhir</td></tr>
+</table>
+<div class="tip"><b>Kalimat jembatan keledai:</b><br>
+• Arah: "<b>U</b>lar <b>T</b>idur <b>T</b>enang, <b>T</b>iba-tiba <b>S</b>emut <b>B</b>aris <b>D</b>i <b>B</b>atu <b>L</b>ebar" → U-TL-T-TG-S-BD-B-BL (kasar, tapi bantu urutan)<br>
+• Zaman geologi: "<b>A</b>yam <b>P</b>ergi <b>M</b>akan <b>N</b>asi" → Arkeo, Paleo, Meso, Neo<br>
+• Zona waktu: "WIB tujuh, WITA delapan, WIT sembilan" (urut abjad = urut angka)</div>
+</section>
+
+<!-- ================= GEOGRAFI ================= -->
+<section id="geo">
+<h2>BAGIAN A — Geografi: Letak, Peta, dan Waktu</h2>
+
+<h3>1. Arah mata angin <span class="kisi">PG 1</span></h3>
+<div class="def">Arah mata angin adalah petunjuk arah dasar yang dipakai untuk menentukan posisi suatu tempat. Ada 4 arah utama dan 8 arah (dengan arah antara).</div>
+<table>
+<tr><th>Arah</th><th>Lawannya (berlawanan)</th></tr>
+<tr><td>Utara (U)</td><td><b>Selatan (S)</b></td></tr>
+<tr><td>Timur (T)</td><td>Barat (B)</td></tr>
+<tr><td>Timur Laut (TL)</td><td>Barat Daya (BD)</td></tr>
+<tr><td>Tenggara (TG)</td><td>Barat Laut (BL)</td></tr>
+</table>
+<div class="rumus">RUMUS: arah berlawanan = geser setengah lingkaran (4 langkah dari 8 arah). Berlawanan utara = SELATAN.</div>
+<div class="ex"><b>Contoh:</b> Kalau di gambar ada panah menunjuk ke utara, arah yang berlawanan adalah arah panah sebaliknya, yaitu <b>selatan</b>.</div>
+<div class="tip"><b>Trik:</b> "Atas–Bawah" di peta biasanya "U–S", "kanan–kiri" biasanya "T–B". Tapi <b>selalu cek tanda panah/kompas</b> di gambar, jangan asal.</div>
+
+<h3>2. Denah <span class="kisi">PG 2</span></h3>
+<div class="def">Denah adalah gambar sederhana tata letak suatu tempat (rumah, sekolah, ruangan) yang dilihat dari atas, biasanya tanpa skala yang rumit.</div>
+<h4>Fungsi denah</h4>
+<ul>
+<li>Menunjukkan <b class="k">letak</b> bangunan atau ruangan.</li>
+<li>Menunjukkan <b class="k">rute/jalan</b> dari satu tempat ke tempat lain (misal rumah → sekolah).</li>
+<li>Membantu orang menemukan lokasi.</li>
+</ul>
+<div class="ex"><b>Contoh denah rumah–sekolah:</b> menunjukkan jalan yang dilewati, belokan, dan tempat penting (masjid, pasar, lampu merah), jadi fungsinya <b>menunjukkan lokasi dan rute perjalanan</b>.</div>
+<div class="tip"><b>Beda denah vs peta:</b> denah = lingkup kecil (rumah/sekolah), peta = lingkup lebih luas (kota, provinsi, negara) dan punya skala.</div>
+
+<h3>3. Komponen peta <span class="kisi">Isian 4</span></h3>
+<div class="def">Peta adalah gambaran permukaan bumi pada bidang datar dengan skala tertentu.</div>
+<table>
+<tr><th>Komponen</th><th>Fungsi</th></tr>
+<tr><td><b>J</b>udul</td><td>Menjelaskan isi/tema peta</td></tr>
+<tr><td><b>O</b>rientasi</td><td>Penunjuk arah (mata angin)</td></tr>
+<tr><td><b>L</b>egenda</td><td><b>Penjelas simbol</b> pada peta (jawaban isian 4)</td></tr>
+<tr><td><b>S</b>kala</td><td>Perbandingan jarak di peta dengan jarak sebenarnya</td></tr>
+<tr><td><b>I</b>nset</td><td>Peta kecil tambahan untuk memperjelas bagian tertentu</td></tr>
+<tr><td><b>S</b>umber &amp; tahun</td><td>Asal data dan tahun pembuatan</td></tr>
+<tr><td>Simbol</td><td>Tanda untuk mewakili objek (sungai, jalan, kota)</td></tr>
+<tr><td>Garis astronomis</td><td>Garis lintang dan bujur sebagai koordinat</td></tr>
+</table>
+<div class="warn"><b>Penting:</b> soal "fungsi bagian peta sebagai penjelas simbol" → jawabannya <b>legenda</b> (kadang disebut keterangan).</div>
+<h4>Rumus skala</h4>
+<div class="rumus">Jarak sebenarnya = Jarak di peta × Penyebut skala<br>Skala = Jarak di peta : Jarak sebenarnya</div>
+<div class="ex"><b>Contoh:</b> Skala 1 : 1.000.000, jarak di peta 5 cm.<br>Jarak sebenarnya = 5 × 1.000.000 = 5.000.000 cm = 50.000 m = <b>50 km</b>.<br>Cara cepat: 1 : 1.000.000 → 1 cm = 10 km. Jadi 5 cm = 50 km.</div>
+
+<h3>4. Letak astronomis dan lokasi absolut <span class="kisi">Isian 6</span></h3>
+<div class="def"><b>Letak astronomis</b> = posisi berdasarkan garis lintang dan garis bujur. Letak ini <b>tetap</b>, jadi disebut <b>lokasi absolut</b>.</div>
+<div class="rumus">Indonesia: 6° LU – 11° LS dan 95° BT – 141° BT</div>
+<ul>
+<li>Lintang: dari 6° Lintang Utara sampai 11° Lintang Selatan.</li>
+<li>Bujur: dari 95° Bujur Timur sampai 141° Bujur Timur.</li>
+<li>Dilalui garis khatulistiwa (0°), sehingga beriklim tropis.</li>
+</ul>
+<div class="tip"><b>Trik angka:</b> "<b>6</b>-<b>11</b> / <b>95</b>-<b>141</b>". Bayangkan "6 LU, 11 LS" (Utara kecil, Selatan lebih besar) lalu "95 sampai 141 BT".</div>
+<table>
+<tr><th></th><th>Lokasi absolut</th><th>Lokasi relatif</th></tr>
+<tr><td>Dasar</td><td>Garis lintang &amp; bujur (koordinat)</td><td>Hubungan dengan tempat di sekitarnya</td></tr>
+<tr><td>Sifat</td><td><b>Tetap</b></td><td>Bisa berubah mengikuti keadaan sekitar</td></tr>
+<tr><td>Contoh</td><td>6°LU–11°LS &amp; 95°BT–141°BT</td><td>Indonesia di antara 2 benua &amp; 2 samudra</td></tr>
+</table>
+
+<h3>5. Letak geografis dan samudra <span class="kisi">Isian 2</span></h3>
+<div class="def">Letak geografis = posisi berdasarkan keadaan sekitar (benua, samudra, negara tetangga).</div>
+<ul>
+<li>Di antara <b>2 benua</b>: Asia dan Australia.</li>
+<li>Di antara <b>2 samudra</b>: Hindia dan Pasifik.</li>
+</ul>
+<div class="rumus">Barat &amp; selatan Indonesia = Samudra HINDIA. Timur (utara-timur) = Samudra PASIFIK.</div>
+<div class="tip"><b>Trik:</b> "<b>H</b>india di <b>H</b>ilir barat–selatan; <b>P</b>asifik di <b>P</b>ojok timur". Isian 2 (barat dan selatan) → <b>Samudra Hindia</b>.</div>
+
+<h3>6. Pembagian waktu Indonesia <span class="kisi">Isian 3</span></h3>
+<table>
+<tr><th>Zona</th><th>Meridian</th><th>Selisih GMT</th><th>Wilayah</th></tr>
+<tr><td><b>WIB</b></td><td>105° BT</td><td>+7 jam</td><td>Sumatra, Jawa, Madura, Kalimantan Barat &amp; Tengah</td></tr>
+<tr><td><b>WITA</b></td><td>120° BT</td><td>+8 jam</td><td>Bali, NTB, NTT, Sulawesi, Kalimantan Selatan, Timur, Utara</td></tr>
+<tr><td><b>WIT</b></td><td>135° BT</td><td>+9 jam</td><td>Maluku dan Papua</td></tr>
+</table>
+<div class="rumus">RUMUS: 15° bujur = 1 jam. Antar zona selisih 1 jam. WIB → WITA: +1 jam. WITA → WIT: +1 jam. WIB → WIT: +2 jam.</div>
+<div class="ex"><b>Contoh:</b> Pulau Jawa → <b>WIB</b>.<br>Kalau di Jakarta (WIB) pukul 10.00, maka di Makassar (WITA) pukul 11.00, di Jayapura (WIT) pukul 12.00.</div>
+<div class="tip"><b>Trik arah:</b> makin ke <b>timur</b>, waktunya makin <b>cepat</b> (lebih besar). Ke barat = lebih lambat.</div>
+
+<h3>7. Interaksi antarruang <span class="kisi">Isian 7</span></h3>
+<div class="def">Interaksi antarruang adalah hubungan saling memengaruhi antara satu wilayah dan wilayah lain, misalnya desa dan kota, karena ada perbedaan potensi.</div>
+<ul>
+<li><b>Desa</b>: penghasil bahan pangan (sayur, beras, buah).</li>
+<li><b>Kota</b>: penyedia barang jadi, jasa, pasar, pendidikan.</li>
+</ul>
+<div class="ex"><b>Contoh:</b> Sayuran dikirim dari desa ke pasar kota → itu <b>interaksi antarruang (desa–kota)</b>.</div>
+<div class="warn"><b>Catatan jawaban isian:</b> kalau buku kamu pakai istilah "interaksi desa–kota", tulis itu. Kalau soalnya minta "jenis interaksi", jawab "interaksi antarruang (desa dan kota)".</div>
+</section>
+
+<!-- ================= SOSIAL ================= -->
+<section id="sosial">
+<h2>BAGIAN B — Sosial: Sejarah Keluarga, Sosialisasi, Norma, Interaksi</h2>
+
+<h3>1. Sejarah keluarga <span class="kisi">PG 3, Isian 1, Uraian 1</span></h3>
+<div class="def">Sejarah keluarga adalah cerita tentang asal-usul dan perjalanan hidup anggota keluarga dari masa ke masa.</div>
+<h4>Bagan hubungan antaranggota keluarga</h4>
+<div class="rumus">Bagan hubungan keluarga = SILSILAH (pohon keluarga / genealogi)</div>
+<h4>Mengurutkan peristiwa</h4>
+<ul>
+<li>Dasar pengurutan = <b class="k">waktu terjadinya</b> peristiwa (dari yang lama ke baru).</li>
+<li>Urutan menurut waktu disebut <b class="k">kronologi</b>.</li>
+<li>Alat bantu: <b>garis waktu (timeline)</b>.</li>
+</ul>
+<div class="ex"><b>Contoh garis waktu hidup:</b> lahir (2013) → masuk SD (2019) → lulus SD (2025) → masuk SMP (2025). Urutannya mengikuti tahun.</div>
+<h4>Sumber sejarah keluarga</h4>
+<ul>
+<li>Foto dan album keluarga.</li>
+<li>Akta kelahiran, surat, dokumen.</li>
+<li>Benda warisan.</li>
+<li>Cerita lisan dari kakek/nenek/orang tua.</li>
+</ul>
+<h4>Manfaat mempelajari sejarah keluarga (Uraian 1)</h4>
+<ol>
+<li>Mengetahui <b>asal-usul</b> dan identitas diri.</li>
+<li>Menghargai perjuangan dan jasa leluhur.</li>
+<li>Mempererat hubungan antaranggota keluarga.</li>
+<li>Mengambil <b>teladan dan pelajaran</b> dari pengalaman keluarga.</li>
+</ol>
+<div class="tip"><b>Singkatan manfaat: "A-H-E-P"</b> = <b>A</b>sal-usul, <b>H</b>argai leluhur, <b>E</b>rat hubungan, <b>P</b>elajaran/teladan.</div>
+
+<h3>2. Sosialisasi dan agen sosialisasi <span class="kisi">PG 4</span></h3>
+<div class="def">Sosialisasi adalah proses belajar seseorang tentang nilai, norma, dan kebiasaan di masyarakat agar bisa hidup bersama orang lain.</div>
+<table>
+<tr><th>Agen</th><th>Jenis</th><th>Peran</th><th>Contoh</th></tr>
+<tr><td><b>Keluarga</b></td><td><b>Primer</b> (pertama &amp; utama)</td><td>Mengajarkan sopan santun, agama, kebiasaan dasar</td><td>Diajari salim dan berterima kasih</td></tr>
+<tr><td>Sekolah</td><td>Sekunder</td><td>Disiplin, ilmu, aturan</td><td>Upacara, piket</td></tr>
+<tr><td>Teman sebaya</td><td>Sekunder</td><td>Kerja sama, pergaulan</td><td>Kelompok bermain</td></tr>
+<tr><td>Media massa</td><td>Sekunder</td><td>Informasi, nilai baru</td><td>TV, internet, medsos</td></tr>
+<tr><td>Masyarakat</td><td>Sekunder</td><td>Adat dan aturan lingkungan</td><td>Kerja bakti RT</td></tr>
+</table>
+<div class="rumus">Lingkungan pertama tempat anak belajar sopan santun = KELUARGA (agen sosialisasi primer).</div>
+<div class="tip"><b>Trik:</b> Primer = <b>P</b>ertama = <b>P</b>apa-<b>M</b>ama (keluarga). Sekunder = sesudahnya.</div>
+
+<h3>3. Norma sosial <span class="kisi">PG 7, Uraian 2</span></h3>
+<div class="def">Norma adalah aturan yang mengatur sikap dan perilaku dalam kehidupan bermasyarakat.</div>
+<table>
+<tr><th>Norma</th><th>Dasar</th><th>Sanksi</th><th>Contoh</th></tr>
+<tr><td>Agama</td><td>Ajaran agama</td><td>Dosa (dari Tuhan)</td><td>Salat, tidak berbohong</td></tr>
+<tr><td>Kesusilaan</td><td>Hati nurani</td><td>Rasa bersalah/malu</td><td>Jujur, menolong</td></tr>
+<tr><td>Kesopanan</td><td>Kebiasaan sopan</td><td>Dicela, dikucilkan</td><td>Salam ke guru, tidak memotong bicara</td></tr>
+<tr><td>Hukum</td><td>Aturan tertulis resmi</td><td>Denda, hukuman (tegas)</td><td>Tidak mencuri, patuh lalu lintas</td></tr>
+</table>
+<div class="rumus">AKKH = Agama – Kesusilaan – Kesopanan – Hukum. Sanksi paling tegas = HUKUM.</div>
+<h4>Contoh aturan sekolah (Uraian 2, tulis 3)</h4>
+<ol>
+<li>Memakai seragam sesuai ketentuan.</li>
+<li>Datang tepat waktu.</li>
+<li>Membuang sampah pada tempatnya / melaksanakan piket kebersihan.</li>
+<li>Menghormati guru dan teman.</li>
+<li>Tidak berkelahi atau mengejek teman.</li>
+</ol>
+<div class="ex"><b>Aturan terkait kebersihan (PG 7):</b> membuang sampah pada tempatnya, piket kelas, tidak mencoret dinding. Aturan seragam atau tepat waktu <b>tidak</b> berkaitan langsung dengan kebersihan.</div>
+
+<h3>4. Interaksi sosial <span class="kisi">PG 8, PG 9, Isian 9</span></h3>
+<div class="def">Interaksi sosial adalah hubungan timbal balik antar individu atau kelompok yang saling memengaruhi.</div>
+<div class="rumus">Syarat interaksi sosial = KONTAK SOSIAL + KOMUNIKASI</div>
+<table>
+<tr><th>Jenis</th><th>Arti</th><th>Bentuk</th><th>Contoh</th></tr>
+<tr><td><b>Asosiatif</b> (positif)</td><td>Menuju kesatuan/kerja sama</td><td>Kerja sama, akomodasi, asimilasi, akulturasi</td><td>Kerja bakti, gotong royong</td></tr>
+<tr><td><b>Disosiatif</b> (negatif)</td><td>Menuju perpecahan</td><td>Persaingan, kontravensi, pertentangan/konflik</td><td>Pertengkaran, perkelahian</td></tr>
+</table>
+<h4>Penjelasan bentuk</h4>
+<ul>
+<li><b>Kerja sama</b>: bekerja bersama untuk tujuan bersama. Contoh: kerja bakti, kerja kelompok.</li>
+<li><b>Akomodasi</b>: menyelesaikan perselisihan agar tercapai kesepakatan. Contoh: mediasi/musyawarah.</li>
+<li><b>Asimilasi</b>: pembauran budaya hingga budaya asli bisa melebur.</li>
+<li><b>Akulturasi</b>: percampuran dua budaya, tapi budaya asli masih terlihat.</li>
+<li><b>Persaingan</b>: berlomba meraih sesuatu (bisa sehat).</li>
+<li><b>Kontravensi</b>: sikap menentang secara tersembunyi (menyindir, curiga).</li>
+<li><b>Pertentangan/konflik</b>: pertikaian terbuka.</li>
+</ul>
+<div class="ex"><b>PG 8:</b> kotak pertama = kerja bakti → <b>kerja sama (asosiatif)</b>. Kotak kedua = pertengkaran → disosiatif.<br>
+<b>Isian 9:</b> siswa membersihkan kelas bersama → <b>kerja sama</b>.</div>
+<h4>Manfaat interaksi positif (PG 9)</h4>
+<p>Siswa baru yang disapa teman → merasa diterima, tidak kesepian, mempererat hubungan, memudahkan persahabatan, dan membuat suasana kelas akrab.</p>
+<div class="tip"><b>Trik:</b> asosiatif = <b>A</b>kur (menyatu), disosiatif = <b>D</b>ipecah (berpisah). Rumus: "K-A-A akur, P-K-P pecah".</div>
+
+<h3>5. Perubahan sosial: perkembangan komunikasi <span class="kisi">PG 11</span></h3>
+<div class="def">Perubahan sosial adalah perubahan pola hidup masyarakat, salah satunya akibat perkembangan teknologi komunikasi.</div>
+<p><b>Urutan:</b> surat → telepon → pesan digital (makin cepat dan praktis).</p>
+<table>
+<tr><th>Dampak positif</th><th>Dampak negatif</th></tr>
+<tr><td>Informasi cepat tersebar</td><td>Hoaks mudah menyebar</td></tr>
+<tr><td>Komunikasi mudah, murah, jarak jauh</td><td>Kecanduan gawai</td></tr>
+<tr><td>Belajar dan kerja lebih efisien</td><td>Berkurang tatap muka</td></tr>
+</table>
+<div class="rumus">Dampak positif komunikasi modern = CEPAT, MUDAH, LUAS jangkauan.</div>
+
+<h3>6. Menghargai perbedaan &amp; perundungan <span class="kisi">PG 14, Uraian 5</span></h3>
+<div class="def">Indonesia beragam suku, agama, ras, budaya. Semboyannya Bhinneka Tunggal Ika (berbeda-beda tetapi tetap satu).</div>
+<h4>Respons terhadap perundungan (diejek karena daerah asal)</h4>
+<ul>
+<li>Tidak ikut mengejek.</li>
+<li>Menegur pelaku dengan sopan.</li>
+<li>Mendampingi/menolong korban.</li>
+<li>Melapor ke guru jika berlanjut.</li>
+</ul>
+<div class="tip">Jawaban PG 14 paling tepat adalah sikap yang <b>menghargai perbedaan</b> dan <b>membela korban</b>, bukan ikut menertawakan atau diam saja.</div>
+<h4>Alasan pentingnya saling menghargai (Uraian 5, tulis 2)</h4>
+<ol>
+<li>Menjaga <b>persatuan</b> dan mencegah konflik antar teman.</li>
+<li>Menciptakan suasana kelas yang <b>rukun dan nyaman</b>, sehingga bisa bekerja sama dan belajar bersama.</li>
+<li>(Tambahan) Memperkaya wawasan karena belajar budaya lain.</li>
+</ol>
+<div class="tip"><b>Singkatan: "P-R-K"</b> = <b>P</b>ersatuan, <b>R</b>ukun, <b>K</b>ekayaan budaya.</div>
+</section>
+
+<!-- ================= EKONOMI ================= -->
+<section id="ekonomi">
+<h2>BAGIAN C — Ekonomi: Kebutuhan, Kelangkaan, Prioritas</h2>
+
+<h3>1. Kebutuhan manusia <span class="kisi">PG 5, Isian 5</span></h3>
+<table>
+<tr><th>Tingkat</th><th>Arti</th><th>Contoh</th></tr>
+<tr><td><b>Primer</b> (pokok)</td><td>Wajib terpenuhi untuk bertahan hidup</td><td><b>Sandang</b> (pakaian), <b>Pangan</b> (makanan), <b>Papan</b> (tempat tinggal)</td></tr>
+<tr><td>Sekunder</td><td>Pelengkap, menunjang hidup lebih nyaman</td><td>Sepeda, kulkas, radio</td></tr>
+<tr><td>Tersier</td><td>Mewah, kebutuhan tambahan</td><td>Perhiasan, mobil mewah, game premium</td></tr>
+</table>
+<div class="rumus">Makanan + pakaian + tempat tinggal = KEBUTUHAN PRIMER (pokok)</div>
+<div class="ex"><b>PG 5:</b> beras, seragam, game. Untuk "makan sehari-hari" → <b>beras</b> (pangan, primer).<br>
+<b>Isian 5:</b> makanan, pakaian, tempat tinggal → kebutuhan <b>primer/pokok</b>.</div>
+
+<h3>2. Kelangkaan <span class="kisi">Isian 10</span></h3>
+<div class="def">Kelangkaan terjadi karena <b>kebutuhan manusia tidak terbatas</b>, sedangkan <b>alat pemuas kebutuhan terbatas</b>.</div>
+<div class="rumus">KEBUTUHAN BANYAK + PERSEDIAAN TERBATAS = KELANGKAAN</div>
+<ul>
+<li>Penyebab: sumber daya terbatas, jumlah penduduk bertambah, distribusi tidak merata.</li>
+<li>Akibat: harga naik, orang harus memilih (membuat pilihan).</li>
+</ul>
+
+<h3>3. Skala prioritas &amp; keputusan <span class="kisi">PG 6, 12, 15</span></h3>
+<div class="def">Skala prioritas adalah daftar kebutuhan yang disusun dari yang paling penting/mendesak ke yang kurang penting.</div>
+<div class="rumus">Urutan: MENDESAK → PENTING → KEINGINAN (M-P-K)</div>
+<div class="ex"><b>PG 12:</b> uang saku terbatas. Pilih mendahulukan <b>kebutuhan penting</b> (misal alat tulis, ongkos sekolah, makan) daripada jajan berlebihan atau game.<br>
+<b>PG 15:</b> dana sekolah terbatas. Keputusan paling bertanggung jawab = membiayai <b>kebutuhan paling mendesak</b> (misal memperbaiki atap kelas bocor), bukan membeli hiasan atau barang yang belum perlu.</div>
+<h4>Cara memutuskan (rumus ringkas)</h4>
+<ol>
+<li>Tulis semua pilihan.</li>
+<li>Tandai mana yang <b>mendesak</b> dan <b>wajib</b>.</li>
+<li>Hitung dana yang ada.</li>
+<li>Dahulukan yang mendesak, tunda yang hanya keinginan.</li>
+</ol>
+<div class="tip"><b>Trik:</b> "Butuh dulu, baru ingin."</div>
+<h4>Membaca diagram batang pengeluaran (PG 6)</h4>
+<div class="rumus">Pengeluaran TERBESAR = batang yang PALING TINGGI.</div>
+<div class="ex">Misal batang: makan 40%, listrik 20%, transportasi 15%, sekolah 25% → terbesar = makan (batang tertinggi).</div>
+
+<h3>4. Kegiatan &amp; pelaku ekonomi <span class="kisi">PG 10</span></h3>
+<div class="rumus">PRODUKSI → DISTRIBUSI → KONSUMSI</div>
+<table>
+<tr><th>Kegiatan</th><th>Pelaku</th><th>Contoh</th></tr>
+<tr><td>Produksi (menghasilkan)</td><td>Produsen: <b>petani</b></td><td>Menanam padi</td></tr>
+<tr><td>Distribusi (menyalurkan)</td><td>Distributor: <b>pedagang</b></td><td>Menjual beras dari desa ke pasar</td></tr>
+<tr><td>Konsumsi (menggunakan)</td><td>Konsumen: <b>pembeli</b></td><td>Membeli beras untuk dimasak</td></tr>
+</table>
+<div class="tip"><b>PG 10:</b> pelaku distribusi = <b>pedagang</b>.<br><b>Trik:</b> "Petani <b>P</b>roduksi, <b>P</b>edagang <b>D</b>istribusi, <b>P</b>embeli <b>K</b>onsumsi".</div>
+</section>
+
+<!-- ================= LINGKUNGAN ================= -->
+<section id="lingkungan">
+<h2>BAGIAN D — Lingkungan: Alam, Pencemaran, Pelestarian</h2>
+
+<h3>1. Lingkungan alami vs buatan <span class="kisi">PG 16</span></h3>
+<table>
+<tr><th>Lingkungan alami</th><th>Lingkungan buatan</th></tr>
+<tr><td>Terbentuk sendiri oleh alam</td><td>Dibuat atau dibangun manusia</td></tr>
+<tr><td>Gunung, hutan, laut, sungai, danau</td><td><b>Waduk</b>, bendungan, jalan, sawah, taman kota</td></tr>
+</table>
+<div class="rumus">PG 16: gunung, waduk, hutan → yang BUATAN = WADUK.</div>
+<div class="tip"><b>Trik:</b> kalau ada kata "bangun/buat" (waduk, bendungan, kanal) → buatan.</div>
+
+<h3>2. Potensi lingkungan: sumber daya laut <span class="kisi">PG 17</span></h3>
+<p>Aktivitas ekonomi yang cocok dengan potensi <b>laut</b>:</p>
+<ul>
+<li>Menangkap ikan (nelayan).</li>
+<li>Budidaya rumput laut dan tambak.</li>
+<li>Produksi garam.</li>
+<li>Wisata bahari dan pelayaran.</li>
+</ul>
+<div class="tip"><b>Cocokkan:</b> kebun → pertanian/perkebunan, hutan → hasil hutan/kayu lestari, laut → <b>perikanan</b>.</div>
+
+<h3>3. Sumber daya alam <span class="kisi">PG 23</span></h3>
+<table>
+<tr><th>Terbarukan</th><th>Tidak terbarukan</th></tr>
+<tr><td>Bisa pulih/diperbarui</td><td>Habis, butuh jutaan tahun</td></tr>
+<tr><td>Air, tumbuhan, hewan, matahari, angin</td><td>Minyak bumi, batu bara, gas alam, bahan tambang</td></tr>
+</table>
+<div class="rumus">Air &amp; tumbuhan = TERBARUKAN, tetapi hanya jika DIKELOLA LESTARI (tidak berlebihan, ada penanaman/konservasi kembali).</div>
+
+<h3>4. Pencemaran lingkungan <span class="kisi">PG 13, 24, Uraian 3</span></h3>
+<div class="def">Pencemaran adalah masuknya zat/energi yang merusak ke dalam lingkungan sehingga kualitasnya turun.</div>
+<h4>Penyebab (Uraian 3, tulis 3)</h4>
+<ol>
+<li><b>Limbah rumah tangga</b> (sampah, deterjen, limbah domestik).</li>
+<li><b>Limbah industri</b> (pabrik buang limbah tanpa diolah).</li>
+<li><b>Asap kendaraan dan pembakaran</b> (polusi udara).</li>
+<li>Pemakaian pestisida/pupuk berlebihan dan membuang sampah sembarangan.</li>
+</ol>
+<div class="tip"><b>Singkatan: "R-I-A"</b> = <b>R</b>umah tangga, <b>I</b>ndustri, <b>A</b>sap kendaraan.</div>
+<h4>Akibat</h4>
+<ul>
+<li><b>Sungai penuh sampah (PG 13):</b> air kotor/tercemar, ikan mati, banjir, penyakit, air bersih berkurang.</li>
+<li><b>Limbah domestik ke sungai (PG 24):</b> kualitas air turun (keruh, bau, tidak layak pakai).</li>
+</ul>
+
+<h3>5. Perilaku membuang sampah <span class="kisi">PG 27, Uraian 4</span></h3>
+<h4>Contoh jawaban Uraian 4 (membuang sampah sembarangan)</h4>
+<div class="ex"><b>Penilaian:</b> tindakan tersebut <b>tidak benar</b> (keliru).<br>
+<b>Alasan:</b> sampah mencemari lingkungan, mengotori kelas/halaman, menyumbat saluran air, dan menimbulkan penyakit.<br>
+<b>Cara mengatasi:</b> menegur dengan sopan, menyediakan tempat sampah, piket kebersihan, kampanye sekolah, membiasakan membuang sampah pada tempatnya dan memilah sampah.</div>
+<div class="rumus">Rumus jawab uraian evaluasi: PENILAIAN + ALASAN + SOLUSI (P-A-S).</div>
+<h4>Tindakan mendukung kebersihan (PG 27)</h4>
+<ul>
+<li>Membuang sampah pada tempatnya.</li>
+<li>Memilah sampah organik dan anorganik.</li>
+<li>Kerja bakti membersihkan lingkungan.</li>
+</ul>
+
+<h3>6. Kelangkaan air <span class="kisi">PG 25</span></h3>
+<div class="def">Ketersediaan air menurun karena pemakaian berlebihan, pencemaran, rusaknya daerah resapan (hutan gundul), dan kebocoran.</div>
+<div class="ex"><b>PG 25:</b> grafik air makin turun. Langkah awal paling tepat = <b>menghemat air</b> dan <b>menelusuri penyebab</b> (cek kebocoran, pemakaian boros, kerusakan sumber air).</div>
+<div class="tip"><b>Rumus:</b> HEMAT + CARI PENYEBAB dulu, baru solusi besar.</div>
+
+<h3>7. Longsor <span class="kisi">PG 18</span></h3>
+<h4>Upaya mengurangi risiko tanah longsor</h4>
+<ul>
+<li>Menanam pohon di lereng (reboisasi).</li>
+<li>Membuat terasering (sengkedan).</li>
+<li>Tidak menebang hutan sembarangan.</li>
+<li>Tidak membangun di lereng curam, dan membuat saluran air (drainase) yang baik.</li>
+</ul>
+<div class="tip"><b>Trik:</b> akar pohon "mengikat" tanah → tanaman = tameng longsor.</div>
+
+<h3>8. Pembangunan berkelanjutan <span class="kisi">PG 26</span></h3>
+<div class="def">Pembangunan yang memenuhi kebutuhan saat ini <b>tanpa mengorbankan</b> kebutuhan generasi mendatang.</div>
+<div class="ex"><b>PG 26:</b> membuka lahan pertanian dekat hutan. Tindakan yang tepat = <b>mengikuti aturan/izin</b> dan <b>tidak merusak kawasan lindung</b> (tidak membakar, tidak menebang hutan lindung).</div>
+<div class="rumus">Berkelanjutan = EKONOMI jalan + LINGKUNGAN terjaga + AKAN DATANG tetap bisa pakai.</div>
+
+<h3>9. Keragaman lingkungan &amp; mata pencaharian <span class="kisi">PG 28</span></h3>
+<table>
+<tr><th>Wilayah</th><th>Kondisi alam</th><th>Mata pencaharian</th></tr>
+<tr><td>Pegunungan</td><td>Sejuk, tanah subur</td><td>Petani sayur, teh, kebun</td></tr>
+<tr><td>Pesisir</td><td>Dekat laut</td><td>Nelayan, tambak, petani garam</td></tr>
+</table>
+<div class="rumus">Pekerjaan beda karena KONDISI ALAM / FAKTOR LINGKUNGAN berbeda.</div>
+
+<h3>10. Program lingkungan <span class="kisi">PG 29, 30</span></h3>
+<div class="ex"><b>PG 29 (sumbatan saluran air oleh sampah):</b> program paling tepat memuat <b>penanganan</b> (kerja bakti bersihkan saluran) <b>dan pencegahan</b> (kampanye tidak buang sampah sembarangan, sediakan tempat sampah).<br><br>
+<b>PG 30 (program OSIS kurangi plastik):</b> pilih program yang paling <b>lengkap</b>: ada <b>fasilitas</b> (tempat sampah terpilah, tempat isi ulang air), <b>kampanye</b> (poster, sosialisasi), dan <b>evaluasi rutin</b>.</div>
+<div class="rumus">Program terbaik = FASILITAS + KAMPANYE + EVALUASI RUTIN (F-K-E). Penanganan + pencegahan.</div>
+<div class="warn">Pada soal C5 ("menilai/mengevaluasi"), jawaban yang <b>paling lengkap dan berkelanjutan</b> hampir selalu yang benar. Hindari opsi yang hanya sekali kegiatan.</div>
+</section>
+
+<!-- ================= SEJARAH ================= -->
+<section id="sejarah">
+<h2>BAGIAN E — Sejarah: Zaman Geologi dan Praaksara</h2>
+
+<h3>1. Zaman geologi <span class="kisi">Isian 8</span></h3>
+<table>
+<tr><th>Zaman</th><th>Ciri</th></tr>
+<tr><td><b>Arkeozoikum</b></td><td>Tertua, belum ada kehidupan</td></tr>
+<tr><td><b>Paleozoikum</b></td><td>Kehidupan awal (ikan, amfibi, tumbuhan sederhana)</td></tr>
+<tr><td><b>Mesozoikum</b></td><td><b>Zaman reptil/dinosaurus</b> (juga burung awal)</td></tr>
+<tr><td><b>Neozoikum</b></td><td>Mamalia berkembang, muncul manusia</td></tr>
+</table>
+<div class="rumus">DINOSAURUS = MESOZOIKUM (zaman sekunder / zaman reptil)</div>
+<div class="tip"><b>Trik:</b> Meso = tengah = "zaman tengah, zaman reptil raksasa". Singkatan A-P-M-N.</div>
+
+<h3>2. Masa praaksara <span class="kisi">PG 19–22, Isian 8</span></h3>
+<div class="def">Praaksara (prasejarah) adalah masa sebelum manusia mengenal tulisan. Pengetahuan tentangnya didapat dari benda peninggalan, bukan tulisan.</div>
+<table>
+<tr><th>Zaman</th><th>Arti</th><th>Ciri kehidupan</th><th>Contoh peninggalan</th></tr>
+<tr><td><b>Paleolitikum</b></td><td>Batu tua</td><td>Nomaden, berburu &amp; meramu, alat kasar</td><td>Kapak perimbas, alat serpih</td></tr>
+<tr><td><b>Mesolitikum</b></td><td>Batu tengah</td><td>Semi menetap, mulai tinggal di gua/tepi pantai</td><td>Kjokkenmoddinger, alat dari tulang</td></tr>
+<tr><td><b>Neolitikum</b></td><td>Batu muda</td><td>Bercocok tanam, <b>menetap</b>, alat halus</td><td>Kapak persegi, gerabah</td></tr>
+<tr><td><b>Megalitikum</b></td><td>Batu besar</td><td>Kepercayaan pada arwah leluhur</td><td>Menhir, dolmen, punden berundak</td></tr>
+</table>
+<div class="rumus">URUTAN: Paleo → Meso → Neo → Mega (P-M-N-M). Alat makin halus, hidup makin menetap.</div>
+<div class="warn"><b>PG 19 (kapak batu, gerabah, alat tulang):</b> semuanya <b>hasil budaya praaksara (zaman batu)</b>. Kalau opsi minta periode lebih spesifik, ingat: kapak persegi dan gerabah dikaitkan dengan <b>Neolitikum</b>, alat tulang dengan <b>Mesolitikum</b>. Ikuti opsi yang ada di soal dan buku paketmu.</div>
+
+<h3>3. Pola hidup <span class="kisi">PG 20–22</span></h3>
+<table>
+<tr><th>Istilah</th><th>Arti</th></tr>
+<tr><td><b>Nomaden</b></td><td>Hidup berpindah-pindah mencari makanan</td></tr>
+<tr><td><b>Food gathering</b></td><td>Mengumpulkan makanan (berburu &amp; meramu)</td></tr>
+<tr><td><b>Semi nomaden</b></td><td>Berpindah tapi kadang menetap sementara</td></tr>
+<tr><td><b>Food producing</b></td><td>Menghasilkan makanan sendiri (bercocok tanam, beternak)</td></tr>
+<tr><td><b>Menetap (sedenter)</b></td><td>Tinggal tetap di satu tempat</td></tr>
+</table>
+<div class="rumus">POLA HIDUP: BERBURU/NOMADEN → BERCOCOK TANAM → MENETAP</div>
+<div class="ex"><b>PG 20:</b> manusia berpindah untuk mencari makanan → <b>nomaden</b>.<br>
+<b>PG 21:</b> dampak bercocok tanam → bisa membangun <b>permukiman tetap</b> (desa), tidak perlu berpindah lagi.<br>
+<b>PG 22:</b> urutan berburu–bercocok tanam–menetap → perubahan utama: dari <b>berpindah-pindah menjadi menetap</b>.</div>
+<h4>Dampak bercocok tanam</h4>
+<ul>
+<li>Muncul permukiman tetap/desa.</li>
+<li>Persediaan makanan lebih terjamin.</li>
+<li>Muncul pembagian kerja dan pembuatan gerabah.</li>
+<li>Muncul kehidupan bermasyarakat dan pemimpin.</li>
+</ul>
+<div class="tip"><b>Trik:</b> bercocok tanam = tanamannya "menahan" kita di satu tempat menunggu panen → <b>menetap</b>.</div>
+</section>
+
+<!-- ================= ISIAN ================= -->
+<section id="isian">
+<h2>10 Isian Singkat — Jawaban &amp; Alasan</h2>
+<details><summary>1. Bagan hubungan antaranggota keluarga disebut...</summary><p><b>Silsilah</b> (pohon keluarga). Menggambarkan hubungan orang tua, anak, kakek-nenek.</p></details>
+<details><summary>2. Samudra di sebelah barat dan selatan Indonesia...</summary><p><b>Samudra Hindia.</b></p></details>
+<details><summary>3. Zona waktu Pulau Jawa...</summary><p><b>WIB</b> (Waktu Indonesia Barat, +7 GMT).</p></details>
+<details><summary>4. Bagian peta sebagai penjelas simbol...</summary><p><b>Legenda</b> (keterangan).</p></details>
+<details><summary>5. Makanan, pakaian, tempat tinggal termasuk kebutuhan...</summary><p><b>Primer</b> (pokok): sandang, pangan, papan.</p></details>
+<details><summary>6. Letak berdasarkan garis lintang dan bujur disebut lokasi...</summary><p><b>Absolut</b> (letak astronomis).</p></details>
+<details><summary>7. Pengiriman sayuran dari desa ke pasar kota adalah interaksi...</summary><p><b>Interaksi antarruang</b> (desa–kota).</p></details>
+<details><summary>8. Dinosaurus berkembang pada zaman...</summary><p><b>Mesozoikum.</b></p></details>
+<details><summary>9. Siswa membersihkan kelas bersama adalah bentuk interaksi sosial...</summary><p><b>Kerja sama</b> (asosiatif).</p></details>
+<details><summary>10. Kebutuhan banyak tapi persediaan terbatas disebut...</summary><p><b>Kelangkaan.</b></p></details>
+</section>
+
+<!-- ================= URAIAN ================= -->
+<section id="uraian">
+<h2>5 Uraian — Contoh Jawaban Lengkap</h2>
+
+<details><summary>1. Jelaskan manfaat mempelajari sejarah keluarga!</summary>
+<p>Sejarah keluarga penting dipelajari karena: (1) kita jadi tahu <b>asal-usul</b> dan identitas keluarga; (2) kita bisa <b>menghargai perjuangan</b> kakek-nenek dan orang tua; (3) hubungan antaranggota keluarga makin <b>erat</b>; (4) kita dapat <b>mengambil pelajaran dan teladan</b> dari pengalaman mereka.</p>
+<p><i>Singkatan: A-H-E-P (Asal-usul, Hargai leluhur, Erat hubungan, Pelajaran).</i></p></details>
+
+<details><summary>2. Sebutkan tiga contoh aturan sekolah yang harus ditaati!</summary>
+<p>(1) Memakai seragam sesuai ketentuan. (2) Datang ke sekolah tepat waktu. (3) Membuang sampah pada tempatnya dan melaksanakan piket kelas. (Boleh juga: menghormati guru dan teman, tidak berkelahi.)</p></details>
+
+<details><summary>3. Uraikan tiga penyebab pencemaran!</summary>
+<p>(1) <b>Limbah rumah tangga</b>: sampah, deterjen, dan limbah dibuang ke sungai. (2) <b>Limbah industri</b>: pabrik membuang limbah tanpa diolah. (3) <b>Asap kendaraan/pembakaran</b>: mencemari udara.</p>
+<p><i>Singkatan: R-I-A (Rumah tangga, Industri, Asap).</i></p></details>
+
+<details><summary>4. Nilai tindakan siswa yang membuang sampah sembarangan, beri alasan dan cara mengatasinya!</summary>
+<p><b>Penilaian:</b> tindakan itu <b>tidak benar</b> dan merugikan.<br>
+<b>Alasan:</b> sampah mengotori lingkungan, menyumbat saluran air sehingga bisa banjir, dan menimbulkan penyakit.<br>
+<b>Cara mengatasi:</b> menegur dan menasihati siswa tersebut, menyediakan tempat sampah yang cukup, membuat jadwal piket, dan mengadakan kampanye kebersihan di sekolah.</p>
+<p><i>Rumus: P-A-S (Penilaian, Alasan, Solusi).</i></p></details>
+
+<details><summary>5. Jelaskan dua alasan pentingnya saling menghargai di kelas yang beragam suku dan agama!</summary>
+<p>(1) Agar <b>persatuan terjaga</b> dan tidak terjadi pertengkaran akibat perbedaan. (2) Agar suasana kelas <b>rukun dan nyaman</b> sehingga semua teman bisa belajar dan bekerja sama dengan baik. (Tambahan: perbedaan membuat kita belajar budaya baru.)</p>
+<p><i>Singkatan: P-R-K (Persatuan, Rukun, Kekayaan budaya).</i></p></details>
+</section>
+
+<!-- ================= KUIS ================= -->
+<section id="kuis">
+<h2>Kuis Interaktif (30 soal sesuai kisi-kisi)</h2>
+<p>Klik jawaban. Benar jadi hijau, salah jadi merah.</p>
+<div id="quiz"></div>
+<div class="score" id="score">Skor: 0 / 30</div>
+<button class="reset" onclick="resetQuiz()">Ulangi kuis</button>
+</section>
+
+</main>
+
+<footer>Dibuat untuk belajar bareng • <a href="../index.html" style="color:#fdba74">Kembali ke Home</a></footer>
+
+<script>
+const soal=[
+{q:"Arah yang berlawanan dengan utara adalah...",p:["Timur","Selatan","Barat","Tenggara"],b:1},
+{q:"Denah perjalanan rumah–sekolah berfungsi untuk...",p:["Menghitung penduduk","Menunjukkan letak dan rute perjalanan","Menentukan iklim","Menunjukkan harga tanah"],b:1},
+{q:"Peristiwa kehidupan pada garis waktu diurutkan berdasarkan...",p:["Besar kecilnya peristiwa","Waktu terjadinya","Nama pelaku","Tempat kejadian"],b:1},
+{q:"Lingkungan pertama tempat anak belajar sopan santun adalah...",p:["Sekolah","Teman sebaya","Keluarga","Media massa"],b:2},
+{q:"Untuk makan sehari-hari, kebutuhan yang dipilih adalah...",p:["Seragam","Game","Beras","Sepatu baru"],b:2},
+{q:"Pada diagram batang, pengeluaran terbesar ditunjukkan oleh batang yang...",p:["Terendah","Tertinggi","Paling kiri","Paling tipis"],b:1},
+{q:"Aturan sekolah yang berkaitan langsung dengan kebersihan adalah...",p:["Memakai seragam","Datang tepat waktu","Membuang sampah pada tempatnya","Membawa buku"],b:2},
+{q:"Kerja bakti merupakan bentuk interaksi sosial...",p:["Pertentangan","Persaingan","Kerja sama","Kontravensi"],b:2},
+{q:"Siswa baru disapa teman. Manfaatnya bagi hubungan sosial adalah...",p:["Merasa diterima dan hubungan makin akrab","Menjadi takut","Menjadi sombong","Menjauhi teman"],b:0},
+{q:"Pelaku distribusi di antara petani, pedagang, dan pembeli adalah...",p:["Petani","Pedagang","Pembeli","Semua benar"],b:1},
+{q:"Dampak positif perkembangan komunikasi adalah...",p:["Informasi cepat dan mudah diterima","Hoaks bertambah","Kurang tatap muka","Kecanduan gawai"],b:0},
+{q:"Uang saku terbatas. Tindakan yang tepat adalah...",p:["Beli game dulu","Dahulukan kebutuhan penting","Jajan sepuasnya","Menabung tanpa makan"],b:1},
+{q:"Sungai bersih berubah penuh sampah. Akibatnya terhadap air dan ikan adalah...",p:["Air jernih dan ikan banyak","Air tercemar dan ikan mati","Air bertambah segar","Tidak ada perubahan"],b:1},
+{q:"Siswa diejek karena daerah asal. Sikap paling menghargai perbedaan adalah...",p:["Ikut mengejek","Diam saja","Menegur dan membela korban","Menjauhi korban"],b:2},
+{q:"Dana sekolah terbatas. Keputusan paling bertanggung jawab adalah...",p:["Beli hiasan","Perbaiki atap kelas bocor","Beli barang mewah","Tunda semua"],b:1},
+{q:"Yang termasuk lingkungan buatan adalah...",p:["Gunung","Hutan","Waduk","Laut"],b:2},
+{q:"Aktivitas ekonomi yang sesuai potensi laut adalah...",p:["Menebang kayu","Menangkap ikan","Berkebun sayur","Menambang batu bara"],b:1},
+{q:"Tindakan mengurangi risiko tanah longsor adalah...",p:["Menebang pohon di lereng","Menanam pohon di lereng","Membangun di lereng curam","Membuang sampah ke sungai"],b:1},
+{q:"Kapak batu, gerabah, dan alat tulang adalah peninggalan masa...",p:["Praaksara","Modern","Kolonial","Kemerdekaan"],b:0},
+{q:"Pola hidup berpindah untuk mencari makanan disebut...",p:["Menetap","Nomaden","Sedenter","Agraris"],b:1},
+{q:"Peralihan dari berburu ke bercocok tanam memungkinkan...",p:["Hidup berpindah terus","Permukiman tetap","Tidak ada perubahan","Hilangnya makanan"],b:1},
+{q:"Perubahan utama pola hidup: berburu–bercocok tanam–menetap adalah dari...",p:["Menetap menjadi berpindah","Berpindah menjadi menetap","Kota menjadi desa","Laut menjadi darat"],b:1},
+{q:"Air dan tumbuhan termasuk sumber daya...",p:["Tidak terbarukan","Terbarukan, harus dikelola lestari","Habis seketika","Tambang"],b:1},
+{q:"Limbah rumah tangga dibuang ke sungai berakibat...",p:["Kualitas air menurun","Air makin jernih","Ikan bertambah","Sungai makin dalam"],b:0},
+{q:"Grafik air menurun. Langkah awal yang tepat adalah...",p:["Boros air","Hemat air dan telusuri penyebab","Abaikan","Tebang hutan"],b:1},
+{q:"Pembukaan lahan dekat hutan yang berkelanjutan adalah...",p:["Membakar hutan","Mengikuti aturan dan menjaga kawasan lindung","Menebang sebanyak-banyaknya","Menutup izin"],b:1},
+{q:"Tindakan warga yang mendukung kebersihan lingkungan adalah...",p:["Membuang sampah ke got","Kerja bakti membersihkan lingkungan","Membakar sampah plastik","Membiarkan sampah"],b:1},
+{q:"Perbedaan pekerjaan penduduk pegunungan dan pesisir dijelaskan oleh...",p:["Faktor kondisi alam","Warna kulit","Jumlah uang","Nama daerah"],b:0},
+{q:"Program terbaik mengatasi genangan akibat sampah adalah...",p:["Hanya menunggu hujan reda","Kerja bakti bersihkan saluran dan kampanye tidak buang sampah","Menutup saluran","Menambah sampah"],b:1},
+{q:"Rancangan program OSIS kurangi plastik yang paling efektif memuat...",p:["Satu kali kegiatan","Fasilitas, kampanye, dan evaluasi rutin","Hanya poster","Tanpa evaluasi"],b:1}
+];
+const box=document.getElementById('quiz');
+let skor=0,dijawab=0;
+function render(){
+  box.innerHTML='';skor=0;dijawab=0;updateScore();
+  soal.forEach((s,i)=>{
+    const d=document.createElement('div');d.className='q';
+    const p=document.createElement('p');p.textContent=(i+1)+'. '+s.q;d.appendChild(p);
+    s.p.forEach((t,j)=>{
+      const o=document.createElement('button');o.className='opt';o.textContent=t;
+      o.onclick=()=>{
+        if(d.dataset.done)return;d.dataset.done=1;dijawab++;
+        const all=d.querySelectorAll('.opt');
+        if(j===s.b){o.classList.add('ok');skor++;}
+        else{o.classList.add('bad');all[s.b].classList.add('ok');}
+        updateScore();
+      };
+      d.appendChild(o);
+    });
+    box.appendChild(d);
+  });
+}
+function updateScore(){
+  document.getElementById('score').textContent='Skor: '+skor+' / '+soal.length+' (dijawab '+dijawab+')';
+}
+function resetQuiz(){render();window.scrollTo({top:document.getElementById('kuis').offsetTop-60,behavior:'smooth'});}
+render();
+</script>
+</body>
+  </html>
