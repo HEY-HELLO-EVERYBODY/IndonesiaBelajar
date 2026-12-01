@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PJOK VII — SAS Ganjil 2026/2027</title>
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--accent:#22c55e;--ok:#34d399;--warn:#fbbf24;--bad:#f87171}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,Segoe UI,Arial,sans-serif;line-height:1.8}
+header{padding:30px 18px;text-align:center;background:linear-gradient(135deg,#16a34a,#0ea5e9);color:#fff}
+h1{margin:0;font-size:clamp(22px,5vw,34px)}
+header p{margin:8px 0 0;opacity:.95}
+.home{display:inline-block;margin-top:12px;padding:8px 16px;background:rgba(255,255,255,.2);color:#fff;border-radius:999px;text-decoration:none;font-size:14px}
+nav{position:sticky;top:0;z-index:10;background:#0b1220;padding:10px;display:flex;gap:8px;overflow-x:auto;border-bottom:1px solid #334155}
+nav a{white-space:nowrap;color:#86efac;text-decoration:none;padding:6px 12px;background:#1e293b;border-radius:999px;font-size:14px}
+main{max-width:1000px;margin:auto;padding:20px}
+section{background:var(--card);border-radius:16px;padding:22px;margin:22px 0;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+h2{color:var(--accent);margin-top:0}
+h3{color:#a5b4fc;margin:28px 0 8px;padding-top:8px;border-top:1px dashed #334155}
+h3:first-of-type{border-top:0}
+h4{color:#7dd3fc;margin:16px 0 6px}
+ul,ol{padding-left:22px}
+li{margin:8px 0}
+.def{border-left:4px solid #38bdf8;background:rgba(56,189,248,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.tip{border-left:4px solid var(--ok);background:rgba(52,211,153,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.rumus{border-left:4px solid #f472b6;background:rgba(244,114,182,.1);padding:12px 16px;border-radius:8px;margin:12px 0;font-weight:600}
+.warn{border-left:4px solid var(--warn);background:rgba(251,191,36,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.ex{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px 16px;margin:12px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+th,td{border:1px solid #334155;padding:10px;text-align:left;vertical-align:top;min-width:100px}
+th{background:#334155;color:#fff}
+b.k{color:#fde68a}
+details{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:600;color:#7dd3fc}
+.q{background:#0f172a;border:1px solid #334155;border-radius:12px;padding:14px;margin:14px 0}
+.q p{margin:0 0 8px;font-weight:600}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:var(--text);font-size:15px;cursor:pointer}
+.opt:hover{background:#334155}
+.opt.ok{background:rgba(52,211,153,.25);border-color:var(--ok)}
+.opt.bad{background:rgba(248,113,113,.25);border-color:var(--bad)}
+.score{position:sticky;bottom:10px;background:#0b1220;border:1px solid var(--accent);padding:10px 16px;border-radius:999px;text-align:center;margin-top:16px;font-weight:700}
+button.reset{margin-top:10px;padding:10px 18px;border:0;border-radius:999px;background:var(--accent);color:#0f172a;font-weight:700;cursor:pointer}
+footer{text-align:center;color:#94a3b8;font-size:13px;padding:26px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>PJOK VII — SAS Ganjil 2026/2027</h1>
+<p>30 PG • 10 Isian • 5 Uraian • Materi + Pembahasan + Kuis</p>
+<a class="home" href="../index.html">🏠 Kembali ke Home</a>
+</header>
+
+<nav>
+<a href="#peta">Peta Kisi</a>
+<a href="#invasi">Invasi</a>
+<a href="#net">Net</a>
+<a href="#lapangan">Lapangan</a>
+<a href="#silat">Pencak Silat</a>
+<a href="#atletik">Atletik</a>
+<a href="#kebugaran">Kebugaran</a>
+<a href="#kesehatan">Kesehatan</a>
+<a href="#fairplay">Fair Play</a>
+<a href="#pg">30 PG</a>
+<a href="#isian">Isian</a>
+<a href="#uraian">Uraian</a>
+<a href="#kuis">Kuis</a>
+</nav>
+
+<main>
+
+<!-- ================= PETA KISI ================= -->
+<section id="peta">
+<h2>Peta Kisi-kisi (Cek Cepat)</h2>
+<div class="warn">Fokus utama: <b>analisis kesalahan teknik, evaluasi taktik, dan merancang program</b>. Soal C4/C5/C6 paling sering keluar.</div>
+<table>
+<tr><th>No</th><th>Topik</th><th>Kunci singkat</th></tr>
+<tr><td>1</td><td>Sepak bola: umpan mendatar</td><td>Kaki tumpu di samping bola, ayunan kaki ke arah target</td></tr>
+<tr><td>2</td><td>Sepak bola: hentikan bola melambung</td><td>Gunakan paha/kaki, redam gaya (mundurkan kaki)</td></tr>
+<tr><td>3</td><td>Sepak bola: taktik 3 lawan 2</td><td>Operan terobosan lebih efektif daripada menggiring</td></tr>
+<tr><td>4</td><td>Basket: free throw</td><td>Sudut siku 90°, lecutan pergelangan (follow through)</td></tr>
+<tr><td>5</td><td>Basket: operan saat dijaga</td><td>Bounce pass lebih aman daripada atas kepala</td></tr>
+<tr><td>6</td><td>Bola tangan: dribel + operan</td><td>Dribel cepat lalu operan cepat; maksimal 3 langkah</td></tr>
+<tr><td>7</td><td>Kerja sama tim</td><td>Dukung, jangan salahkan; evaluasi bersama</td></tr>
+<tr><td>8</td><td>Voli: passing bawah meleset</td><td>Lengan sejajar, bahu rileks, arahkan ke depan</td></tr>
+<tr><td>9</td><td>Voli: passing atas</td><td>Bola di depan atas dahi, jari terbuka, dorong ke atas</td></tr>
+<tr><td>10</td><td>Voli: servis bawah gagal</td><td>Ayunan lengan terlalu rendah/terlalu tinggi → bola tidak melewati net</td></tr>
+<tr><td>11</td><td>Bulu tangkis: servis panjang</td><td>Saat lawan maju ke net, pakai high deep service</td></tr>
+<tr><td>12</td><td>Bulu tangkis: forehand underhand nyangkut</td><td>Langkah lunge + ayunan raket lebih rendah/lebih maju</td></tr>
+<tr><td>13</td><td>Tenis meja: bola ke kiri</td><td>Backhand drive lebih efektif daripada forehand</td></tr>
+<tr><td>14</td><td>Kasti: pelari di tiang hinggap</td><td>Jika bola dipukul keras, lebih aman bertahan</td></tr>
+<tr><td>15</td><td>Kasti: hak memukul</td><td>Setiap pemain 1x, kecuali pembebas</td></tr>
+<tr><td>15</td><td>Rounders: force out</td><td>Membakar base = force out, bukan menyentuh bola</td></tr>
+<tr><td>16</td><td>Silat: kuda-kuda</td><td>Kuda-kuda depan untuk serangan lurus, belakang untuk bertahan</td></tr>
+<tr><td>17</td><td>Silat: kombinasi</td><td>Langkah geser + tangkisan dalam</td></tr>
+<tr><td>18</td><td>Silat: etika</td><td>Jurus untuk bela diri, bukan menakut-nakuti</td></tr>
+<tr><td>19</td><td>Silat: keseimbangan & emosi</td><td>Latihan keseimbangan + kontrol emosi</td></tr>
+<tr><td>19</td><td>Jalan cepat: rotasi panggul</td><td>Rotasi panggul memperpanjang langkah</td></tr>
+<tr><td>20</td><td>Lari 100m: menegakkan badan cepat</td><td>Hambatan udara besar, gaya dorong berkurang</td></tr>
+<tr><td>21</td><td>Lari 100m: fase finish</td><td>Mencondongkan dada ke depan</td></tr>
+<tr><td>21</td><td>Lompat jauh: awalan</td><td>Kecepatan terkontrol, jangan terlalu cepat</td></tr>
+<tr><td>22</td><td>Tolak peluru: kesalahan</td><td>Melempar seperti kasti → risiko cedera siku</td></tr>
+<tr><td>23</td><td>Tolak peluru: posisi peluru</td><td>Menempel di leher bawah rahang/telinga</td></tr>
+<tr><td>23</td><td>Cooling down</td><td>Mengurangi nyeri otot & pusing</td></tr>
+<tr><td>24</td><td>Latihan lengan</td><td>Push-up, pull-up, dumbbell</td></tr>
+<tr><td>25</td><td>Denyut nadi istirahat</td><td>Semakin rendah = jantung semakin efisien</td></tr>
+<tr><td>26</td><td>Daya tahan kardiorespirasi</td><td>Latihan aerobik 30 menit (jogging, sepeda)</td></tr>
+<tr><td>27</td><td>Faktor pertumbuhan</td><td>Gizi, olahraga, istirahat (bukan genetik)</td></tr>
+<tr><td>28</td><td>Emosi pubertas</td><td>Olahraga → endorfin</td></tr>
+<tr><td>29</td><td>Lemas: teh manis</td><td>Sugar crash, kurang karbo kompleks/protein/serat</td></tr>
+<tr><td>30</td><td>Tidur remaja</td><td>Ideal 8–10 jam</td></tr>
+<tr><td>30</td><td>Self-officiating</td><td>Kesepakatan aturan sebelum main</td></tr>
+</table>
+</section>
+
+<!-- ================= INVASI ================= -->
+<section id="invasi">
+<h2>1. Permainan Invasi</h2>
+<h3>a. Sepak Bola</h3>
+<h4>1. Umpan mendatar jarak dekat</h4>
+<div class="def">Kaki tumpu di samping bola, kaki ayun mengarah target. Kalau meleset, biasanya kaki tumpu salah posisi atau ayunan tidak lurus.</div>
+<div class="rumus">KAKI TUMPU BENAR + AYUNAN LURUS = UMPAN AKURAT</div>
+<h4>2. Menghentikan bola melambung</h4>
+<div class="def">Gunakan paha atau kaki, lalu redam gaya dengan menarik kaki sedikit ke belakang.</div>
+<div class="rumus">SENTUH + REDAM = BOLA BERHENTI</div>
+<h4>3. Taktik 3 lawan 2</h4>
+<div class="def">Operan terobosan lebih efektif daripada menggiring, karena menciptakan ruang.</div>
+<div class="rumus">OPERAN TEROBOSAN > MENGGIRING (saat 3v2)</div>
+<h3>b. Bola Basket</h3>
+<h4>4. Free throw</h4>
+<div class="def">Sudut siku ±90°, lecutan pergelangan tangan (follow through).</div>
+<div class="rumus">SIKU 90° + LECUTAN PERGELANGAN = AKURAT</div>
+<h4>5. Operan saat dijaga ketat</h4>
+<div class="def">Bounce pass lebih aman daripada operan atas kepala.</div>
+<div class="rumus">DIJAGA KETAT → BOUNCE PASS</div>
+<h3>c. Bola Tangan</h3>
+<h4>6. Dribel + operan cepat</h4>
+<div class="def">Dribel cepat untuk mendekat, lalu operan cepat untuk serangan. Maksimal 3 langkah sebelum operan/dribel.</div>
+<div class="rumus">DRIBEL → OPERAN CEPAT (maks 3 langkah)</div>
+<h3>d. Belajar Melalui Gerak</h3>
+<h4>7. Kerja sama tim</h4>
+<div class="def">Saat kebobolan, dukung anggota, jangan salahkan. Evaluasi bersama.</div>
+<div class="rumus">DUKUNG > SALAHKAN</div>
+</section>
+
+<!-- ================= NET ================= -->
+<section id="net">
+<h2>2. Permainan Net</h2>
+<h3>a. Bola Voli</h3>
+<h4>8. Passing bawah meleset</h4>
+<div class="def">Lengan harus sejajar, bahu rileks. Kalau pantul ke samping, lengan tidak sejajar.</div>
+<div class="rumus">LENGAN SEJAJAR + BAHU RILEKS = PASSING BENAR</div>
+<h4>9. Passing atas</h4>
+<div class="def">Bola di depan atas dahi, jari terbuka, dorong ke atas.</div>
+<div class="rumus">DEPAN ATAS DAHI + DORONG KE ATAS</div>
+<h4>10. Servis bawah gagal</h4>
+<div class="def">Kalau bola tidak melewati net, biasanya ayunan terlalu rendah atau bola terlalu rendah saat dilempar.</div>
+<div class="rumus">AYUNAN TERLALU RENDAH = GAGAL</div>
+<h3>b. Bulu Tangkis</h3>
+<h4>11. Servis panjang</h4>
+<div class="def">Saat lawan maju ke net, pakai high deep service (servis panjang).</div>
+<div class="rumus">LAWAN MAJU → SERVIS PANJANG</div>
+<h4>12. Forehand underhand nyangkut</h4>
+<div class="def">Gunakan langkah lunge + ayunan raket lebih rendah/maju.</div>
+<div class="rumus">LUNGE + AYUNAN RENDAH = TIDAK NYANGKUT</div>
+<h3>c. Tenis Meja</h3>
+<h4>13. Bola ke kiri</h4>
+<div class="def">Backhand drive lebih efektif daripada memaksakan forehand.</div>
+<div class="rumus">BOLA KIRI → BACKHAND DRIVE</div>
+</section>
+
+<!-- ================= LAPANGAN ================= -->
+<section id="lapangan">
+<h2>3. Permainan Lapangan</h2>
+<h3>a. Kasti</h3>
+<h4>14. Pelari di tiang hinggap</h4>
+<div class="def">Jika bola dipukul keras, lebih aman bertahan di tiang hinggap.</div>
+<div class="rumus">BOLA KERAS → BERTAHAN</div>
+<h4>15. Hak memukul</h4>
+<div class="def">Setiap pemain 1x, kecuali pembebas.</div>
+<div class="rumus">1 PEMAIN = 1 PEMUKULAN (kecuali pembebas)</div>
+<h3>b. Rounders</h3>
+<h4>15. Force out</h4>
+<div class="def">Membakar base = force out, bukan menyentuh bola.</div>
+<div class="rumus">MEMBAKAR BASE = FORCE OUT</div>
+</section>
+
+<!-- ================= SILAT ================= -->
+<section id="silat">
+<h2>4. Pencak Silat</h2>
+<h3>16. Kuda-kuda</h3>
+<div class="def">Kuda-kuda depan untuk serangan lurus, belakang untuk bertahan.</div>
+<div class="rumus">SERANGAN LURUS → KUDA-KUDA DEPAN</div>
+<h3>17. Kombinasi</h3>
+<div class="def">Langkah geser + tangkisan dalam untuk hadang pukulan ke ulu hati.</div>
+<div class="rumus">GESER + TANGKISAN DALAM</div>
+<h3>18. Etika</h3>
+<div class="def">Jurus untuk bela diri, bukan menakut-nakuti.</div>
+<div class="rumus">JURUS = BELA DIRI, BUKAN INTIMIDASI</div>
+<h3>19. Keseimbangan & emosi</h3>
+<div class="def">Latihan keseimbangan + kontrol emosi.</div>
+<div class="rumus">KESEIMBANGAN + EMOSI TERKENDALI</div>
+</section>
+
+<!-- ================= ATLETIK ================= -->
+<section id="atletik">
+<h2>5. Atletik</h2>
+<h3>a. Jalan Cepat</h3>
+<h4>19. Rotasi panggul</h4>
+<div class="def">Rotasi panggul memperpanjang langkah dan efisiensi gerak.</div>
+<div class="rumus">ROTASI PANGGUL = LANGKAH PANJANG</div>
+<h3>b. Lari 100m</h3>
+<h4>20. Menegakkan badan terlalu cepat</h4>
+<div class="def">Hambatan udara besar, gaya dorong horizontal berkurang.</div>
+<div class="rumus">TERLALU CEPAT MENEGAK = LAMBAT</div>
+<h4>21. Fase finish</h4>
+<div class="def">Mencondongkan dada ke depan untuk sentuh pita.</div>
+<div class="rumus">DADA MAJU = FINISH</div>
+<h3>c. Lompat Jauh</h3>
+<h4>21. Awalan</h4>
+<div class="def">Kecepatan terkontrol, jangan terlalu cepat sampai ragu di papan tolakan.</div>
+<div class="rumus">AWALAN TERKENDALI = LOMPATAN BAIK</div>
+<h3>d. Tolak Peluru</h3>
+<h4>22. Kesalahan</h4>
+<div class="def">Melempar seperti kasti → risiko cedera siku.</div>
+<div class="rumus">MELEMPAR = RISIKO CEDERA</div>
+<h4>23. Posisi peluru</h4>
+<div class="def">Menempel di leher bawah rahang/telinga.</div>
+<div class="rumus">PELURU DI LEHER = SIAP TOLAK</div>
+</section>
+
+<!-- ================= KEBUGARAN ================= -->
+<section id="kebugaran">
+<h2>6. Kebugaran Jasmani</h2>
+<h3>23. Cooling down</h3>
+<div class="def">Mengurangi nyeri otot & pusing setelah berhenti mendadak.</div>
+<div class="rumus">COOLING DOWN = NYERI OTOT ↓</div>
+<h3>24. Latihan lengan</h3>
+<div class="def">Push-up, pull-up, dumbbell untuk kekuatan lengan.</div>
+<div class="rumus">PUSH-UP/PULL-UP = KUAT LENGGAN</div>
+<h3>25. Denyut nadi istirahat</h3>
+<div class="def">Semakin rendah = jantung semakin efisien.</div>
+<div class="rumus">NADI RENDAH = JANTUNG EFEISIEN</div>
+<h3>26. Daya tahan kardiorespirasi</h3>
+<div class="def">Latihan aerobik 30 menit (jogging, sepeda).</div>
+<div class="rumus">AEROBIK 30 MENIT = DAYA TAHAN ↑</div>
+<h4>Isian: Plank</h4>
+<div class="def">Latihan inti menahan badan lurus bertumpu siku 30 detik = <b>Plank</b>.</div>
+</section>
+
+<!-- ================= KESEHATAN ================= -->
+<section id="kesehatan">
+<h2>7. Hidup Menyehatkan</h2>
+<h3>27. Faktor pertumbuhan</h3>
+<div class="def">Gizi, olahraga, istirahat (bukan genetik).</div>
+<div class="rumus">GIZI + OLAHRAGA + ISTIRAHAT = TUMBUH OPTIMAL</div>
+<h3>28. Emosi pubertas</h3>
+<div class="def">Olahraga → endorfin → emosi lebih stabil.</div>
+<div class="rumus">OLAHRAGA → ENDORFIN</div>
+<h3>29. Lemas: teh manis</h3>
+<div class="def">Sugar crash, kurang karbo kompleks/protein/serat.</div>
+<div class="rumus">TEH MANIS = SUGAR CRASH</div>
+<h3>30. Tidur remaja</h3>
+<div class="def">Ideal 8–10 jam.</div>
+<div class="rumus">8–10 JAM = TIDUR IDEAL</div>
+<h4>Uraian: begadang</h4>
+<div class="def">Dampak: konsentrasi turun, imun lemah. Solusi: tidur teratur, kurangi layar, olahraga ringan.</div>
+</section>
+
+<!-- ================= FAIR PLAY ================= -->
+<section id="fairplay">
+<h2>8. Kepemimpinan & Fair Play</h2>
+<h3>30. Self-officiating</h3>
+<div class="def">Kesepakatan aturan sebelum main agar tidak bertengkar.</div>
+<div class="rumus">KESEPAKATAN = FAIR PLAY</div>
+</section>
+
+<!-- ================= 30 PG ================= -->
+<section id="pg">
+<h2>30 Pilihan Ganda + Pembahasan</h2>
+<details><summary>1. Umpan mendatar meleset, penyebab utama?</summary><p><b>Kaki tumpu salah posisi / ayunan tidak lurus.</b> Perbaiki posisi kaki tumpu di samping bola dan ayunan lurus ke target.</p></details>
+<details><summary>2. Menghentikan bola melambung setinggi paha?</summary><p><b>Gunakan paha/kaki + redam gaya.</b> Sentuh bola lalu tarik kaki sedikit ke belakang.</p></details>
+<details><summary>3. Taktik 3 lawan 2?</summary><p><b>Operan terobosan.</b> Lebih efektif menciptakan ruang daripada menggiring.</p></details>
+<details><summary>4. Free throw membentur bibir depan ring?</summary><p><b>Sudut siku & lecutan pergelangan.</b> Perbaiki sudut siku ±90° dan follow through.</p></details>
+<details><summary>5. Operan saat dijaga ketat?</summary><p><b>Bounce pass.</b> Lebih aman daripada operan atas kepala.</p></details>
+<details><summary>6. Kombinasi dribel + operan bola tangan?</summary><p><b>Dribel cepat lalu operan cepat.</b> Maksimal 3 langkah.</p></details>
+<details><summary>7. Tim menyalahkan 1 anggota setelah kebobolan?</summary><p><b>Dukung & evaluasi bersama.</b> Jangan salahkan, bangun semangat.</p></details>
+<details><summary>8. Passing bawah pantul ke samping?</summary><p><b>Lengan tidak sejajar / bahu tegang.</b> Perbaiki sejajar & rileks.</p></details>
+<details><summary>9. Passing atas untuk mengarahkan serangan?</summary><p><b>Bola di depan atas dahi, dorong ke atas.</b> Jari terbuka, pergelangan kuat.</p></details>
+<details><summary>10. Servis bawah gagal?</summary><p><b>Ayunan terlalu rendah / bola terlalu rendah.</b> Perbaiki tinggi lambungan & ayunan.</p></details>
+<details><summary>11. Lawan maju ke net, servis apa?</summary><p><b>High deep service (servis panjang).</b> Menjauhkan lawan dari net.</p></details>
+<details><summary>12. Forehand underhand nyangkut di net?</summary><p><b>Langkah lunge + ayunan lebih rendah.</b> Perbaiki posisi & ayunan.</p></details>
+<details><summary>13. Bola ke sisi kiri, pukulan?</summary><p><b>Backhand drive.</b> Lebih efektif daripada forehand.</p></details>
+<details><summary>14. Pelari di tiang hinggap, bola dipukul keras?</summary><p><b>Bertahan.</b> Lebih aman daripada lari.</p></details>
+<details><summary>15. Hak memukul di kasti?</summary><p><b>1x per pemain, kecuali pembebas.</b></p></details>
+<details><summary>15. Rounders: membakar base?</summary><p><b>Force out.</b> Bukan menyentuh bola.</p></details>
+<details><summary>16. Kuda-kuda saat diserang lurus?</summary><p><b>Kuda-kuda depan.</b> Menjaga keseimbangan.</p></details>
+<details><summary>17. Kombinasi hadang pukulan ulu hati?</summary><p><b>Langkah geser + tangkisan dalam.</b></p></details>
+<details><summary>18. Jurus untuk menakut-nakuti?</summary><p><b>Melanggar kode etik.</b> Jurus untuk bela diri.</p></details>
+<details><summary>19. Sering kehilangan keseimbangan tendangan + emosi?</summary><p><b>Latihan keseimbangan + kontrol emosi.</b></p></details>
+<details><summary>19. Fungsi rotasi panggul jalan cepat?</summary><p><b>Memperpanjang langkah & efisiensi.</b></p></details>
+<details><summary>20. Menegakkan badan terlalu cepat di 100m?</summary><p><b>Hambatan udara besar, gaya dorong berkurang.</b></p></details>
+<details><summary>21. Fase terakhir 100m?</summary><p><b>Mencondongkan dada ke depan.</b> Sentuh pita.</p></details>
+<details><summary>21. Lompat jauh: awalan terlalu cepat?</summary><p><b>Ragu di papan tolakan.</b> Kecepatan harus terkontrol.</p></details>
+<details><summary>22. Tolak peluru seperti kasti?</summary><p><b>Risiko cedera siku.</b> Teknik tolak, bukan lempar.</p></details>
+<details><summary>23. Posisi peluru saat tolak?</summary><p><b>Menempel di leher bawah rahang/telinga.</b></p></details>
+<details><summary>23. Cooling down untuk?</summary><p><b>Mengurangi nyeri otot & pusing.</b></p></details>
+<details><summary>24. Latihan penguat lengan untuk kelenturan bagus tapi kekuatan lemah?</summary><p><b>Push-up, pull-up, dumbbell.</b></p></details>
+<details><summary>25. Denyut nadi istirahat rendah berarti?</summary><p><b>Jantung efisien.</b></p></details>
+<details><summary>26. Latihan paling efektif daya tahan kardiorespirasi 30 menit?</summary><p><b>Aerobik (jogging/sepeda).</b></p></details>
+<details><summary>27. Faktor pertumbuhan yang bisa dikontrol?</summary><p><b>Gizi, olahraga, istirahat.</b> Bukan genetik.</p></details>
+<details><summary>28. Mood swing pubertas, solusi?</summary><p><b>Olahraga → endorfin.</b></p></details>
+<details><summary>29. Lemas karena hanya minum teh manis?</summary><p><b>Sugar crash, kurang karbo kompleks/protein/serat.</b></p></details>
+<details><summary>30. Durasi tidur ideal remaja 12–13 tahun?</summary><p><b>8–10 jam.</b></p></details>
+<details><summary>30. Self-officiating agar tidak bertengkar?</summary><p><b>Kesepakatan aturan sebelum main.</b></p></details>
+</section>
+
+<!-- ================= ISIAN ================= -->
+<section id="isian">
+<h2>10 Isian Singkat</h2>
+<details><summary>1. Latihan inti menahan badan lurus bertumpu siku 30 detik?</summary><p><b>Plank.</b></p></details>
+<details><summary>2. Teknik menghentikan bola melambung setinggi paha?</summary><p><b>Gunakan paha/kaki + redam gaya.</b></p></details>
+<details><summary>3. Operan yang aman saat dijaga ketat di basket?</summary><p><b>Bounce pass.</b></p></details>
+<details><summary>4. Servis bulu tangkis saat lawan maju ke net?</summary><p><b>High deep service (servis panjang).</b></p></details>
+<details><summary>5. Aturan membakar base di rounders?</summary><p><b>Force out.</b></p></details>
+<details><summary>6. Kuda-kuda untuk serangan lurus?</summary><p><b>Kuda-kuda depan.</b></p></details>
+<details><summary>7. Fase terakhir lari 100m?</summary><p><b>Mencondongkan dada ke depan.</b></p></details>
+<details><summary>8. Posisi peluru saat tolak?</summary><p><b>Menempel di leher bawah rahang/telinga.</b></p></details>
+<details><summary>9. Hormon dari olahraga untuk kontrol emosi?</summary><p><b>Endorfin.</b></p></details>
+<details><summary>10. Istilah gula cepat naik turun karena teh manis?</summary><p><b>Sugar crash.</b></p></details>
+</section>
+
+<!-- ================= URAIAN ================= -->
+<section id="uraian">
+<h2>5 Uraian — Contoh Jawaban</h2>
+<details><summary>1. Analisis perbedaan menciptakan ruang kosong: invasi vs net.</summary>
+<p><b>Invasi</b>: ruang kosong diciptakan dengan operan terobosan, dribel, dan pergerakan pemain. <b>Net</b>: ruang kosong diciptakan dengan penempatan pukulan/servis ke area kosong lawan.</p></details>
+<details><summary>2. 3 perbedaan biomekanik jalan cepat vs lari 100m.</summary>
+<p>(1) Kontak kaki: jalan cepat selalu ada kontak, lari ada fase melayang. (2) Posisi lutut: jalan cepat lutut lebih lurus, lari lutut lebih tinggi. (3) Kecondongan badan: jalan cepat lebih tegak, lari condong ke depan.</p></details>
+<details><summary>3. Program latihan kebugaran 3x seminggu 35–45 menit untuk daya tahan rendah.</summary>
+<p>Contoh: Senin: jogging 20 menit + peregangan. Rabu: sepeda 25 menit + plank. Jumat: jogging interval 15 menit + pendinginan. Fokus: aerobik 30 menit, konsisten 3x/minggu.</p></details>
+<details><summary>4. 2 dampak negatif begadang + 3 solusi.</summary>
+<p>Dampak: konsentrasi turun, imun lemah. Solusi: tidur teratur, kurangi layar malam, olahraga ringan.</p></details>
+<details><summary>5. Evaluasi cara kelola emosi pubertas.</summary>
+<p>Olahraga melepaskan endorfin, membantu mood stabil. Contoh: jogging, bersepeda, atau senam ringan saat stres.</p></details>
+</section>
+
+<!-- ================= KUIS ================= -->
+<section id="kuis">
+<h2>Kuis Interaktif (30 soal)</h2>
+<p>Klik jawaban. Benar jadi hijau, salah jadi merah.</p>
+<div id="quiz"></div>
+<div class="score" id="score">Skor: 0 / 30</div>
+<button class="reset" onclick="resetQuiz()">Ulangi kuis</button>
+</section>
+
+</main>
+
+<footer>Dibuat untuk belajar bareng • <a href="../index.html" style="color:#86efac">Kembali ke Home</a></footer>
+
+<script>
+const soal=[
+{q:"Umpan mendatar meleset, penyebab utama?",p:["Kaki tumpu salah / ayunan tidak lurus","Bola terlalu keras","Sepatu licin","Lapangan basah"],b:0},
+{q:"Menghentikan bola melambung setinggi paha?",p:["Kepala","Paha/kaki + redam gaya","Tangan","Dada"],b:1},
+{q:"Taktik 3 lawan 2?",p:["Menggiring terus","Operan terobosan","Menunggu","Menembak dari jauh"],b:1},
+{q:"Free throw membentur bibir depan ring, penyebab?",p:["Sudut siku & lecutan pergelangan","Kaki terlalu lebar","Bola terlalu berat","Lapangan licin"],b:0},
+{q:"Operan saat dijaga ketat?",p:["Operan atas kepala","Bounce pass","Menembak","Dribel terus"],b:1},
+{q:"Kombinasi dribel + operan bola tangan?",p:["Dribel lambat + operan lambat","Dribel cepat + operan cepat","Operan saja","Dribel saja"],b:1},
+{q:"Tim menyalahkan 1 anggota setelah kebobolan?",p:["Salahkan lagi","Dukung & evaluasi bersama","Diam saja","Keluar tim"],b:1},
+{q:"Passing bawah pantul ke samping, penyebab?",p:["Lengan sejajar","Lengan tidak sejajar / bahu tegang","Bola terlalu ringan","Net terlalu tinggi"],b:1},
+{q:"Passing atas untuk mengarahkan serangan?",p:["Bola di depan atas dahi","Bola di belakang kepala","Bola di dada","Bola di kaki"],b:0},
+{q:"Servis bawah gagal, penyebab?",p:["Ayunan terlalu tinggi","Ayunan terlalu rendah / bola terlalu rendah","Bola terlalu keras","Net terlalu rendah"],b:1},
+{q:"Lawan maju ke net, servis apa?",p:["Servis pendek","High deep service","Servis atas","Servis samping"],b:1},
+{q:"Forehand underhand nyangkut di net, solusi?",p:["Ayunan lebih tinggi","Langkah lunge + ayunan lebih rendah","Berhenti","Ganti raket"],b:1},
+{q:"Bola ke sisi kiri, pukulan?",p:["Forehand","Backhand drive","Servis","Smash"],b:1},
+{q:"Pelari di tiang hinggap, bola dipukul keras?",p:["Lari","Bertahan","Menyerah","Menembak"],b:1},
+{q:"Hak memukul di kasti?",p:["2x per pemain","1x per pemain, kecuali pembebas","3x per pemain","Tidak dibatasi"],b:1},
+{q:"Rounders: membakar base?",p:["Force out","Safe","Foul","Strike"],b:0},
+{q:"Kuda-kuda saat diserang lurus?",p:["Kuda-kuda belakang","Kuda-kuda depan","Kuda-kuda samping","Kuda-kuda silang"],b:1},
+{q:"Kombinasi hadang pukulan ulu hati?",p:["Langkah mundur + tangkisan luar","Langkah geser + tangkisan dalam","Menyerang","Kabur"],b:1},
+{q:"Jurus untuk menakut-nakuti?",p:["Boleh","Melanggar kode etik","Dianjurkan","Wajib"],b:1},
+{q:"Sering kehilangan keseimbangan tendangan + emosi?",p:["Latihan keseimbangan + kontrol emosi","Menambah tendangan","Mengurangi latihan","Menyalahkan teman"],b:0},
+{q:"Fungsi rotasi panggul jalan cepat?",p:["Memperpendek langkah","Memperpanjang langkah & efisiensi","Membuat lelah","Membuat lambat"],b:1},
+{q:"Menegakkan badan terlalu cepat di 100m?",p:["Lebih cepat","Hambatan udara besar, gaya dorong berkurang","Lebih efisien","Tidak berpengaruh"],b:1},
+{q:"Fase terakhir 100m?",p:["Mencondongkan dada ke depan","Menegakkan badan","Berhenti","Melompat"],b:0},
+{q:"Lompat jauh: awalan terlalu cepat?",p:["Lebih jauh","Ragu di papan tolakan","Lebih aman","Tidak berpengaruh"],b:1},
+{q:"Tolak peluru seperti kasti?",p:["Aman","Risiko cedera siku","Lebih jauh","Lebih akurat"],b:1},
+{q:"Posisi peluru saat tolak?",p:["Di tangan terbuka","Menempel di leher bawah rahang/telinga","Di dada","Di kepala"],b:1},
+{q:"Cooling down untuk?",p:["Menambah nyeri","Mengurangi nyeri otot & pusing","Menambah lelah","Tidak penting"],b:1},
+{q:"Latihan penguat lengan untuk kelenturan bagus tapi kekuatan lemah?",p:["Peregangan","Push-up, pull-up, dumbbell","Jogging","Peregangan saja"],b:1},
+{q:"Denyut nadi istirahat rendah berarti?",p:["Jantung lemah","Jantung efisien","Jantung cepat","Jantung lelah"],b:1},
+{q:"Latihan paling efektif daya tahan kardiorespirasi 30 menit?",p:["Angkat beban","Aerobik (jogging/sepeda)","Peregangan","Plank"],b:1},
+{q:"Faktor pertumbuhan yang bisa dikontrol?",p:["Genetik","Gizi, olahraga, istirahat","Cuaca","Warna kulit"],b:1},
+{q:"Mood swing pubertas, solusi?",p:["Tidur terus","Olahraga → endorfin","Makan banyak","Menangis"],b:1},
+{q:"Lemas karena hanya minum teh manis?",p:["Sugar crash, kurang karbo kompleks/protein/serat","Terlalu sehat","Karena olahraga","Karena tidur cukup"],b:0},
+{q:"Durasi tidur ideal remaja 12–13 tahun?",p:["5–6 jam","8–10 jam","12 jam","3 jam"],b:1},
+{q:"Self-officiating agar tidak bertengkar?",p:["Kesepakatan aturan sebelum main","Salahkan wasit","Menangis","Keluar tim"],b:0}
+];
+const box=document.getElementById('quiz');
+let skor=0,dijawab=0;
+function render(){
+  box.innerHTML='';skor=0;dijawab=0;updateScore();
+  soal.forEach((s,i)=>{
+    const d=document.createElement('div');d.className='q';
+    const p=document.createElement('p');p.textContent=(i+1)+'. '+s.q;d.appendChild(p);
+    s.p.forEach((t,j)=>{
+      const o=document.createElement('button');o.className='opt';o.textContent=t;
+      o.onclick=()=>{
+        if(d.dataset.done)return;d.dataset.done=1;dijawab++;
+        const all=d.querySelectorAll('.opt');
+        if(j===s.b){o.classList.add('ok');skor++;}
+        else{o.classList.add('bad');all[s.b].classList.add('ok');}
+        updateScore();
+      };
+      d.appendChild(o);
+    });
+    box.appendChild(d);
+  });
+}
+function updateScore(){
+  document.getElementById('score').textContent='Skor: '+skor+' / '+soal.length+' (dijawab '+dijawab+')';
+}
+function resetQuiz(){render();window.scrollTo({top:document.getElementById('kuis').offsetTop-60,behavior:'smooth'});}
+render();
+</script>
+</body>
+</html>
