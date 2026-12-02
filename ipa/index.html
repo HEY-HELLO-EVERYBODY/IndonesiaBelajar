@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPA VII — SAS Semester 1 (Full)</title>
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--accent:#38bdf8;--ok:#34d399;--warn:#fbbf24;--bad:#f87171}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,Segoe UI,Arial,sans-serif;line-height:1.8}
+header{padding:30px 18px;text-align:center;background:linear-gradient(135deg,#22c55e,#0ea5e9);color:#fff}
+h1{margin:0;font-size:clamp(22px,5vw,34px)}
+header p{margin:8px 0 0;opacity:.95}
+.home{display:inline-block;margin-top:12px;padding:8px 16px;background:rgba(255,255,255,.2);color:#fff;border-radius:999px;text-decoration:none;font-size:14px}
+nav{position:sticky;top:0;z-index:10;background:#0b1220;padding:10px;display:flex;gap:8px;overflow-x:auto;border-bottom:1px solid #334155}
+nav a{white-space:nowrap;color:#7dd3fc;text-decoration:none;padding:6px 12px;background:#1e293b;border-radius:999px;font-size:14px}
+main{max-width:1000px;margin:auto;padding:20px}
+section{background:var(--card);border-radius:16px;padding:22px;margin:22px 0;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+h2{color:var(--accent);margin-top:0}
+h3{color:#a5b4fc;margin:28px 0 8px;padding-top:8px;border-top:1px dashed #334155}
+h3:first-of-type{border-top:0}
+h4{color:#7dd3fc;margin:16px 0 6px}
+ul,ol{padding-left:22px}
+li{margin:8px 0}
+.def{border-left:4px solid #38bdf8;background:rgba(56,189,248,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.tip{border-left:4px solid var(--ok);background:rgba(52,211,153,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.rumus{border-left:4px solid #f472b6;background:rgba(244,114,182,.1);padding:12px 16px;border-radius:8px;margin:12px 0;font-weight:600}
+.warn{border-left:4px solid var(--warn);background:rgba(251,191,36,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.ex{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px 16px;margin:12px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+th,td{border:1px solid #334155;padding:10px;text-align:left;vertical-align:top;min-width:100px}
+th{background:#334155;color:#fff}
+b.k{color:#fde68a}
+details{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:600;color:#7dd3fc}
+.q{background:#0f172a;border:1px solid #334155;border-radius:12px;padding:14px;margin:14px 0}
+.q p{margin:0 0 8px;font-weight:600}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:var(--text);font-size:15px;cursor:pointer}
+.opt:hover{background:#334155}
+.opt.ok{background:rgba(52,211,153,.25);border-color:var(--ok)}
+.opt.bad{background:rgba(248,113,113,.25);border-color:var(--bad)}
+.score{position:sticky;bottom:10px;background:#0b1220;border:1px solid var(--accent);padding:10px 16px;border-radius:999px;text-align:center;margin-top:16px;font-weight:700}
+button.reset{margin-top:10px;padding:10px 18px;border:0;border-radius:999px;background:var(--accent);color:#0f172a;font-weight:700;cursor:pointer}
+footer{text-align:center;color:#94a3b8;font-size:13px;padding:26px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>IPA VII — SAS Semester 1</h1>
+<p>Full • Rumus + Contoh + Soal Bukaan + Kuis</p>
+<a class="home" href="../index.html">🏠 Kembali ke Home</a>
+</header>
+
+<nav>
+<a href="#peta">Peta Kisi</a>
+<a href="#ukur">Pengukuran</a>
+<a href="#besaran">Besaran & Satuan</a>
+<a href="#massajenis">Massa Jenis</a>
+<a href="#volume">Volume</a>
+<a href="#wujud">Perubahan Wujud</a>
+<a href="#siklus">Siklus Air</a>
+<a href="#suhu">Suhu</a>
+<a href="#konversi">Konversi Suhu</a>
+<a href="#kalor">Kalor</a>
+<a href="#perpindahan">Perpindahan Kalor</a>
+<a href="#pemuaian">Pemuaian</a>
+<a href="#metode">Metode Ilmiah</a>
+<a href="#perubahan">Perubahan Fisika/Kimia</a>
+<a href="#soal-bukaan">Soal Bukaan</a>
+<a href="#kuis">Kuis</a>
+</nav>
+
+<main>
+
+<!-- ================= PETA KISI ================= -->
+<section id="peta">
+<h2>Peta Kisi-kisi</h2>
+<table>
+<tr><th>No</th><th>Topik</th><th>Inti</th></tr>
+<tr><td>1</td><td>Pengukuran</td><td>alat ukur massa, panjang, waktu, suhu</td></tr>
+<tr><td>2</td><td>Besaran & Satuan</td><td>besaran pokok vs turunan, SI</td></tr>
+<tr><td>3</td><td>Massa Jenis</td><td>rumus & satuan</td></tr>
+<tr><td>4</td><td>Volume</td><td>silinder, kubus, benda tak beraturan</td></tr>
+<tr><td>5</td><td>Perubahan Wujud</td><td>mencair, membeku, menguap, mengembun, menyublim</td></tr>
+<tr><td>6</td><td>Siklus Air</td><td>evaporasi, transpirasi, kondensasi</td></tr>
+<tr><td>7</td><td>Suhu</td><td>termometer, skala C, R, F, K</td></tr>
+<tr><td>8</td><td>Konversi Suhu</td><td>C↔R, C↔F, C↔K</td></tr>
+<tr><td>9</td><td>Kalor</td><td>Q = m·c·ΔT, Joule</td></tr>
+<tr><td>10</td><td>Perpindahan Kalor</td><td>konduksi, konveksi, radiasi</td></tr>
+<tr><td>11</td><td>Pemuaian</td><td>padat, cair, gas</td></tr>
+<tr><td>12</td><td>Metode Ilmiah</td><td>urutan langkah</td></tr>
+<tr><td>13</td><td>Perubahan Fisika/Kimia</td><td>ciri-ciri</td></tr>
+</table>
+</section>
+
+<!-- ================= PENGUKURAN ================= -->
+<section id="ukur">
+<h2>1. Pengukuran</h2>
+<div class="def">Pengukuran = membandingkan besaran dengan satuan baku.</div>
+<table>
+<tr><th>Besaran</th><th>Alat Ukur</th><th>Satuan SI</th></tr>
+<tr><td>Panjang</td><td>Penggaris, mistar</td><td>meter (m)</td></tr>
+<tr><td>Massa</td><td>Timbangan</td><td>kilogram (kg)</td></tr>
+<tr><td>Waktu</td><td>Jam, stopwatch</td><td>detik (s)</td></tr>
+<tr><td>Suhu</td><td>Termometer</td><td>kelvin (K)</td></tr>
+<tr><td>Volume</td><td>Gelas ukur</td><td>meter kubik (m³)</td></tr>
+</table>
+<div class="tip"><b>Trik:</b> Kalau penggaris mulai dari angka 3, hasil akhir dikurangi 3.</div>
+<div class="ex">Contoh: awal 3 cm, akhir 48 cm → panjang = 48 − 3 = 45 cm.</div>
+</section>
+
+<!-- ================= BESARAN ================= -->
+<section id="besaran">
+<h2>2. Besaran & Satuan</h2>
+<div class="def">Besaran pokok = tidak bergantung besaran lain. Besaran turunan = gabungan besaran pokok.</div>
+<table>
+<tr><th>Besaran Pokok</th><th>Satuan SI</th></tr>
+<tr><td>Panjang</td><td>meter (m)</td></tr>
+<tr><td>Massa</td><td>kilogram (kg)</td></tr>
+<tr><td>Waktu</td><td>detik (s)</td></tr>
+<tr><td>Suhu</td><td>kelvin (K)</td></tr>
+<tr><td>Jumlah zat</td><td>mol</td></tr>
+<tr><td>Intensitas cahaya</td><td>candela (cd)</td></tr>
+<tr><td>Kuat arus listrik</td><td>ampere (A)</td></tr>
+</table>
+<div class="tip"><b>Trik:</b> Massa, panjang, waktu, suhu = pokok. Volume, gaya, massa jenis, kecepatan = turunan.</div>
+<div class="ex">Contoh: massa telur 0,5 kg = besaran pokok. Volume 40 cm³ = besaran turunan.</div>
+</section>
+
+<!-- ================= MASSA JENIS ================= -->
+<section id="massajenis">
+<h2>3. Massa Jenis</h2>
+<div class="rumus">ρ = m / V</div>
+<div class="def">ρ = massa jenis (kg/m³ atau g/cm³), m = massa (kg/g), V = volume (m³/cm³).</div>
+<div class="ex">Contoh: massa batu 90 g, volume 20 cm³ → ρ = 90/20 = 4,5 g/cm³.</div>
+<div class="tip"><b>Trik:</b> Massa jenis besar = cenderung tenggelam. Massa jenis kecil = cenderung terapung.</div>
+</section>
+
+<!-- ================= VOLUME ================= -->
+<section id="volume">
+<h2>4. Volume</h2>
+<div class="rumus">Kubus: V = s³. Balok: V = p×l×t. Silinder: V = πr²t. Bola: V = (4/3)πr³.</div>
+<div class="def">Untuk benda tak beraturan: V = V akhir − V awal (metode perpindahan air).</div>
+<div class="ex">Contoh: silinder r=7 cm, t=10 cm → V = 3,14 × 49 × 10 = 1540 cm³.</div>
+<div class="ex">Contoh: air awal 50 mL, setelah batu 85 mL → volume batu = 35 cm³.</div>
+</section>
+
+<!-- ================= PERUBAHAN WUJUD ================= -->
+<section id="wujud">
+<h2>5. Perubahan Wujud Zat</h2>
+<table>
+<tr><th>Perubahan</th><th>Dari → Ke</th><th>Contoh</th></tr>
+<tr><td>Mencair</td><td>Padat → Cair</td><td>Es mencair</td></tr>
+<tr><td>Membeku</td><td>Cair → Padat</td><td>Air jadi es</td></tr>
+<tr><td>Menguap</td><td>Cair → Gas</td><td>Air mendidih</td></tr>
+<tr><td>Mengembun</td><td>Gas → Cair</td><td>Embun</td></tr>
+<tr><td>Menyublim</td><td>Padat → Gas</td><td>Kapur barus</td></tr>
+<tr><td>Mengkristal</td><td>Gas → Padat</td><td>Embun beku</td></tr>
+</table>
+<div class="tip"><b>Trik:</b> Padat→Gas = menyublim. Gas→Padat = mengkristal.</div>
+</section>
+
+<!-- ================= SIKLUS AIR ================= -->
+<section id="siklus">
+<h2>6. Siklus Air</h2>
+<ul>
+<li>Evaporasi = penguapan air dari permukaan bumi.</li>
+<li>Transpirasi = penguapan air dari tumbuhan.</li>
+<li>Kondensasi = uap air jadi titik air (awan).</li>
+<li>Presipitasi = hujan/salju.</li>
+</ul>
+<div class="tip"><b>Trik:</b> Evaporasi & transpirasi = penguapan. Kondensasi = uap jadi air.</div>
+</section>
+
+<!-- ================= SUHU ================= -->
+<section id="suhu">
+<h2>7. Suhu</h2>
+<div class="def">Suhu = ukuran derajat panas/dingin benda. Alat ukur = termometer.</div>
+<table>
+<tr><th>Skala</th><th>Batas Bawah</th><th>Batas Atas</th></tr>
+<tr><td>Celsius (C)</td><td>0</td><td>100</td></tr>
+<tr><td>Reamur (R)</td><td>0</td><td>80</td></tr>
+<tr><td>Fahrenheit (F)</td><td>32</td><td>212</td></tr>
+<tr><td>Kelvin (K)</td><td>273</td><td>373</td></tr>
+</table>
+<div class="tip"><b>Trik:</b> Reamur batas atas 80. Fahrenheit batas atas 212.</div>
+</section>
+
+<!-- ================= KONVERSI SUHU ================= -->
+<section id="konversi">
+<h2>8. Konversi Suhu</h2>
+<div class="rumus">C ke R: R = (4/5)C. C ke F: F = (9/5)C + 32. C ke K: K = C + 273.</div>
+<div class="rumus">R ke C: C = (5/4)R. F ke C: C = (5/9)(F − 32). K ke C: C = K − 273.</div>
+<div class="ex">Contoh: 25°C → R = (4/5)×25 = 20°R. 25°C → F = (9/5)×25 + 32 = 77°F. 25°C → K = 298 K.</div>
+<div class="tip"><b>Trik:</b> C ke F selalu +32. C ke K selalu +273. C ke R kali 4/5.</div>
+</section>
+
+<!-- ================= KALOR ================= -->
+<section id="kalor">
+<h2>9. Kalor</h2>
+<div class="rumus">Q = m × c × ΔT</div>
+<div class="def">Q = kalor (Joule/J), m = massa (kg), c = kalor jenis (J/kg°C), ΔT = perubahan suhu (°C).</div>
+<div class="ex">Contoh: m=2 kg, c=400 J/kg°C, ΔT=40°C → Q = 2×400×40 = 32.000 J.</div>
+<div class="ex">Contoh: air 200 g (0,2 kg), c=4200, ΔT=50 → Q = 0,2×4200×50 = 42.000 J.</div>
+<div class="tip"><b>Trik:</b> Kalor jenis besar = butuh kalor lebih banyak untuk naik 1°C.</div>
+</section>
+
+<!-- ================= PERPINDAHAN KALOR ================= -->
+<section id="perpindahan">
+<h2>10. Perpindahan Kalor</h2>
+<table>
+<tr><th>Jenis</th><th>Ciri</th><th>Contoh</th></tr>
+<tr><td>Konduksi</td><td>Lewat zat padat, tanpa perpindahan zat</td><td>Ujung besi panas</td></tr>
+<tr><td>Konveksi</td><td>Lewat zat cair/gas, ada perpindahan zat</td><td>Air mendidih, asap naik</td></tr>
+<tr><td>Radiasi</td><td>Tanpa medium, lewat gelombang</td><td>Panas matahari, api unggun</td></tr>
+</table>
+<div class="tip"><b>Trik:</b> Padat = konduksi. Cair/gas bergerak = konveksi. Tanpa sentuh = radiasi.</div>
+<div class="ex">Contoh: termos = ruang hampa → mengurangi konduksi & konveksi.</div>
+</section>
+
+<!-- ================= PEMUAIAN ================= -->
+<section id="pemuaian">
+<h2>11. Pemuaian</h2>
+<div class="def">Pemuaian = bertambahnya ukuran benda karena suhu naik.</div>
+<ul>
+<li>Pemuaian panjang: ΔL = L₀·α·ΔT</li>
+<li>Pemuaian luas: ΔA = A₀·β·ΔT</li>
+<li>Pemuaian volume: ΔV = V₀·γ·ΔT</li>
+</ul>
+<div class="tip"><b>Trik:</b> Rel kereta & kabel listrik diberi celah/kendur supaya tidak rusak saat memuai.</div>
+<div class="ex">Contoh: panjang awal 100 cm, setelah dipanaskan 100,5 cm → ΔL = 0,5 cm.</div>
+</section>
+
+<!-- ================= METODE ILMIAH ================= -->
+<section id="metode">
+<h2>12. Metode Ilmiah</h2>
+<ol>
+<li>Melakukan pengamatan</li>
+<li>Mengumpulkan informasi</li>
+<li>Merumuskan hipotesis</li>
+<li>Melakukan eksperimen</li>
+<li>Mengolah dan menganalisis data</li>
+<li>Membuat kesimpulan</li>
+</ol>
+<div class="tip"><b>Trik:</b> Amati → Info → Hipotesis → Eksperimen → Analisis → Kesimpulan.</div>
+</section>
+
+<!-- ================= PERUBAHAN FISIKA/KIMIA ================= -->
+<section id="perubahan">
+<h2>13. Perubahan Fisika / Kimia</h2>
+<table>
+<tr><th>Perubahan Fisika</th><th>Perubahan Kimia</th></tr>
+<tr><td>Tidak membentuk zat baru</td><td>Membentuk zat baru</td></tr>
+<tr><td>Bisa kembali</td><td>Sulit kembali</td></tr>
+<tr><td>Contoh: es mencair, gula larut</td><td>Contoh: kayu terbakar, besi berkarat</td></tr>
+</table>
+<div class="tip"><b>Trik:</b> Ada gas/endapan/perubahan warna = kemungkinan kimia.</div>
+</section>
+
+<!-- ================= SOAL BUKAAN ================= -->
+<section id="soal-bukaan">
+<h2>Soal Bukaan (Klik untuk Jawaban)</h2>
+<div class="def">Klik pertanyaan untuk melihat jawaban.</div>
+
+<h3>Pengukuran & Besaran</h3>
+<details><summary>1. Alat ukur massa?</summary><p><b>Jawaban:</b> Timbangan.</p></details>
+<details><summary>2. Satuan SI suhu?</summary><p><b>Jawaban:</b> Kelvin (K).</p></details>
+<details><summary>3. Perubahan padat → gas?</summary><p><b>Jawaban:</b> Menyublim.</p></details>
+<details><summary>4. Perubahan akibat pembakaran kayu?</summary><p><b>Jawaban:</b> Perubahan kimia.</p></details>
+<details><summary>5. Penguapan air dari permukaan bumi?</summary><p><b>Jawaban:</b> Evaporasi.</p></details>
+<details><summary>6. Penguapan air dari tumbuhan?</summary><p><b>Jawaban:</b> Transpirasi.</p></details>
+<details><summary>7. Alat ukur suhu?</summary><p><b>Jawaban:</b> Termometer.</p></details>
+<details><summary>8. Batas atas Fahrenheit?</summary><p><b>Jawaban:</b> 212.</p></details>
+<details><summary>9. 25°C ke Kelvin?</summary><p><b>Jawaban:</b> 298 K.</p></details>
+<details><summary>10. Pakaian kering dijemur = perpindahan kalor?</summary><p><b>Jawaban:</b> Radiasi (matahari).</p></details>
+
+<h3>Massa Jenis & Volume</h3>
+<details><summary>11. Rumus massa jenis?</summary><p><b>Jawaban:</b> ρ = m/V.</p></details>
+<details><summary>12. Massa 90 g, volume 20 cm³ → massa jenis?</summary><p><b>Jawaban:</b> 4,5 g/cm³.</p></details>
+<details><summary>13. Volume silinder r=7, t=10?</summary><p><b>Jawaban:</b> 1540 cm³.</p></details>
+<details><summary>14. Air awal 50 mL, akhir 85 mL → volume benda?</summary><p><b>Jawaban:</b> 35 cm³.</p></details>
+<details><summary>15. Benda terapung artinya?</summary><p><b>Jawaban:</b> Massa jenis benda < massa jenis air.</p></details>
+
+<h3>Suhu & Konversi</h3>
+<details><summary>16. 25°C ke Reamur?</summary><p><b>Jawaban:</b> 20°R.</p></details>
+<details><summary>17. 25°C ke Fahrenheit?</summary><p><b>Jawaban:</b> 77°F.</p></details>
+<details><summary>18. 25°C ke Kelvin?</summary><p><b>Jawaban:</b> 298 K.</p></details>
+<details><summary>19. Batas atas Reamur?</summary><p><b>Jawaban:</b> 80.</p></details>
+<details><summary>20. Batas atas Fahrenheit?</summary><p><b>Jawaban:</b> 212.</p></details>
+
+<h3>Kalor & Perpindahan</h3>
+<details><summary>21. Rumus kalor?</summary><p><b>Jawaban:</b> Q = m·c·ΔT.</p></details>
+<details><summary>22. Satuan kalor?</summary><p><b>Jawaban:</b> Joule (J).</p></details>
+<details><summary>23. 2 kg, c=400, ΔT=40 → Q?</summary><p><b>Jawaban:</b> 32.000 J.</p></details>
+<details><summary>24. Air 0,2 kg, c=4200, ΔT=50 → Q?</summary><p><b>Jawaban:</b> 42.000 J.</p></details>
+<details><summary>25. Panas matahari = jenis perpindahan?</summary><p><b>Jawaban:</b> Radiasi.</p></details>
+<details><summary>26. Air naik turun saat dipanaskan = ?</summary><p><b>Jawaban:</b> Konveksi.</p></details>
+<details><summary>27. Ujung besi panas = ?</summary><p><b>Jawaban:</b> Konduksi.</p></details>
+<details><summary>28. Fungsi ruang hampa termos?</summary><p><b>Jawaban:</b> Mengurangi konduksi & konveksi.</p></details>
+<details><summary>29. Pegangan panci dari kayu karena?</summary><p><b>Jawaban:</b> Isolator panas.</p></details>
+<details><summary>30. Penghantar kalor terbaik?</summary><p><b>Jawaban:</b> Aluminium/logam.</p></details>
+
+<h3>Pemuaian & Lain-lain</h3>
+<details><summary>31. Rel kereta diberi celah karena?</summary><p><b>Jawaban:</b> Pemuaian saat panas.</p></details>
+<details><summary>32. Kabel listrik kendur karena?</summary><p><b>Jawaban:</b> Pemuaian saat siang.</p></details>
+<details><summary>33. Panjang awal 100 cm, akhir 100,5 cm → ΔL?</summary><p><b>Jawaban:</b> 0,5 cm.</p></details>
+<details><summary>34. Urutan metode ilmiah?</summary><p><b>Jawaban:</b> Amati → Info → Hipotesis → Eksperimen → Analisis → Kesimpulan.</p></details>
+<details><summary>35. Ciri perubahan kimia?</summary><p><b>Jawaban:</b> Membentuk zat baru, gas/endapan.</p></details>
+<details><summary>36. Gula larut = perubahan?</summary><p><b>Jawaban:</b> Fisika.</p></details>
+<details><summary>37. 1 jam 15 menit = ? detik</summary><p><b>Jawaban:</b> 4500 detik.</p></details>
+<details><summary>38. 250 cm ÷ 8 = ?</summary><p><b>Jawaban:</b> 31,25 cm.</p></details>
+<details><summary>39. Es mencair karena?</summary><p><b>Jawaban:</b> Kalor dari air lebih hangat.</p></details>
+<details><summary>40. Hasil percobaan beda dari hipotesis → ?</summary><p><b>Jawaban:</b> Ulangi & evaluasi.</p></details>
+
+</section>
+
+<!-- ================= KUIS ================= -->
+<section id="kuis">
+<h2>Kuis Interaktif (20 soal)</h2>
+<div id="quiz"></div>
+<div class="score" id="score">Skor: 0 / 20</div>
+<button class="reset" onclick="resetQuiz()">Ulangi kuis</button>
+</section>
+
+</main>
+
+<footer>Dibuat untuk belajar bareng • <a href="../index.html" style="color:#7dd3fc">Kembali ke Home</a></footer>
+
+<script>
+const soal=[
+{q:"Satuan SI suhu?",p:["Celsius","Kelvin","Fahrenheit","Reamur"],b:1},
+{q:"Perubahan padat → gas?",p:["Mencair","Menguap","Menyublim","Mengembun"],b:2},
+{q:"Rumus massa jenis?",p:["ρ=m×V","ρ=m/V","ρ=V/m","ρ=m+V"],b:1},
+{q:"Massa 90 g, volume 20 cm³ → massa jenis?",p:["4,5","45","0,45","450"],b:0},
+{q:"Volume silinder r=7, t=10?",p:["154","1540","15400","154000"],b:1},
+{q:"Air awal 50 mL, akhir 85 mL → volume benda?",p:["25","35","50","85"],b:1},
+{q:"25°C ke Reamur?",p:["20","25","30","35"],b:0},
+{q:"25°C ke Fahrenheit?",p:["57","67","77","87"],b:2},
+{q:"25°C ke Kelvin?",p:["248","273","298","323"],b:2},
+{q:"Batas atas Reamur?",p:["80","100","212","373"],b:0},
+{q:"Rumus kalor?",p:["Q=m·c·ΔT","Q=m/c","Q=c/ΔT","Q=m+ΔT"],b:0},
+{q:"Satuan kalor?",p:["Newton","Joule","Watt","Pascal"],b:1},
+{q:"2 kg, c=400, ΔT=40 → Q?",p:["8.000","16.000","32.000","64.000"],b:2},
+{q:"Air 0,2 kg, c=4200, ΔT=50 → Q?",p:["21.000","42.000","84.000","420.000"],b:1},
+{q:"Panas matahari = ?",p:["Konduksi","Konveksi","Radiasi","Isolasi"],b:2},
+{q:"Air naik turun saat dipanaskan = ?",p:["Konduksi","Konveksi","Radiasi","Evaporasi"],b:1},
+{q:"Ujung besi panas = ?",p:["Konduksi","Konveksi","Radiasi","Sublimasi"],b:0},
+{q:"Rel kereta diberi celah karena?",p:["Penyusutan","Pemuaian","Korosi","Gesekan"],b:1},
+{q:"Gula larut = perubahan?",p:["Kimia","Fisika","Biologi","Nuklir"],b:1},
+{q:"1 jam 15 menit = ? detik",p:["3600","4200","4500","5400"],b:2}
+];
+const box=document.getElementById('quiz');
+let skor=0,dijawab=0;
+function render(){
+  box.innerHTML='';skor=0;dijawab=0;updateScore();
+  soal.forEach((s,i)=>{
+    const d=document.createElement('div');d.className='q';
+    const p=document.createElement('p');p.textContent=(i+1)+'. '+s.q;d.appendChild(p);
+    s.p.forEach((t,j)=>{
+      const o=document.createElement('button');o.className='opt';o.textContent=t;
+      o.onclick=()=>{
+        if(d.dataset.done)return;d.dataset.done=1;dijawab++;
+        const all=d.querySelectorAll('.opt');
+        if(j===s.b){o.classList.add('ok');skor++;}
+        else{o.classList.add('bad');all[s.b].classList.add('ok');}
+        updateScore();
+      };
+      d.appendChild(o);
+    });
+    box.appendChild(d);
+  });
+}
+function updateScore(){
+  document.getElementById('score').textContent='Skor: '+skor+' / '+soal.length+' (dijawab '+dijawab+')';
+}
+function resetQuiz(){render();window.scrollTo({top:document.getEleme
