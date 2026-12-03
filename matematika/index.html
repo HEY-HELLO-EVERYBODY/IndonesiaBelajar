@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matematika VII — SAS Semester 1 (Full + Langkah)</title>
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--accent:#f59e0b;--ok:#34d399;--warn:#fbbf24;--bad:#f87171}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,Segoe UI,Arial,sans-serif;line-height:1.8}
+header{padding:30px 18px;text-align:center;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff}
+h1{margin:0;font-size:clamp(22px,5vw,34px)}
+header p{margin:8px 0 0;opacity:.95}
+.home{display:inline-block;margin-top:12px;padding:8px 16px;background:rgba(255,255,255,.2);color:#fff;border-radius:999px;text-decoration:none;font-size:14px}
+nav{position:sticky;top:0;z-index:10;background:#0b1220;padding:10px;display:flex;gap:8px;overflow-x:auto;border-bottom:1px solid #334155}
+nav a{white-space:nowrap;color:#7dd3fc;text-decoration:none;padding:6px 12px;background:#1e293b;border-radius:999px;font-size:14px}
+main{max-width:1000px;margin:auto;padding:20px}
+section{background:var(--card);border-radius:16px;padding:22px;margin:22px 0;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+h2{color:var(--accent);margin-top:0}
+h3{color:#a5b4fc;margin:28px 0 8px;padding-top:8px;border-top:1px dashed #334155}
+h3:first-of-type{border-top:0}
+h4{color:#7dd3fc;margin:16px 0 6px}
+ul,ol{padding-left:22px}
+li{margin:8px 0}
+.def{border-left:4px solid #f59e0b;background:rgba(245,158,11,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.tip{border-left:4px solid var(--ok);background:rgba(52,211,153,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.rumus{border-left:4px solid #f472b6;background:rgba(244,114,182,.1);padding:12px 16px;border-radius:8px;margin:12px 0;font-weight:600}
+.warn{border-left:4px solid var(--warn);background:rgba(251,191,36,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.ex{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px 16px;margin:12px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+th,td{border:1px solid #334155;padding:10px;text-align:left;vertical-align:top;min-width:100px}
+th{background:#334155;color:#fff}
+b.k{color:#fde68a}
+details{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:600;color:#7dd3fc}
+.langkah{margin-top:8px;font-size:15px;color:#e2e8f0}
+.q{background:#0f172a;border:1px solid #334155;border-radius:12px;padding:14px;margin:14px 0}
+.q p{margin:0 0 8px;font-weight:600}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:var(--text);font-size:15px;cursor:pointer}
+.opt:hover{background:#334155}
+.opt.ok{background:rgba(52,211,153,.25);border-color:var(--ok)}
+.opt.bad{background:rgba(248,113,113,.25);border-color:var(--bad)}
+.penjelasan{margin-top:8px;font-size:15px;color:#a5b4fc;white-space:pre-line}
+.score{position:sticky;bottom:10px;background:#0b1220;border:1px solid var(--accent);padding:10px 16px;border-radius:999px;text-align:center;margin-top:16px;font-weight:700}
+button.reset{margin-top:10px;padding:10px 18px;border:0;border-radius:999px;background:var(--accent);color:#0f172a;font-weight:700;cursor:pointer}
+footer{text-align:center;color:#94a3b8;font-size:13px;padding:26px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Matematika VII — SAS Semester 1</h1>
+<p>Full • Langkah Pengerjaan per Soal</p>
+<a class="home" href="../index.html">🏠 Kembali ke Home</a>
+</header>
+
+<nav>
+<a href="#peta">Peta Kisi</a>
+<a href="#bulat">Bilangan Bulat</a>
+<a href="#garis">Garis Bilangan</a>
+<a href="#operasi">Operasi Bulat</a>
+<a href="#faktor">Faktor & Prima</a>
+<a href="#fpbkpk">FPB & KPK</a>
+<a href="#rasional">Bilangan Rasional</a>
+<a href="#pecahan">Pecahan</a>
+<a href="#desimal">Desimal</a>
+<a href="#rasio">Rasio</a>
+<a href="#soal-bukaan">Soal Bukaan</a>
+<a href="#kuis">Kuis</a>
+</nav>
+
+<main>
+
+<!-- ================= PETA KISI ================= -->
+<section id="peta">
+<h2>Peta Kisi-kisi</h2>
+<table>
+<tr><th>No</th><th>Topik</th><th>Inti</th></tr>
+<tr><td>1</td><td>Bilangan Bulat</td><td>positif, negatif, nol</td></tr>
+<tr><td>2</td><td>Garis Bilangan</td><td>urutan & perbandingan</td></tr>
+<tr><td>3</td><td>Operasi Bulat</td><td>tambah, kurang, kali, bagi</td></tr>
+<tr><td>4</td><td>Faktorisasi Prima</td><td>pohon faktor</td></tr>
+<tr><td>5</td><td>FPB & KPK</td><td>faktor & kelipatan</td></tr>
+<tr><td>6</td><td>Bilangan Rasional</td><td>pecahan & desimal</td></tr>
+<tr><td>7</td><td>Rasio</td><td>perbandingan</td></tr>
+</table>
+</section>
+
+<!-- ================= BILANGAN BULAT ================= -->
+<section id="bulat">
+<h2>1. Bilangan Bulat</h2>
+<div class="def">Bilangan bulat = bilangan tanpa koma/pecahan. Ada positif, nol, negatif.</div>
+<div class="ex">Contoh: -3, -2, -1, 0, 1, 2, 3.</div>
+<div class="tip"><b>Trik:</b> Semakin ke kiri = semakin kecil. Semakin ke kanan = semakin besar.</div>
+</section>
+
+<!-- ================= GARIS BILANGAN ================= -->
+<section id="garis">
+<h2>2. Garis Bilangan</h2>
+<div class="def">Garis bilangan = garis yang menunjukkan urutan bilangan.</div>
+<div class="ex">-5 -4 -3 -2 -1 0 1 2 3 4 5</div>
+<div class="tip"><b>Trik:</b> Kiri = kecil. Kanan = besar.</div>
+</section>
+
+<!-- ================= OPERASI BULAT ================= -->
+<section id="operasi">
+<h2>3. Operasi Bilangan Bulat</h2>
+<div class="rumus">Tambah: sama tanda = jumlah, beda tanda = kurang. Kali/Bagi: sama tanda = positif, beda tanda = negatif.</div>
+<div class="ex">-3 + 5 = 2. Karena 5 lebih besar dari 3, hasilnya positif.</div>
+<div class="ex">(-3) × 5 = -15. Karena beda tanda.</div>
+<div class="ex">(-3) × (-5) = 15. Karena sama tanda.</div>
+</section>
+
+<!-- ================= FAKTOR ================= -->
+<section id="faktor">
+<h2>4. Faktor & Faktorisasi Prima</h2>
+<div class="def">Faktor = bilangan yang habis membagi. Faktorisasi prima = pecahan jadi bilangan prima.</div>
+<div class="ex">Faktor 12 = 1, 2, 3, 4, 6, 12.</div>
+<div class="ex">Faktorisasi prima 12 = 2 × 2 × 3.</div>
+</section>
+
+<!-- ================= FPB & KPK ================= -->
+<section id="fpbkpk">
+<h2>5. FPB & KPK</h2>
+<div class="rumus">FPB = faktor persekutuan terbesar. KPK = kelipatan persekutuan terkecil.</div>
+<div class="ex">FPB 12 & 18 = 6. KPK 12 & 18 = 36.</div>
+</section>
+
+<!-- ================= RASIONAL ================= -->
+<section id="rasional">
+<h2>6. Bilangan Rasional</h2>
+<div class="def">Bilangan rasional = bisa ditulis pecahan a/b. Termasuk pecahan & desimal.</div>
+<div class="ex">1/2 = 0,5. 3/4 = 0,75.</div>
+</section>
+
+<!-- ================= PECAHAN ================= -->
+<section id="pecahan">
+<h2>7. Pecahan</h2>
+<div class="rumus">Tambah/kurang: samakan penyebut. Kali: kali atas & bawah. Bagi: kali dengan kebalikan.</div>
+<div class="ex">1/2 + 1/3 = 3/6 + 2/6 = 5/6.</div>
+<div class="ex">1/2 × 1/3 = 1/6.</div>
+<div class="ex">1/2 ÷ 1/3 = 1/2 × 3/1 = 3/2.</div>
+</section>
+
+<!-- ================= DESIMAL ================= -->
+<section id="desimal">
+<h2>8. Desimal</h2>
+<div class="def">Desimal = bilangan dengan koma.</div>
+<div class="ex">0,5 + 0,25 = 0,75.</div>
+<div class="ex">0,5 × 0,2 = 0,1.</div>
+<div class="ex">0,5 ÷ 0,2 = 2,5.</div>
+</section>
+
+<!-- ================= RASIO ================= -->
+<section id="rasio">
+<h2>9. Rasio</h2>
+<div class="rumus">Rasio = perbandingan dua bilangan. Bentuk paling sederhana = bagi dengan FPB.</div>
+<div class="ex">12 : 18 = 2 : 3. Karena FPB = 6.</div>
+<div class="ex">Jika total 30 dan rasio 2:3 → bagian 1 = 12, bagian 2 = 18.</div>
+</section>
+
+<!-- ================= SOAL BUKAAN ================= -->
+<section id="soal-bukaan">
+<h2>Soal Bukaan (Klik untuk Jawaban + Langkah)</h2>
+<div class="def">Klik pertanyaan untuk melihat langkah pengerjaan lengkap.</div>
+
+<details><summary>1. -5, -2, 0, 3 → urut dari terkecil?</summary>
+<div class="langkah">1. Ingat: kiri = kecil, kanan = besar.<br>2. Urutan: -5, -2, 0, 3.<br><b>Jawaban:</b> -5, -2, 0, 3.</div>
+</details>
+
+<details><summary>2. -3 + 5 = ?</summary>
+<div class="langkah">1. Beda tanda → kurangkan.<br>2. 5 - 3 = 2.<br>3. Tanda mengikuti bilangan yang lebih besar (5, positif).<br><b>Jawaban:</b> 2.</div>
+</details>
+
+<details><summary>3. -3 + (-5) = ?</summary>
+<div class="langkah">1. Sama tanda negatif → jumlahkan.<br>2. 3 + 5 = 8.<br>3. Tanda tetap negatif.<br><b>Jawaban:</b> -8.</div>
+</details>
+
+<details><summary>4. 5 - 8 = ?</summary>
+<div class="langkah">1. 8 lebih besar dari 5.<br>2. 8 - 5 = 3.<br>3. Hasil negatif.<br><b>Jawaban:</b> -3.</div>
+</details>
+
+<details><summary>5. -5 - 3 = ?</summary>
+<div class="langkah">1. Sama-sama negatif → jumlahkan.<br>2. 5 + 3 = 8.<br>3. Tanda negatif.<br><b>Jawaban:</b> -8.</div>
+</details>
+
+<details><summary>6. (-3) × 5 = ?</summary>
+<div class="langkah">1. Beda tanda → hasil negatif.<br>2. 3 × 5 = 15.<br><b>Jawaban:</b> -15.</div>
+</details>
+
+<details><summary>7. (-3) × (-5) = ?</summary>
+<div class="langkah">1. Sama tanda → hasil positif.<br>2. 3 × 5 = 15.<br><b>Jawaban:</b> 15.</div>
+</details>
+
+<details><summary>8. (-15) ÷ 5 = ?</summary>
+<div class="langkah">1. Beda tanda → hasil negatif.<br>2. 15 ÷ 5 = 3.<br><b>Jawaban:</b> -3.</div>
+</details>
+
+<details><summary>9. (-15) ÷ (-5) = ?</summary>
+<div class="langkah">1. Sama tanda → hasil positif.<br>2. 15 ÷ 5 = 3.<br><b>Jawaban:</b> 3.</div>
+</details>
+
+<details><summary>10. Faktorisasi prima 12?</summary>
+<div class="langkah">1. 12 ÷ 2 = 6.<br>2. 6 ÷ 2 = 3.<br>3. 3 prima.<br>4. Jadi 12 = 2 × 2 × 3.<br><b>Jawaban:</b> 2 × 2 × 3.</div>
+</details>
+
+<details><summary>11. FPB 12 & 18?</summary>
+<div class="langkah">1. Faktor 12 = 1,2,3,4,6,12.<br>2. Faktor 18 = 1,2,3,6,9,18.<br>3. Faktor sama terbesar = 6.<br><b>Jawaban:</b> 6.</div>
+</details>
+
+<details><summary>12. KPK 12 & 18?</summary>
+<div class="langkah">1. Kelipatan 12: 12,24,36.<br>2. Kelipatan 18: 18,36.<br>3. Kelipatan sama terkecil = 36.<br><b>Jawaban:</b> 36.</div>
+</details>
+
+<details><summary>13. 1/2 + 1/3 = ?</summary>
+<div class="langkah">1. KPK penyebut 2 & 3 = 6.<br>2. 1/2 = 3/6. 1/3 = 2/6.<br>3. 3/6 + 2/6 = 5/6.<br><b>Jawaban:</b> 5/6.</div>
+</details>
+
+<details><summary>14. 1/2 × 1/3 = ?</summary>
+<div class="langkah">1. Kali pembilang: 1×1=1.<br>2. Kali penyebut: 2×3=6.<br><b>Jawaban:</b> 1/6.</div>
+</details>
+
+<details><summary>15. 1/2 ÷ 1/3 = ?</summary>
+<div class="langkah">1. Ubah jadi kali kebalikan.<br>2. 1/2 × 3/1 = 3/2.<br><b>Jawaban:</b> 3/2.</div>
+</details>
+
+<details><summary>16. 1/2 = desimal?</summary>
+<div class="langkah">1. Bagi pembilang dengan penyebut.<br>2. 1 ÷ 2 = 0,5.<br><b>Jawaban:</b> 0,5.</div>
+</details>
+
+<details><summary>17. 3/4 = desimal?</summary>
+<div class="langkah">1. 3 ÷ 4 = 0,75.<br><b>Jawaban:</b> 0,75.</div>
+</details>
+
+<details><summary>18. 0,5 + 0,25 = ?</summary>
+<div class="langkah">1. Jumlahkan langsung.<br>2. 0,5 + 0,25 = 0,75.<br><b>Jawaban:</b> 0,75.</div>
+</details>
+
+<details><summary>19. 0,5 × 0,2 = ?</summary>
+<div class="langkah">1. 5 × 2 = 10.<br>2. Total angka di belakang koma = 2.<br>3. Jadi 0,10 = 0,1.<br><b>Jawaban:</b> 0,1.</div>
+</details>
+
+<details><summary>20. 0,5 ÷ 0,2 = ?</summary>
+<div class="langkah">1. Ubah jadi 5 ÷ 2.<br>2. 5 ÷ 2 = 2,5.<br><b>Jawaban:</b> 2,5.</div>
+</details>
+
+<details><summary>21. 12 : 18 = bentuk sederhana?</summary>
+<div class="langkah">1. FPB 12 & 18 = 6.<br>2. 12÷6=2. 18÷6=3.<br><b>Jawaban:</b> 2:3.</div>
+</details>
+
+<details><summary>22. Total 30, rasio 2:3 → bagian 1?</summary>
+<div class="langkah">1. Total bagian = 2+3=5.<br>2. Nilai 1 bagian = 30÷5=6.<br>3. Bagian 1 = 2×6=12.<br><b>Jawaban:</b> 12.</div>
+</details>
+
+<details><summary>23. Total 30, rasio 2:3 → bagian 2?</summary>
+<div class="langkah">1. Total bagian = 5.<br>2. Nilai 1 bagian = 6.<br>3. Bagian 2 = 3×6=18.<br><b>Jawaban:</b> 18.</div>
+</details>
+
+<details><summary>24. Rasio 1 jam : 30 menit?</summary>
+<div class="langkah">1. Ubah ke satuan sama: 1 jam = 60 menit.<br>2. 60:30 = 2:1.<br><b>Jawaban:</b> 2:1.</div>
+</details>
+
+<details><summary>25. Rasio 50% : 25%?</summary>
+<div class="langkah">1. 50:25.<br>2. Bagi dengan 25.<br>3. 2:1.<br><b>Jawaban:</b> 2:1.</div>
+</details>
+
+</section>
+
+<!-- ================= KUIS ================= -->
+<section id="kuis">
+<h2>Kuis Interaktif (25 soal + langkah)</h2>
+<div id="quiz"></div>
+<div class="score" id="score">Skor: 0 / 25</div>
+<button class="reset" onclick="resetQuiz()">Ulangi kuis</button>
+</section>
+
+</main>
+
+<footer>Dibuat untuk belajar bareng • <a href="../index.html" style="color:#7dd3fc">Kembali ke Home</a></footer>
+
+<script>
+const soal=[
+{q:"Bilangan bulat negatif?",p:["-3","0","3","1/2"],b:0,p:"Bilangan bulat negatif = di kiri 0.\nContoh: -3."},
+{q:"Bilangan lebih kecil dari -2?",p:["-1","0","-3","2"],b:2,p:"Semakin ke kiri = semakin kecil.\n-3 di kiri -2, jadi -3 lebih kecil."},
+{q:"-3 + 5 = ?",p:["2","-2","8","-8"],b:0,p:"Beda tanda → kurangkan.\n5 - 3 = 2.\nTanda mengikuti bilangan lebih besar (positif).\nJadi 2."},
+{q:"Garis bilangan: -3 ? 2",p:["<",">","=","tidak tahu"],b:0,p:"-3 di kiri 2.\nKiri = kecil.\nJadi -3 < 2."},
+{q:"1/2 + 1/3 = ?",p:["2/5","5/6","1/6","3/5"],b:1,p:"Samakan penyebut.\nKPK 2 & 3 = 6.\n1/2 = 3/6. 1/3 = 2/6.\n3/6 + 2/6 = 5/6."},
+{q:"(-3) × 5 = ?",p:["15","-15","8","-8"],b:1,p:"Beda tanda → negatif.\n3 × 5 = 15.\nJadi -15."},
+{q:"(-3) × (-5) = ?",p:["15","-15","8","-8"],b:0,p:"Sama tanda → positif.\n3 × 5 = 15.\nJadi 15."},
+{q:"Faktorisasi prima 12?",p:["2×2×3","2×6","3×4","1×12"],b:0,p:"12 ÷ 2 = 6.\n6 ÷ 2 = 3.\n3 prima.\nJadi 2×2×3."},
+{q:"FPB 12 & 18?",p:["2","3","6","9"],b:2,p:"Faktor 12 = 1,2,3,4,6,12.\nFaktor 18 = 1,2,3,6,9,18.\nFaktor sama terbesar = 6."},
+{q:"Urut pecahan: 1/2, 1/3, 2/3 dari terkecil?",p:["1/3, 1/2, 2/3","1/2, 1/3, 2/3","2/3, 1/2, 1/3","1/3, 2/3, 1/2"],b:0,p:"Samakan penyebut 6.\n1/2=3/6. 1/3=2/6. 2/3=4/6.\nUrut: 2/6, 3/6, 4/6.\nJadi 1/3, 1/2, 2/3."},
+{q:"1/2 = desimal?",p:["0,2","0,5","0,25","0,75"],b:1,p:"1 ÷ 2 = 0,5."},
+{q:"Faktor 12?",p:["1,2,3,4,6,12","1,2,3","2,3,4","1,12"],b:0,p:"Semua bilangan yang habis membagi 12."},
+{q:"1/2 × 1/3 = ?",p:["1/6","2/6","1/5","3/6"],b:0,p:"Kali pembilang & penyebut.\n1×1=1. 2×3=6.\nJadi 1/6."},
+{q:"-5 - 3 = ?",p:["-8","8","-2","2"],b:0,p:"Sama-sama negatif → jumlahkan.\n5+3=8.\nTanda negatif.\nJadi -8."},
+{q:"(-15) ÷ (-5) = ?",p:["3","-3","5","-5"],b:0,p:"Sama tanda → positif.\n15÷5=3.\nJadi 3."},
+{q:"0,5 + 0,25 = ?",p:["0,75","0,55","0,7","0,3"],b:0,p:"Jumlahkan langsung.\n0,5+0,25=0,75."},
+{q:"0,5 × 0,2 = ?",p:["0,1","0,01","1","0,25"],b:0,p:"5×2=10.\nTotal angka di belakang koma = 2.\nJadi 0,10 = 0,1."},
+{q:"0,5 ÷ 0,2 = ?",p:["2,5","0,25","25","0,025"],b:0,p:"Ubah jadi 5 ÷ 2.\n5÷2=2,5."},
+{q:"12 : 18 = bentuk sederhana?",p:["2:3","3:2","1:2","2:1"],b:0,p:"FPB 12 & 18 = 6.\n12÷6=2. 18÷6=3.\nJadi 2:3."},
+{q:"Total 30, rasio 2:3 → bagian 1?",p:["12","18","10","15"],b:0,p:"Total bagian = 5.\nNilai 1 bagian = 30÷5=6.\nBagian 1 = 2×6=12."},
+{q:"Total 30, rasio 2:3 → bagian 2?",p:["12","18","10","15"],b:1,p:"Total bagian = 5.\nNilai 1 bagian = 6.\nBagian 2 = 3×6=18."},
+{q:"Rasio 20:30 = bentuk sederhana?",p:["2:3","3:2","1:2","2:1"],b:0,p:"FPB 20 & 30 = 10.\n20÷10=2. 30÷10=3.\nJadi 2:3."},
+{q:"Rasio 1 jam : 30 menit?",p:["2:1","1:2","1:1","3:1"],b:0,p:"1 jam = 60 menit.\n60:30 = 2:1."},
+{q:"Rasio 50% : 25%?",p:["2:1","1:2","1:1","3:1"],b:0,p:"50:25.\nBagi dengan 25.\nJadi 2:1."},
+{q:"Operasi campuran: 5 - 2 × 3 = ?",p:["-1","1","9","-9"],b:0,p:"Kali dulu: 2×3=6.\nLalu 5-6=-1.\nJadi -1."}
+];
+const box=document.getElementById('quiz');
+let skor=0,dijawab=0;
+function render(){
+  box.innerHTML='';skor=0;dijawab=0;updateScore();
+  soal.forEach((s,i)=>{
+    const d=document.createElement('div');d.className='q';
+    const p=document.createElement('p');p.textContent=(i+1)+'. '+s.q;d.appendChild(p);
+    s.p.forEach((t,j)=>{
+      const o=document.createElement('button');o.className='opt';o.textContent=t;
+      o.onclick=()=>{
+        if(d.dataset.done)return;d.dataset.done=1;dijawab++;
+        const all=d.querySelectorAll('.opt');
+        if(j===s.b){o.classList.add('ok');skor++;}
+        else{o.classList.add('bad');all[s.b].classList.add('ok');}
+        const exp=document.createElement('div');exp.className='penjelasan';exp.textContent='Langkah pengerjaan:\n'+s.p;
+        d.appendChild(exp);
+        updateScore();
+      };
+      d.appendChild(o);
+    });
+    box.appendChild(d);
+  });
+}
+function updateScore(){
+  document.getElementById('score').textContent='Skor: '+skor+' / '+soal.length+' (dijawab '+dijawab+')';
+}
+function resetQuiz(){render();window.scrollTo({top:document.getElementById('kuis').offsetTop-60,behavior:'smooth'});}
+render();
+</script>
+</body>
+</html>
