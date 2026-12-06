@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Informatika VII — SAS Semester 1 (Super Lengkap)</title>
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--accent:#38bdf8;--ok:#34d399;--warn:#fbbf24;--bad:#f87171;--soft:#7dd3fc;--sky:#a78bfa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,Segoe UI,Arial,sans-serif;line-height:1.85}
+header{padding:34px 18px;text-align:center;background:linear-gradient(135deg,#0ea5e9,#2563eb);color:#fff}
+h1{margin:0;font-size:clamp(22px,5vw,34px);letter-spacing:.4px}
+header p{margin:8px 0 0;opacity:.95;font-size:15px}
+.home{display:inline-block;margin-top:14px;padding:8px 16px;background:rgba(255,255,255,.22);color:#fff;border-radius:999px;text-decoration:none;font-size:14px}
+nav{position:sticky;top:0;z-index:10;background:#0b1220;padding:10px;display:flex;gap:8px;overflow-x:auto;border-bottom:1px solid #334155}
+nav a{white-space:nowrap;color:var(--soft);text-decoration:none;padding:6px 12px;background:#1e293b;border-radius:999px;font-size:13.5px}
+main{max-width:1000px;margin:auto;padding:20px}
+section{background:var(--card);border-radius:16px;padding:22px;margin:22px 0;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+h2{color:var(--accent);margin-top:0;font-size:clamp(20px,4vw,26px)}
+h3{color:var(--soft);margin:26px 0 8px;padding-top:10px;border-top:1px dashed #334155}
+h3:first-of-type{border-top:0;padding-top:0}
+h4{color:var(--sky);margin:18px 0 6px;font-size:16px}
+ul,ol{padding-left:22px}
+li{margin:7px 0}
+p{margin:10px 0}
+
+.def{border-left:4px solid var(--accent);background:rgba(56,189,248,.09);padding:12px 16px;border-radius:8px;margin:12px 0}
+.tip{border-left:4px solid var(--ok);background:rgba(52,211,153,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
+.rumus{border-left:4px solid #f472b6;background:rgba(244,114,182,.1);padding:12px 16px;border-radius:8px;margin:12px 0;font-weight:600}
+.warn{border-left:4px solid var(--warn);background:rgba(251,191,36,.09);padding:12px 16px;border-radius:8px;margin:12px 0}
+.salah{border-left:4px solid var(--bad);background:rgba(248,113,113,.09);padding:12px 16px;border-radius:8px;margin:12px 0}
+.analogi{border-left:4px solid var(--sky);background:rgba(167,139,250,.08);padding:12px 16px;border-radius:8px;margin:12px 0;font-style:italic}
+.ex{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px 16px;margin:12px 0;font-size:15px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid #334155;padding:9px;text-align:left;vertical-align:top;min-width:90px}
+th{background:#334155;color:#fff}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+b.k{color:#fde68a}
+code{background:#0f172a;color:#fde68a;padding:2px 6px;border-radius:5px;font-size:13.5px;border:1px solid #334155}
+
+details{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px 16px;margin:10px 0}
+details[open]{background:#0b1220}
+summary{cursor:pointer;font-weight:600;color:var(--soft);outline:none}
+summary:hover{color:#bae6fd}
+.langkah{margin-top:10px;font-size:15px;color:var(--text);line-height:1.85}
+.badge{display:inline-block;background:#334155;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;margin-right:6px;letter-spacing:.3px}
+
+.q{background:#0f172a;border:1px solid #334155;border-radius:12px;padding:14px;margin:14px 0}
+.q p{margin:0 0 8px;font-weight:600}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:var(--text);font-size:15px;cursor:pointer;transition:.15s}
+.opt:hover:not([disabled]){background:#334155}
+.opt.ok{background:rgba(52,211,153,.25);border-color:var(--ok)}
+.opt.bad{background:rgba(248,113,113,.25);border-color:var(--bad)}
+.opt[disabled]{cursor:not-allowed;opacity:0.7}
+.penjelasan{margin-top:10px;font-size:14.5px;color:var(--soft);white-space:pre-line;background:rgba(125,211,252,.05);border-left:3px solid var(--soft);padding:10px 14px;border-radius:6px}
+.score{position:sticky;bottom:10px;background:#0b1220;border:1px solid var(--accent);padding:10px 16px;border-radius:999px;text-align:center;margin-top:16px;font-weight:700;font-size:16px;z-index:5}
+button.reset{margin-top:10px;padding:10px 18px;border:0;border-radius:999px;background:var(--accent);color:#0f172a;font-weight:700;cursor:pointer;font-size:14px}
+button.reset:hover{background:#7dd3fc}
+footer{text-align:center;color:#94a3b8;font-size:13px;padding:26px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Informatika VII — SAS Semester 1</h1>
+<p>SMP Negeri 9 Madiun • Tahun Ajaran 2026/2027</p>
+<p style="font-size:14px;opacity:.9">💻 Panduan Super Lengkap — Berpikir Komputasional & Literasi Digital</p>
+</header>
+
+<nav>
+<a href="#bk">Berpikir Komputasional</a>
+<a href="#email">Email & Literasi</a>
+<a href="#search">Search Engine & GUI</a>
+<a href="#tools">File, Folder & Tools TIK</a>
+<a href="#pembahasan">Pembahasan Kisi-kisi</a>
+<a href="#kuis">Kuis Interaktif</a>
+</nav>
+
+<main>
+
+<!-- ================= BERPIKIR KOMPUTASIONAL ================= -->
+<section id="bk">
+<h2>🧠 1. Berpikir Komputasional (BK)</h2>
+<div class="def">
+<b>Berpikir Komputasional</b> adalah cara berpikir untuk menyelesaikan masalah secara efektif, efisien, dan terstruktur, layaknya cara kerja komputer.
+</div>
+<div class="analogi">
+💡 <b>Analogi:</b> Bayangkan kamu punya kamar yang super berantakan. Kalau kamu panik dan asal lempar barang, kamar gak akan rapi. Tapi kalau kamu pakai "Berpikir Komputasional", kamu akan urutkan: (1) Pisahkan baju kotor, (2) Buang sampah, (3) Susun buku. Nah, itulah inti BK!
+</div>
+
+<h3>4 Pilar Berpikir Komputasional (Wajib Hafal!)</h3>
+<table>
+<tr><th>Pilar</th><th>Artinya</th><th>Contoh Kasus</th></tr>
+<tr><td><b>1. Dekomposisi</b></td><td>Memecah masalah besar menjadi bagian-bagian kecil yang lebih mudah diselesaikan.</td><td>Mengurai sampah plastik di sekolah (dipisah organik/anorganik).</td></tr>
+<tr><td><b>2. Pengenalan Pola</b></td><td>Mencari kesamaan atau kemiripan dari masalah-masalah yang ada.</td><td>Menyusun puzzle atau melihat pola gerakan robot.</td></tr>
+<tr><td><b>3. Abstraksi</b></td><td>Mengabaikan hal-hal yang tidak penting dan fokus pada informasi inti/utama.</td><td>Mencari rute tercepat (fokus pada jarak & macet, abaikan warna mobil).</td></tr>
+<tr><td><b>4. Algoritma</b></td><td>Menyusun langkah-langkah yang berurutan dan sistematis untuk menyelesaikan masalah.</td><td>Langkah-langkah mencuci tangan, atau algoritma mesin minuman.</td></tr>
+</table>
+
+<h3>Penerapan Abstraksi</h3>
+<div class="ex">
+<b>Kasus: Perkiraan Cuaca & Rute Tercepat</b><br>
+Kalau kamu mau ke sekolah dan melihat aplikasi cuaca/maps, kamu gak peduli mobilnya warna apa, atau merk apa. Kamu cuma peduli: <b>Apakah hujan? Berapa lama jarak tempuhnya? Apakah macet?</b>. Membuang info gak penting dan fokus ke info penting itu namanya <b>Abstraksi</b>.
+</div>
+
+<h3>Penerapan Algoritma (Flowchart)</h3>
+<div class="ex">
+<b>Kasus: Menghitung nilai siswa (Flowchart)</b><br>
+Alur berpikirnya (Algoritma):<br>
+1. Mulai (Start)<br>
+2. Masukkan Nilai (Input)<br>
+3. Apakah Nilai > 75? (Decision/Percabangan)<br>
+4. Jika Ya: "Lulus". Jika Tidak: "Remedial"<br>
+5. Selesai (End)
+</div>
+</section>
+
+<!-- ================= LITERASI DIGITAL ================= -->
+<section id="email">
+<h2>📧 2. Literasi Digital: Email & Keamanan Data</h2>
+<div class="def"><b>Email (Electronic Mail)</b> adalah surat elektronik yang dikirim melalui jaringan internet.</div>
+<div class="analogi">📬 <b>Analogi:</b> Email itu kayak ngirim surat di kantor pos. Kamu butuh alamat yang tepat (email tujuan), perangko (kuota internet), dan amplop (subjek/isi surat).</div>
+
+<h3>Bagian-bagian Email</h3>
+<ul>
+<li><b>To:</b> Alamat email tujuan utama.</li>
+<li><b>Cc (Carbon Copy):</b> Salinan email, penerima bisa lihat siapa saja yang di-cc.</li>
+<li><b>Bcc (Blind Carbon Copy):</b> Salinan buta, penerima lain <b>tidak bisa melihat</b> siapa saja yang di-bcc.</li>
+<li><b>Subject:</b> Judul email (biar penerima tau isinya apa).</li>
+<li><b>Attachment (Lampiran):</b> File yang ikut dikirim (foto, pdf, dll).</li>
+<li><b>Reply:</b> Balas email.</li>
+<li><b>Forward (Teruskan):</b> Meneruskan email yang diterima ke orang lain.</li>
+</ul>
+
+<h3>Kenapa Email Gagal Terkirim?</h3>
+<div class="warn">
+<ul>
+<li>Alamat email tujuan salah/typo (misal: kurang @gmail.com).</li>
+<li>Email tujuan penuh (kuota penyimpanan habis).</li>
+<li>Koneksi internet terputus.</li>
+<li>File lampiran terlalu besar.</li>
+</ul>
+</div>
+
+<h3>Keamanan Data Pribadi</h3>
+<div class="salah">
+❌ <b>Jangan pernah:</b> Sembarangan kasih Password, NIK, atau Nama Ibu Kandung ke website sembarangan.<br>
+✅ <b>Lakukan:</b> Selalu Log Out setelah pakai komputer umum, gunakan password yang kuat (kombinasi huruf, angka, simbol).
+</div>
+</section>
+
+<!-- ================= SEARCH ENGINE & GUI ================= -->
+<section id="search">
+<h2>🔍 3. Search Engine, Browser & GUI</h2>
+<div class="def"><b>Search Engine (Mesin Pencari)</b> adalah program di internet yang membantu kita menemukan informasi dengan memasukkan kata kunci (keyword). Contoh: Google, Bing, Yahoo.</div>
+
+<h3>Browser vs Search Engine</h3>
+<div class="tip">
+<b>Browser (Peramban):</b> Aplikasi untuk membuka internet. (Contoh: Google Chrome, Mozilla Firefox, Safari, Microsoft Edge).<br>
+<b>Search Engine:</b> Website di dalam browser yang buat nyari info (Contoh: Google).
+</div>
+
+<h3>Bagian-bagian Browser</h3>
+<ul>
+<li><b>Address Bar:</b> Kolom untuk mengetik alamat web/situs (URL). Misal: <code>www.google.com</code>.</li>
+<li><b>Tombol Back/Forward:</b> Untuk mundur/maju ke halaman sebelumnya.</li>
+<li><b>Tombol Refresh:</b> Memuat ulang halaman.</li>
+<li><b>Bookmark/Star:</b> Menyimpan halaman favorit.</li>
+<li><b>Tab:</b> Membuka banyak halaman dalam satu jendela.</li>
+</ul>
+
+<h3>Apa itu GUI?</h3>
+<div class="def"><b>GUI (Graphical User Interface)</b> adalah tampilan antarmuka komputer yang menggunakan <b>grafis/visual</b> (ikon, gambar, tombol) agar mudah digunakan oleh manusia. Kebalikannya adalah CLI (Command Line Interface) yang pakai teks hitam putih.</div>
+<div class="analogi">🖱️ <b>Analogi:</b> GUI itu kayak kamu main game di HP, tinggal pencet-pencet ikon. Kalau CLI itu kayak hacker di film yang ngetik kode-kode ribet di layar hitam.</div>
+</section>
+
+<!-- ================= FILE, FOLDER & TOOLS ================= -->
+<section id="tools">
+<h2>📁 4. File, Folder & Tools TIK</h2>
+<h3>File dan Folder</h3>
+<table>
+<tr><th>Istilah</th><th>Fungsi</th></tr>
+<tr><td><b>File</b></td><td>Tempat menyimpan data/dokumen (misal: <code>tugas.docx</code>, <code>foto.jpg</code>).</td></tr>
+<tr><td><b>Folder (Direktori)</b></td><td>Tempat untuk merapikan/mengelompokkan file agar tidak berantakan.</td></tr>
+</table>
+
+<h3>Macam-macam Tools TIK</h3>
+<div class="ex">
+<b>1. Aplikasi Pelindung Komputer (Antivirus/Malware):</b><br>
+Contoh: Windows Defender, Avast, Kaspersky, McAfee.<br><br>
+<b>2. Aplikasi Presentasi:</b><br>
+Contoh: Microsoft PowerPoint, Google Slides, Canva, Prezi.<br><br>
+<b>3. Layanan Penyimpanan Cloud (Awan):</b><br>
+Contoh: Google Drive, Microsoft OneDrive, Dropbox, iCloud.<br><br>
+<b>4. Pengolah Kata:</b> Microsoft Word, Google Docs.<br>
+<b>5. Pengolah Angka:</b> Microsoft Excel, Google Sheets.
+</div>
+</section>
+
+<!-- ================= PEMBAHASAN KISI-KISI ================= -->
+<section id="pembahasan">
+<h2>📝 Pembahasan Sesuai Kisi-kisi</h2>
+
+<details><summary><b>Berpikir Komputasional</b></summary>
+<div class="langkah">
+1. <b>4 Pilar BK:</b> Dekomposisi, Pengenalan Pola, Abstraksi, Algoritma.<br>
+2. <b>Abstraksi</b> dipakai buat perkiraan cuaca, rute tercepat, antrean kantin.<br>
+3. <b>Dekomposisi</b> dipakai buat pesan makanan, urai sampah.<br>
+4. <b>Algoritma</b> dipakai buat cuci tangan, flowchart nilai, mesin minuman, rute ke sekolah.
+</div>
+</details>
+
+<details><summary><b>Pengenalan Pola & Email</b></summary>
+<div class="langkah">
+1. <b>Pengenalan pola</b> dipakai buat selesaikan puzzle, gerakan robot, pola gambar, lipatan kertas.<br>
+2. <b>Email</b> kepanjangan dari Electronic Mail.<br>
+3. <b>Forward</b> = meneruskan email.<br>
+4. <b>Gagal kirim email</b> karena alamat salah, internet mati, atau kotak penuh.<br>
+5. <b>Keamanan data</b> = jangan asal kasih password.
+</div>
+</details>
+
+<details><summary><b>Search Engine, GUI & File</b></summary>
+<div class="langkah">
+1. <b>Search engine</b> = Google, Bing.<br>
+2. <b>Browser</b> = Chrome, Firefox, Safari, Edge.<br>
+3. <b>Address Bar</b> = tempat ngetik alamat web.<br>
+4. <b>Simpan dokumen</b> = Ctrl+S / ikon disket.<br>
+5. <b>GUI</b> = tampilan grafis (ikon).<br>
+6. <b>File</b> = data, <b>Folder</b> = tempat nyimpen file.
+</div>
+</details>
+
+<details><summary><b>Tools TIK</b></summary>
+<div class="langkah">
+1. <b>Antivirus</b> = Avast, Windows Defender.<br>
+2. <b>Presentasi</b> = PowerPoint, Canva.<br>
+3. <b>Cloud storage</b> = Google Drive, Dropbox.
+</div>
+</details>
+</section>
+
+<!-- ================= KUIS ================= -->
+<section id="kuis">
+<h2>🎮 Kuis Interaktif — 25 Soal</h2>
+<p>Klik jawaban yang menurutmu benar. Skor dan penjelasan lengkap akan langsung muncul!</p>
+<div id="quiz"></div>
+<div class="score" id="score">Skor: 0 / 25</div>
+<button class="reset" onclick="resetQuiz()">🔄 Ulangi Kuis</button>
+</section>
+
+</main>
+
+<footer>Dibuat untuk belajar sungguh-sungguh 💪 — <a href="../index.html" style="color:#7dd3fc">Kembali ke Home</a></footer>
+
+<script>
+var soal = [
+  {q:"Berpikir komputasional adalah...", p:["Cara berpikir untuk menyelesaikan masalah secara efektif, efisien, dan terstruktur","Cara menggunakan komputer untuk main game","Belajar menghitung cepat","Cara membuat program aplikasi"], b:0, e:"BK adalah pendekatan berpikir untuk memecahkan masalah layaknya komputer, bukan sekadar belajar ngoding atau main komputer."},
+  {q:"Berikut ini yang BUKAN termasuk 4 Pilar Berpikir Komputasional adalah...", p:["Abstraksi","Dekomposisi","Komunikasi","Algoritma"], b:2, e:"4 Pilar BK = Dekomposisi, Pengenalan Pola, Abstraksi, dan Algoritma. Komunikasi bukan termasuk pilar BK."},
+  {q:"Memecah masalah besar menjadi bagian-bagian kecil yang lebih mudah diselesaikan disebut...", p:["Dekomposisi","Abstraksi","Pengenalan Pola","Algoritma"], b:0, e:"Dekomposisi = memecah (dekomposisi). Contoh: mengurai sampah plastik."},
+  {q:"Mencari kesamaan atau kemiripan dari masalah untuk menyelesaikannya adalah teknik...", p:["Pengenalan Pola","Abstraksi","Dekomposisi","Algoritma"], b:0, e:"Pengenalan Pola = mencari pola/kesamaan. Contoh: menyusun puzzle."},
+  {q:"Saat mencari rute tercepat, kita mengabaikan warna mobil dan fokus pada jarak/macet. Teknik ini disebut...", p:["Abstraksi","Dekomposisi","Algoritma","Pengenalan Pola"], b:0, e:"Abstraksi = membuang info tidak penting, fokus ke info inti (jarak & macet)."},
+  {q:"Menyusun langkah-langkah berurutan untuk mencuci tangan adalah contoh dari...", p:["Algoritma","Abstraksi","Dekomposisi","Pengenalan Pola"], b:0, e:"Algoritma = langkah-langkah berurutan dan sistematis."},
+  {q:"Urutan langkah dalam flowchart (diagram alir) untuk menghitung nilai siswa termasuk penerapan...", p:["Algoritma","Pengenalan Pola","Dekomposisi","Abstraksi"], b:0, e:"Flowchart adalah bentuk visual dari Algoritma."},
+  {q:"Kepanjangan dari Email adalah...", p:["Electronic Mail","Elektronik Mail","E-Mail","Electronic Message"], b:0, e:"Email = Electronic Mail (Surat Elektronik)."},
+  {q:"Fitur email yang berfungsi meneruskan email ke orang lain disebut...", p:["Forward","Reply","Cc","Bcc"], b:0, e:"Forward = Teruskan. Reply = Balas."},
+  {q:"Manakah yang BUKAN penyebab email gagal terkirim?", p:["Alamat email tujuan benar","Koneksi internet terputus","Kotak masuk penerima penuh","Alamat email tujuan salah ketik"], b:0, e:"Kalau alamat email benar, harusnya terkirim. Gagal terkirim biasanya karena salah alamat, internet mati, atau memori penuh."},
+  {q:"Cara menjaga keamanan data pribadi adalah...", p:["Tidak sembarangan memberikan password kepada orang lain","Membagikan NIK di media sosial","Menggunakan password yang mudah ditebak","Menggunakan WiFi umum untuk transaksi bank"], b:0, e:"Password harus dirahasiakan. Jangan pernah bagikan ke orang lain."},
+  {q:"Aplikasi yang digunakan untuk mencari informasi di internet disebut...", p:["Search Engine","Browser","GUI","File Explorer"], b:0, e:"Search Engine (Mesin Pencari) = Google, Bing, Yahoo."},
+  {q:"Berikut ini yang termasuk Search Engine adalah...", p:["Google","Google Chrome","Mozilla Firefox","Windows Explorer"], b:0, e:"Google itu Search Engine. Chrome dan Firefox itu Browser."},
+  {q:"Berikut ini yang termasuk aplikasi Browser adalah...", p:["Mozilla Firefox","Bing","Yahoo","Google"], b:0, e:"Firefox itu Browser. Bing, Yahoo, dan Google adalah Search Engine."},
+  {q:"Bagian dari browser yang berfungsi untuk mengetikkan alamat web/situs disebut...", p:["Address Bar","Search Bar","Tab Bar","Toolbar"], b:0, e:"Address Bar = tempat mengetik URL (misal: www.google.com)."},
+  {q:"Fungsi dari tombol 'Refresh' pada browser adalah...", p:["Memuat ulang halaman","Menyimpan halaman","Menutup halaman","Membuka halaman baru"], b:0, e:"Refresh = memuat ulang (reload) halaman agar update."},
+  {q:"Kepanjangan dari GUI adalah...", p:["Graphical User Interface","Graphic User Internet","General User Interface","Google User Interface"], b:0, e:"GUI = Graphical User Interface. Tampilan berbasis grafis/ikon."},
+  {q:"Tampilan komputer yang menggunakan ikon dan gambar agar mudah digunakan disebut...", p:["GUI","CLI","URL","HTML"], b:0, e:"GUI menggunakan ikon/gambar. CLI menggunakan teks kode hitam putih."},
+  {q:"Fungsi utama Folder adalah...", p:["Merapikan dan mengelompokkan file","Menyimpan data gambar","Menghapus file","Mengedit dokumen"], b:0, e:"Folder = tempat untuk mengelompokkan file agar rapi."},
+  {q:"Aplikasi yang berfungsi melindungi komputer dari virus dan malware adalah...", p:["Antivirus","PowerPoint","Google Drive","Microsoft Word"], b:0, e:"Antivirus (contoh: Windows Defender, Avast) melindungi dari virus."},
+  {q:"Berikut yang termasuk aplikasi presentasi adalah...", p:["Microsoft PowerPoint","Microsoft Word","Microsoft Excel","Windows Defender"], b:0, e:"PowerPoint = presentasi. Word = pengolah kata. Excel = pengolah angka."},
+  {q:"Layanan penyimpanan file secara online (di internet) disebut...", p:["Cloud Storage","Hardisk Eksternal","Flashdisk","CD Room"], b:0, e:"Cloud Storage = penyimpanan awan (Google Drive, Dropbox, OneDrive)."},
+  {q:"Berikut ini yang termasuk layanan Cloud Storage adalah...", p:["Google Drive","Google Chrome","Google Search","Google Translate"], b:0, e:"Google Drive adalah cloud storage. Chrome itu browser, Search itu mesin pencari."},
+  {q:"Untuk mempermudah menyimpan dokumen di komputer, kita menggunakan tombol...", p:["Ctrl + S","Ctrl + P","Ctrl + C","Ctrl + V"], b:0, e:"Ctrl + S = Save (Simpan). Ctrl + P = Print (Cetak)."},
+  {q:"File berisi data/dokumen, sedangkan folder berisi...", p:["Kumpulan file","Kumpulan hardware","Kumpulan internet","Kumpulan virus"], b:0, e:"Folder adalah wadah yang berisi kumpulan file agar rapi dan terorganisir."}
+];
+
+var answered = {};
+var skor = 0;
+
+function renderQuiz(){
+  var box = document.getElementById('quiz');
+  box.innerHTML = '';
+  soal.forEach(function(item, idx){
+    var q = document.createElement('div');
+    q.className = 'q';
+    q.id = 'q-' + idx;
+    var p = document.createElement('p');
+    p.innerHTML = '<span class="badge">Soal ' + (idx+1) + '</span> ' + item.q;
+    q.appendChild(p);
+    
+    item.p.forEach(function(opt, oi){
+      var btn = document.createElement('button');
+      btn.className = 'opt';
+      btn.innerHTML = '<b>' + String.fromCharCode(65+oi) + '.</b> ' + opt;
+      btn.onclick = function(){ pilih(idx, oi, btn); };
+      q.appendChild(btn);
+    });
+    
+    var pen = document.createElement('div');
+    pen.className = 'penjelasan';
+    pen.id = 'pen-' + idx;
+    pen.style.display = 'none';
+    q.appendChild(pen);
+    box.appendChild(q);
+  });
+}
+
+function pilih(idx, oi, btn){
+  if (answered[idx]) return;
+  answered[idx] = true;
+  
+  var item = soal[idx];
+  var allBtns = btn.parentNode.querySelectorAll('.opt');
+  
+  allBtns.forEach(function(b){ 
+    b.disabled = true; 
+    b.style.cursor = 'not-allowed';
+  });
+  
+  if (oi === item.b) {
+    btn.classList.add('ok');
+    skor++;
+  } else {
+    btn.classList.add('bad');
+    allBtns[item.b].classList.add('ok');
+  }
+  
+  var pen = document.getElementById('pen-' + idx);
+  pen.innerHTML = '💡 <b>Penjelasan:</b> ' + item.e;
+  pen.style.display = 'block';
+  
+  document.getElementById('score').textContent = 'Skor: ' + skor + ' / ' + soal.length;
+}
+
+function resetQuiz(){
+  answered = {};
+  skor = 0;
+  document.getElementById('score').textContent = 'Skor: 0 / ' + soal.length;
+  renderQuiz();
+}
+
+renderQuiz();
+</script>
+</body>
+</html>
