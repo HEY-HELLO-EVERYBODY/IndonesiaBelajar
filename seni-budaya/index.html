@@ -3,177 +3,193 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Seni Budaya VII — SAS Semester 1 (Full)</title>
+<title>Seni Budaya VII — Panduan Sakti SAS</title>
 <style>
-:root{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--accent:#a78bfa;--ok:#34d399;--warn:#fbbf24;--bad:#f87171;--soft:#c4b5fd;--sky:#7dd3fc}
+:root{--bg:#0b1120;--card:#1e293b;--text:#f1f5f9;--accent:#a78bfa;--ok:#10b981;--warn:#fbbf24;--bad:#ef4444;--soft:#93c5fd;--sky:#38bdf8}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,Segoe UI,Arial,sans-serif;line-height:1.85}
-header{padding:34px 18px;text-align:center;background:linear-gradient(135deg,#8b5cf6,#ec4899);color:#fff}
-h1{margin:0;font-size:clamp(22px,5vw,34px)}
-header p{margin:8px 0 0;font-size:15px}
-.home{display:inline-block;margin-top:14px;padding:8px 16px;background:rgba(255,255,255,.22);color:#fff;border-radius:999px;text-decoration:none;font-size:14px}
-nav{position:sticky;top:0;z-index:10;background:#0b1220;padding:10px;display:flex;gap:8px;overflow-x:auto;border-bottom:1px solid #334155}
-nav a{white-space:nowrap;color:var(--sky);text-decoration:none;padding:6px 12px;background:#1e293b;border-radius:999px;font-size:13.5px}
-main{max-width:1000px;margin:auto;padding:20px}
-section{background:var(--card);border-radius:16px;padding:22px;margin:22px 0;box-shadow:0 4px 18px rgba(0,0,0,.25)}
-h2{color:var(--accent);margin-top:0;font-size:clamp(20px,4vw,26px)}
-h3{color:var(--soft);margin:26px 0 8px;padding-top:10px;border-top:1px dashed #334155}
-h3:first-of-type{border-top:0;padding-top:0}
-p{margin:10px 0}
-.def{border-left:4px solid var(--accent);background:rgba(167,139,250,.09);padding:12px 16px;border-radius:8px;margin:12px 0}
-.tip{border-left:4px solid var(--ok);background:rgba(52,211,153,.08);padding:12px 16px;border-radius:8px;margin:12px 0}
-.analogi{border-left:4px solid var(--sky);background:rgba(125,211,252,.08);padding:12px 16px;border-radius:8px;margin:12px 0;font-style:italic}
-.salah{border-left:4px solid var(--bad);background:rgba(248,113,113,.09);padding:12px 16px;border-radius:8px;margin:12px 0}
-table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px;display:block;overflow-x:auto}
-th,td{border:1px solid #334155;padding:9px;text-align:left;vertical-align:top}
-th{background:#334155;color:#fff}
-details{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px 16px;margin:10px 0}
-details[open]{background:#0b1220}
-summary{cursor:pointer;font-weight:600;color:var(--sky);outline:none}
-.langkah{margin-top:10px;font-size:15px;line-height:1.85}
-.badge{display:inline-block;background:#334155;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;margin-right:6px}
-.q{background:#0f172a;border:1px solid #334155;border-radius:12px;padding:14px;margin:14px 0}
-.q p{margin:0 0 8px;font-weight:600}
-.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:var(--text);font-size:15px;cursor:pointer}
-.opt:hover:not([disabled]){background:#334155}
-.opt.ok{background:rgba(52,211,153,.25);border-color:var(--ok)}
-.opt.bad{background:rgba(248,113,113,.25);border-color:var(--bad)}
-.opt[disabled]{cursor:not-allowed;opacity:0.7}
-.penjelasan{margin-top:10px;font-size:14.5px;color:var(--soft);white-space:pre-line;background:rgba(167,139,250,.05);border-left:3px solid var(--soft);padding:10px 14px;border-radius:6px}
-.score{position:sticky;bottom:10px;background:#0b1220;border:1px solid var(--accent);padding:10px 16px;border-radius:999px;text-align:center;margin-top:16px;font-weight:700;font-size:16px;z-index:5}
-button.reset{margin-top:10px;padding:10px 18px;border:0;border-radius:999px;background:var(--accent);color:#0f172a;font-weight:700;cursor:pointer;font-size:14px}
-footer{text-align:center;color:#94a3b8;font-size:13px;padding:26px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,Segoe UI,Arial,sans-serif;line-height:1.9}
+header{padding:40px 18px;text-align:center;background:linear-gradient(135deg,#6d28d9,#be185d);color:#fff;box-shadow:0 4px 20px rgba(0,0,0,0.4)}
+h1{margin:0;font-size:clamp(24px,6vw,38px);letter-spacing:1px}
+header p{margin:10px 0 0;font-size:16px;opacity:.9}
+nav{position:sticky;top:0;z-index:10;background:#0f172a;padding:12px;display:flex;gap:10px;overflow-x:auto;border-bottom:1px solid #334155;box-shadow:0 4px 10px rgba(0,0,0,0.3)}
+nav a{white-space:nowrap;color:var(--sky);text-decoration:none;padding:8px 16px;background:#1e293b;border-radius:999px;font-size:14px;font-weight:600;transition:.2s}
+nav a:hover{background:#334155}
+main{max-width:1050px;margin:auto;padding:20px}
+section{background:var(--card);border-radius:16px;padding:25px;margin:25px 0;box-shadow:0 8px 25px rgba(0,0,0,0.3);border:1px solid #334155}
+h2{color:var(--accent);margin-top:0;font-size:clamp(22px,5vw,28px);border-bottom:2px solid #334155;padding-bottom:10px}
+h3{color:var(--soft);margin:30px 0 10px;font-size:20px}
+p{margin:12px 0;font-size:16px}
+
+.def{border-left:5px solid var(--accent);background:rgba(167,139,250,.1);padding:15px 20px;border-radius:0 10px 10px 0;margin:15px 0;font-size:16px}
+.tip{border-left:5px solid var(--ok);background:rgba(16,185,129,.1);padding:15px 20px;border-radius:0 10px 10px 0;margin:15px 0;font-size:16px}
+.salah{border-left:5px solid var(--bad);background:rgba(239,68,68,.1);padding:15px 20px;border-radius:0 10px 10px 0;margin:15px 0;font-size:16px}
+.analogi{border-left:5px solid var(--sky);background:rgba(56,189,248,.1);padding:15px 20px;border-radius:0 10px 10px 0;margin:15px 0;font-size:16px;font-style:italic}
+.ex{background:#0f172a;border:1px dashed #475569;border-radius:10px;padding:15px 20px;margin:15px 0;font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;display:block;overflow-x:auto;border-radius:8px}
+th,td{border:1px solid #475569;padding:12px;text-align:left}
+th{background:#334155;color:#fff;font-weight:bold}
+tr:nth-child(even) td{background:rgba(255,255,255,.03)}
+
+details{background:#0f172a;border:1px solid #475569;border-radius:10px;padding:15px 20px;margin:12px 0;transition:.3s}
+details[open]{background:#1e293b;border-color:var(--accent)}
+summary{cursor:pointer;font-weight:bold;color:var(--sky);font-size:16px;outline:none}
+summary:hover{color:#bae6fd}
+.langkah{margin-top:15px;font-size:16px;line-height:1.9;border-top:1px solid #334155;padding-top:15px}
+.badge{display:inline-block;background:#334155;color:var(--accent);border-radius:6px;padding:4px 12px;font-size:14px;font-weight:bold;margin-right:10px}
+
+.q{background:#0f172a;border:1px solid #475569;border-radius:12px;padding:20px;margin:20px 0}
+.q p{margin:0 0 15px;font-weight:bold;font-size:17px}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 16px;border-radius:8px;border:1px solid #475569;background:#1e293b;color:var(--text);font-size:16px;cursor:pointer;transition:.2s}
+.opt:hover:not([disabled]){background:#334155;transform:translateX(5px)}
+.opt.ok{background:rgba(16,185,129,.3);border-color:var(--ok);font-weight:bold}
+.opt.bad{background:rgba(239,68,68,.3);border-color:var(--bad);text-decoration:line-through}
+.opt[disabled]{cursor:not-allowed;opacity:0.8}
+.penjelasan{margin-top:15px;font-size:15px;color:var(--soft);white-space:pre-line;background:rgba(56,189,248,.1);border-left:4px solid var(--sky);padding:15px;border-radius:6px;display:none}
+.score{position:sticky;bottom:15px;background:#1e293b;border:2px solid var(--accent);padding:15px;border-radius:999px;text-align:center;margin-top:30px;font-weight:bold;font-size:20px;z-index:5;box-shadow:0 5px 15px rgba(0,0,0,0.5)}
+button.reset{display:block;margin:20px auto 0;padding:12px 24px;border:0;border-radius:999px;background:var(--accent);color:#0f172a;font-weight:bold;cursor:pointer;font-size:16px;transition:.2s}
+button.reset:hover{background:#c4b5fd;transform:scale(1.05)}
+footer{text-align:center;color:#94a3b8;font-size:14px;padding:40px 20px}
 </style>
 </head>
 <body>
 <header>
-<h1>Seni Budaya VII — Semester Ganjil</h1>
-<p>SMP Negeri 9 Madiun • Tahun Ajaran 2026/2027</p>
-<a class="home" href="../index.html">🏠 Kembali ke Home</a>
+<h1>🎨 Seni Budaya VII — Panduan Super Lengkap</h1>
+<p>Jabaran Materi & Kisi-kisi SAS Ganjil</p>
 </header>
 <nav>
 <a href="#bab1">Bab 1 — Seni Rupa</a>
+<a href="#unsur">Unsur & Prinsip</a>
 <a href="#bab2">Bab 2 — Ragam Hias</a>
-<a href="#soal-bukaan">Soal Bukaan</a>
+<a href="#soal-bukaan">Pembahasan Soal</a>
 <a href="#kuis">Kuis Interaktif</a>
 </nav>
 <main>
+
 <section id="bab1">
-<h2>🎨 Bab 1 — Seni Rupa</h2>
-<div class="def"><b>Seni rupa</b> = karya seni yang bisa dilihat dan dirasakan (visual). Contoh: gambar, lukisan, patung.</div>
-
-<h3>1. Gagasan & Ide</h3>
+<h2>1. Bab 1 — Seni Rupa (Dasar-Dasarnya)</h2>
+<div class="def">
+<b>Apa itu Seni Rupa?</b><br>
+Seni rupa adalah cabang seni yang membentuk karya dengan media yang bisa <b>ditangkap mata dan dirasakan dengan rabaan</b> (visual). Contohnya: gambar, lukisan, patung, kerajinan.
+</div>
+<h3>A. Gagasan & Ide</h3>
 <div class="def"><b>Gagasan/ide</b> adalah hasil pemikiran manusia yang mengarahkan perilaku untuk mencapai tujuan.</div>
-<div class="analogi">🧠 <b>Analogi:</b> Ide itu "bensin" sebelum mobil jalan. Sebelum menggambar, kamu harus punya ide mau gambar apa.</div>
+<div class="analogi">🧠 <b>Analogi:</b> Ide itu seperti "bensin". Sebelum mobil (tangan) jalan untuk menggambar, kamu harus punya bensin (ide) mau gambar apa.</div>
 
-<h3>2. Bahan & Alat</h3>
+<h3>B. Bahan & Alat (Jangan Sampai Ketuker!)</h3>
 <table>
 <tr><th>Istilah</th><th>Arti</th><th>Contoh</th></tr>
-<tr><td><b>Bahan</b></td><td>Material yang dipakai</td><td>Kertas, karton, cat, tinta</td></tr>
-<tr><td><b>Alat</b></td><td>Perkakas bantu</td><td>Kuas, palet, pena, pensil</td></tr>
+<tr><td><b>Bahan</b></td><td>Material yang dipakai (bisa padat/cair)</td><td>Kertas, karton, kanvas, cat, tinta, pensil warna</td></tr>
+<tr><td><b>Alat</b></td><td>Perkakas yang membantu proses</td><td>Kuas, palet, pena, pensil, penghapus, penggaris</td></tr>
 </table>
-<div class="salah">❌ Kuas itu ALAT, bukan bahan. Cat itu BAHAN, bukan alat.</div>
+<div class="salah">❌ <b>Sering ketuker:</b> Kuas itu <b>ALAT</b>, bukan bahan. Cat itu <b>BAHAN</b>, bukan alat. Pensil itu <b>ALAT</b>, grafitnya yang <b>BAHAN</b>.</div>
 
-<h3>3. Teknik Menggambar</h3>
+<h3>C. 5 Teknik Menggambar (Wajib Hafal)</h3>
 <table>
-<tr><th>Teknik</th><th>Ciri Khas</th></tr>
-<tr><td><b>Arsir</b></td><td>Garis sejajar/dipersilangkan</td></tr>
-<tr><td><b>Dusel</b></td><td>Goresan miring/rebah</td></tr>
-<tr><td><b>Pointilis</b></td><td>Titik-titik</td></tr>
-<tr><td><b>Akuarel</b></td><td>Cat air/tinta (transparan)</td></tr>
-<tr><td><b>Plakat</b></td><td>Cat tebal (menutup)</td></tr>
+<tr><th>Teknik</th><th>Ciri Khas</th><th>Penjelasan Detail</th></tr>
+<tr><td><b>Arsir</b></td><td>Garis sejajar/dipersilangkan</td><td>Membuat bayangan dengan coretan pensil berulang-ulang. Semakin rapat garisnya, semakin gelap.</td></tr>
+<tr><td><b>Dusel</b></td><td>Goresan miring/rebah</td><td>Seperti arsir tapi posisi pensil lebih dimiringkan/rebah, hasilnya lebih halus seperti kapas.</td></tr>
+<tr><td><b>Pointilis</b></td><td>Titik-titik</td><td>Membentuk objek dari kumpulan titik-titik rapat. Semakin rapat titiknya, warnanya makin pekat.</td></tr>
+<tr><td><b>Akuarel</b></td><td>Cat air/tinta (kering/basah)</td><td>Warnanya transparan (tembus pandang), butuh air. Media cat air.</td></tr>
+<tr><td><b>Plakat</b></td><td>Cat air/akrilik/minyak (menutup)</td><td>Warnanya tebal, menutup media di bawahnya, tidak tembus pandang (opaque).</td></tr>
 </table>
+<div class="tip">💡 <b>Hafalan gampang:</b> Arsir = Garis. Dusel = Miring. Pointilis = Titik. Akuarel = Transparan (Air). Plakat = Tebal/Menutup.</div>
 
-<h3>4. Langkah Menggambar</h3>
+<h3>D. Langkah-Langkah Menggambar</h3>
 <ol>
-<li>Pengamatan</li>
-<li>Pembuatan sketsa</li>
-<li>Pencahayaan</li>
-<li>Pewarnaan/teknik</li>
-<li>Penyelesaian akhir</li>
+<li><b>Pengamatan:</b> Melihat objek yang mau digambar secara detail.</li>
+<li><b>Pembuatan Sketsa:</b> Membuat garis dasar/kerangka gambar pakai pensil tipis.</li>
+<li><b>Pencahayaan:</b> Menentukan bagian mana yang gelap (bayangan) dan terang (cahaya).</li>
+<li><b>Pewarnaan/Teknik:</b> Memberi warna atau tekstur menggunakan teknik yang dipilih.</li>
+<li><b>Penyelesaian Akhir:</b> Finishing (merapikan garis, menghapus sisa pensil, menebalkan objek utama).</li>
 </ol>
+</section>
 
-<h3>5. Unsur & Prinsip</h3>
+<section id="unsur">
+<h2>2. Unsur & Prinsip Seni Rupa (Penting!)</h2>
 <div class="def">
-<b>Unsur (8):</b> Titik, garis, bidang, bentuk, ruang, warna, tekstur, gelap terang.<br>
-<b>Prinsip (6):</b> Keseimbangan, keselarasan, kesebandingan, irama, dominasi, kesatuan.
+<b>Unsur Seni Rupa (8):</b> Titik, Garis, Bidang, Bentuk, Ruang, Warna, Tekstur, Gelap Terang.<br>
+<b>Prinsip Seni Rupa (6):</b> Keseimbangan (Balance), Keselarasan (Harmoni), Kesebandingan (Proporsi), Irama (Rhythm), Dominasi (Center of interest), Kesatuan (Unity).
 </div>
+<div class="analogi">🏗️ <b>Analogi:</b> Unsur itu "bahan bangunan" (bata, semen, pasir). Prinsip itu "aturan arsitek" (biar rumah seimbang, gak miring, dan enak dilihat).</div>
 </section>
 
 <section id="bab2">
-<h2>🏺 Bab 2 — Ragam Hias</h2>
-<div class="def"><b>Ragam hias</b> = pola hias yang indah dan bermakna.</div>
-
-<h3>6. Desain, Motif, Pola</h3>
+<h2>3. Bab 2 — Ragam Hias (Seni Hias)</h2>
+<div class="def"><b>Ragam hias</b> adalah pola hias yang indah dan bermakna, biasanya diaplikasikan pada benda-benda seni (kain batik, ukiran kayu, dinding).</div>
+<h3>A. Desain, Motif, Pola (Beda Tipis Tapi Penting)</h3>
 <table>
 <tr><th>Istilah</th><th>Arti</th></tr>
-<tr><td><b>Desain</b></td><td>Rancangan/gambar awal</td></tr>
-<tr><td><b>Motif Hias</b></td><td>Pokok pikiran/bentuk dasar</td></tr>
-<tr><td><b>Pola Hias</b></td><td>Susunan motif yang dipadupadankan</td></tr>
-<tr><td><b>Ragam Hias</b></td><td>Hasil akhir susunan pola yang indah</td></tr>
+<tr><td><b>Desain</b></td><td>Rancangan/gambar awal yang akan dibuat.</td></tr>
+<tr><td><b>Motif Hias</b></td><td>Pokok pikiran atau bentuk dasar dari ragam hias (misal: bentuk bunga).</td></tr>
+<tr><td><b>Pola Hias</b></td><td>Susunan motif yang dipadupadankan dan diulang-ulang.</td></tr>
+<tr><td><b>Ragam Hias</b></td><td>Hasil akhir susunan pola hias yang indah & bermakna.</td></tr>
 </table>
+<div class="analogi">🍲 <b>Analogi:</b> Motif itu "bahan mentah", Pola itu "resep masakan", Ragam hias itu "masakan matang yang siap disajikan".</div>
 
-<h3>Jenis Motif</h3>
+<h3>B. 5 Jenis Motif Ragam Hias</h3>
 <ul>
-<li><b>Geometris:</b> Tumpal, meander, lereng, pilin, zig-zag, kawung, banji.</li>
-<li><b>Manusia, Fauna (binatang), Flora (tumbuhan).</b></li>
-<li><b>Benda alam:</b> Air, api, gunung, awan, bulan, bintang, batu.</li>
+<li><b>1. Geometris:</b> Bentuk teratur (Tumpal, Meander, Lereng, Pilin, Zig-zag, Kawung, Banji).</li>
+<li><b>2. Manusia:</b> Menggambarkan figur manusia (biasanya diubah gayanya).</li>
+<li><b>3. Fauna:</b> Menggambarkan binatang (burung, ikan, naga, dll).</li>
+<li><b>4. Flora:</b> Menggambarkan tumbuhan (daun, bunga, batang, buah).</li>
+<li><b>5. Benda Alam:</b> Menggambarkan air, api, gunung, awan, bulan, bintang, batu.</li>
 </ul>
 
-<h3>7. Media & Teknik</h3>
-<div class="def"><b>Media</b> = Bahan + Alat + Teknik.</div>
+<h3>C. Media & 6 Teknik Mendesain Ragam Hias</h3>
+<div class="def"><b>Media</b> = Bahan + Alat + Teknik yang digunakan.</div>
 <ul>
-<li><b>Teknik Mistar:</b> Pakai penggaris.</li>
-<li><b>Teknik Kontur:</b> Ikuti bentuk asli.</li>
-<li><b>Teknik Gubahan:</b> Ubah bentuk jadi lebih indah.</li>
-<li><b>Teknik Pointilis:</b> Pakai titik.</li>
-<li><b>Teknik Blok:</b> Satu warna solid (siluet).</li>
-<li><b>Teknik Warna/Sungging:</b> Gradasi warna.</li>
+<li><b>Teknik Mistar:</b> Menggunakan penggaris/alat bantu garis lurus dan rapi.</li>
+<li><b>Teknik Kontur:</b> Mengikuti bentuk asli objek (misal: menggambar daun, ikuti lekuk aslinya).</li>
+<li><b>Teknik Gubahan/Modifikasi:</b> Mengubah bentuk asli menjadi lebih indah (stilasi). Contoh: daun jadi lebih melengkung artistik.</li>
+<li><b>Teknik Pointilis:</b> Menggunakan titik-titik untuk membentuk pola.</li>
+<li><b>Teknik Blok:</b> Menutup bidang dengan satu warna solid (seperti siluet/bayangan hitam).</li>
+<li><b>Teknik Warna/Sungging:</b> Teknik mewarnai dengan gradasi/teknik pewarnaan khusus (seperti di batik).</li>
 </ul>
 
-<h3>8. Langkah Mendesain</h3>
+<h3>D. Langkah Mendesain Ragam Hias</h3>
 <ol>
-<li>Menyiapkan bahan & alat</li>
-<li>Menentukan tema</li>
-<li>Menentukan teknik</li>
-<li>Membuat sketsa</li>
-<li>Mewarnai desain</li>
-<li>Penyelesaian akhir</li>
+<li>Menyiapkan bahan & alat.</li>
+<li>Menentukan tema (mau motif flora/fauna/geometris?).</li>
+<li>Menentukan teknik.</li>
+<li>Membuat sketsa.</li>
+<li>Mewarnai desain.</li>
+<li>Penyelesaian akhir.</li>
 </ol>
 </section>
 
 <section id="soal-bukaan">
-<h2>📖 Soal Bukaan (Klik untuk Jawaban)</h2>
+<h2>📖 Pembahasan Lengkap Soal Bukaan</h2>
 <details><summary><span class="badge">No 1</span> Gagasan/ide adalah?</summary>
-<div class="langkah">Jawaban: Hasil pemikiran manusia yang mengarahkan perilaku.</div>
+<div class="langkah">Jawaban: Hasil pemikiran manusia yang mengarahkan perilaku.<br><br><b>Alasan:</b> Ide adalah cikal bakal sebuah karya seni sebelum dituangkan ke media.</div>
 </details>
 <details><summary><span class="badge">No 2</span> Bahan menggambar contohnya?</summary>
-<div class="langkah">Jawaban: Kertas gambar, karton, cat.</div>
+<div class="langkah">Jawaban: Kertas gambar, karton, cat.<br><br><b>Alasan:</b> Bahan adalah material yang dipakai, bukan alat (kuas/pensil).</div>
 </details>
 <details><summary><span class="badge">No 3</span> Alat menggambar contohnya?</summary>
-<div class="langkah">Jawaban: Kuas, palet, pena, pensil.</div>
+<div class="langkah">Jawaban: Kuas, palet, pena, pensil.<br><br><b>Alasan:</b> Alat adalah perkakas yang membantu proses menggambar.</div>
 </details>
 <details><summary><span class="badge">No 4</span> Teknik garis sejajar/dipersilangkan?</summary>
-<div class="langkah">Jawaban: Arsir.</div>
+<div class="langkah">Jawaban: Arsir.<br><br><b>Alasan:</b> Arsir menggunakan garis-garis untuk membentuk bayangan.</div>
 </details>
 <details><summary><span class="badge">No 5</span> Teknik goresan miring/rebah?</summary>
-<div class="langkah">Jawaban: Dusel.</div>
+<div class="langkah">Jawaban: Dusel.<br><br><b>Alasan:</b> Posisi pensil dimiringkan dan digoreskan secara rebah.</div>
 </details>
 <details><summary><span class="badge">No 6</span> Teknik titik-titik?</summary>
-<div class="langkah">Jawaban: Pointilis.</div>
+<div class="langkah">Jawaban: Pointilis.<br><br><b>Alasan:</b> Pointilis berasal dari kata "point" (titik).</div>
 </details>
 <details><summary><span class="badge">No 7</span> Teknik cat air kering/basah?</summary>
-<div class="langkah">Jawaban: Akuarel.</div>
+<div class="langkah">Jawaban: Akuarel.<br><br><b>Alasan:</b> Akuarel menggunakan media cat air yang bersifat transparan.</div>
 </details>
 <details><summary><span class="badge">No 8</span> Teknik cat menutup?</summary>
-<div class="langkah">Jawaban: Plakat.</div>
+<div class="langkah">Jawaban: Plakat.<br><br><b>Alasan:</b> Plakat bersifat menutup (opaque), tidak tembus pandang.</div>
 </details>
 <details><summary><span class="badge">No 9</span> Langkah pertama menggambar?</summary>
-<div class="langkah">Jawaban: Pengamatan.</div>
+<div class="langkah">Jawaban: Pengamatan.<br><br><b>Alasan:</b> Sebelum menggambar, kita harus mengamati objeknya dulu.</div>
 </details>
 <details><summary><span class="badge">No 10</span> Langkah terakhir menggambar?</summary>
-<div class="langkah">Jawaban: Penyelesaian akhir.</div>
+<div class="langkah">Jawaban: Penyelesaian akhir.<br><br><b>Alasan:</b> Finishing merapikan hasil karya yang sudah dibuat.</div>
 </details>
 <details><summary><span class="badge">No 11</span> Unsur rupa ada 8, sebutkan?</summary>
 <div class="langkah">Jawaban: Titik, garis, bidang, bentuk, ruang, warna, tekstur, gelap terang.</div>
@@ -214,13 +230,15 @@ footer{text-align:center;color:#94a3b8;font-size:13px;padding:26px}
 </section>
 
 <section id="kuis">
-<h2>🎮 Kuis Interaktif — 25 Soal</h2>
+<h2>🎮 Kuis Interaktif Seni Budaya</h2>
 <div id="quiz"></div>
 <div class="score" id="score">Skor: 0 / 25</div>
 <button class="reset" onclick="resetQuiz()">🔄 Ulangi Kuis</button>
 </section>
+
 </main>
 <footer>Dibuat untuk belajar sungguh-sungguh 💪</footer>
+
 <script>
 var soal = [
   {q:"Gagasan/ide dalam seni rupa adalah...", p:["Hasil pemikiran untuk berkarya","Bahan untuk menggambar","Alat bantu melukis","Teknik pewarnaan"], b:0, e:"Gagasan = ide awal. Sebelum menggambar, kita harus punya ide."},
@@ -259,7 +277,7 @@ function renderQuiz(){
       var btn = document.createElement('button'); btn.className = 'opt'; btn.innerHTML = '<b>' + String.fromCharCode(65+oi) + '.</b> ' + opt;
       btn.onclick = function(){ pilih(idx, oi, btn); }; q.appendChild(btn);
     });
-    var pen = document.createElement('div'); pen.className = 'penjelasan'; pen.id = 'pen-' + idx; pen.style.display = 'none'; q.appendChild(pen);
+    var pen = document.createElement('div'); pen.className = 'penjelasan'; pen.id = 'pen-' + idx; q.appendChild(pen);
     box.appendChild(q);
   });
 }
